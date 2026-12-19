@@ -28,6 +28,7 @@ The collection brings ideas to life through accessible storytelling, contrasting
 ## Deployment
 
 Branch flow is `feature/*` → `dev` → `main`. Cloudflare Workers Builds deploys `main` with `npx wrangler deploy`; the Worker serves `web/` only.
+Live at https://chronicles.thebooleanjulian.dev (custom domain declared in `wrangler.jsonc`; the first deploy creates the DNS record, provided `thebooleanjulian.dev` is a zone on the same Cloudflare account).
 
 ## Contributing
 
