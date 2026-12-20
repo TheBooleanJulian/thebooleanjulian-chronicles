@@ -312,7 +312,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     html += '<ul class="list">' + stories.map(function (s, i) {
       var pos = store("chron.pos." + s.slug), pct = pos ? Math.round(pos * 100) : 0;
       var status = pct >= 97 ? "Finished" : pct > 2 ? "Resume " + pct + "%" : "";
-      return '<li><a class="card" href="#/' + encodeURIComponent(s.slug) + '"><div class="card-heading"><span class="story-number mono" aria-label="Story number ' + (i + 1) + '">' + String(i + 1).padStart(2, "0") + '</span><h2>' + esc(s.title) + '</h2></div>' +
+      return '<li><a class="card" href="#/' + encodeURIComponent(s.slug) + '"><div class="card-heading"><span class="story-number mono" aria-label="Story number ' + (i + 1) + '">' + String(stories.length - i).padStart(2, "0") + '</span><h2>' + esc(s.title) + '</h2></div>' +
         (s.summary ? "<p>" + esc(s.summary) + "</p>" : "") +
         '<div class="meta mono"><span>' + readTime(s.words) + "</span>" + (s.published_at ? '<time datetime="' + esc(s.published_at) + '">' + esc(publishedLabel(s.published_at)) + "</time>" : (s.date ? "<span>" + s.date + "</span>" : "")) + (status ? '<span class="read">' + status + "</span>" : "") + "</div></a></li>";
     }).join("") + '</ul></main><aside class="library-aside"><section class="cub"><span class="label">WORLD GUIDE</span><h2>Chronicles Universe Bible</h2><p>Meet the characters, explore their relationships, and follow the threads connecting stories across the universe.</p><div class="roster" id="roster">' + rosterHTML() + '</div><a href="#/universe-bible">Explore the character bible <span aria-hidden="true">→</span></a></section></aside></div>';
