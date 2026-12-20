@@ -253,7 +253,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     var html = '<div class="library-layout"><main><section class="hero">' +
       '<p class="eyebrow label">THEBOOLEANJULIAN · STORY COLLECTION</p><h1>Chronicles</h1>' +
       '<p>Short stories and reflections on technology, creativity, and society. A growing collection of conversations, characters, and ideas.</p>' +
-      '<span class="count mono">' + stories.length + (stories.length === 1 ? ' STORY' : ' STORIES') + ' · UPDATED AS THE COLLECTION GROWS</span></section>' +
+      '<span class="count mono">' + (stories ? stories.length : 0) + ((stories && stories.length === 1) ? ' STORY' : ' STORIES') + ' · UPDATED AS THE COLLECTION GROWS</span></section>' +
       '<hr class="hairline"><div class="section-heading label"><span>THE STORIES</span><span class="mono">01 — ' + String(stories.length).padStart(2, "0") + '</span></div>';
     if (stories === null) { view.innerHTML = html + '<div class="state"><span class="err">Could not load stories.</span> Check your connection and <a href="#/" id="retry">try again</a>.</div></main></div>'; $("retry").onclick = function (e) { e.preventDefault(); boot(); }; return; }
     if (!stories.length) { view.innerHTML = html + '<div class="state">Loading stories&hellip;</div></main></div>'; return; }
