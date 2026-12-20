@@ -265,6 +265,15 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
 
   /* ---------- views ---------- */
   function readTime(words) { return Math.max(1, Math.round(words / WPM)) + " min read"; }
+  function publishedLabel(value) {
+    if (!value) return "";
+    var date = new Date(value);
+    if (isNaN(date.getTime())) return "";
+    return new Intl.DateTimeFormat("en-SG", {
+      timeZone: "Asia/Singapore", day: "2-digit", month: "short",
+      year: "numeric", hour: "numeric", minute: "2-digit", hour12: true
+    }).format(date) + " SGT";
+  }
   function setChrome(reading, titleText) {
     $("back").hidden = !reading; $("smaller").hidden = !reading; $("larger").hidden = !reading;
     $("barTitle").textContent = titleText; $("bar").style.width = "0%";
@@ -283,7 +292,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
       var status = pct >= 97 ? "Finished" : pct > 2 ? "Resume " + pct + "%" : "";
       return '<li><a class="card" href="#/' + encodeURIComponent(s.slug) + '"><h2>' + esc(s.title) + '</h2>' +
         (s.summary ? "<p>" + esc(s.summary) + "</p>" : "") +
-        '<div class="meta mono"><span>' + readTime(s.words) + "</span>" + (s.date ? "<span>" + s.date + "</span>" : "") + (status ? '<span class="read">' + status + "</span>" : "") + "</div></a></li>";
+        '<div class="meta mono"><span>' + readTime(s.words) + "</span>" + (s.published_at ? '<time datetime="' + esc(s.published_at) + '">' + esc(publishedLabel(s.published_at)) + "</time>" : (s.date ? "<span>" + s.date + "</span>" : "")) + (status ? '<span class="read">' + status + "</span>" : "") + "</div></a></li>";
     }).join("") + '</ul></main><aside class="library-aside"><section class="cub"><span class="label">WORLD GUIDE</span><h2>Chronicles Universe Bible</h2><p>Meet the characters, explore their relationships, and follow the threads connecting stories across the universe.</p><div class="roster"><span>Lunya</span><span>Aiko</span><span>Tony Stark</span><span>FRIDAY</span><span>Ultron</span></div><a href="#/universe-bible">Explore the character bible <span aria-hidden="true">→</span></a></section></aside></div>';
     view.innerHTML = html;
     window.scrollTo(0, 0);
