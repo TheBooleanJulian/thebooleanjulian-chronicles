@@ -28,7 +28,7 @@ Kopitiam and hawker centres (kopi-o, a queue for chicken rice), HDB void decks a
 
 ## Slate
 
-### 1. A Human in the Loop — lead: Aiko
+### 1. A Human in the Loop — lead: Aiko — *written 21 Dec 2026*
 - **Object/place:** a printed workbook page with one wrong answer-key entry; the publisher's office at night.
 - **Premise:** Mr Lim kept Aiko on to "oversee the workflow", so she now approves hundreds of AI-produced pages a week. One wrong answer reaches schools, and a parents' WhatsApp group screenshots it. Aiko calls Mei, now at the logistics firm (if she took the job; this story can establish it), who tells her the checking habit she used and that nobody ever wrote down.
 - **Depth:** Mei gets an inner life and a new job with its own automation; Aiko learns that her signature is not the same as judgement.
