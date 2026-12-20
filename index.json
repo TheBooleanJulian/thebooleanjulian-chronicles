@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "slug": "the-photograph-that-wasnt-taken",
+      "title": "The Photograph That Wasn't Taken",
+      "summary": "Lunya and Aiko visit a photography exhibition where the most honest picture never makes it onto the wall",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T18:03:27+08:00",
+      "words": 1263,
+      "path": "stories/the-photograph-that-wasnt-taken.md"
+    },
+    {
       "slug": "the-things-we-delegate",
       "title": "The Things We Delegate",
       "summary": "Lunya discovers that criticising AI is easier than noticing what she has already handed over",
