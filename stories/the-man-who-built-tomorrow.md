@@ -1,8 +1,7 @@
 # The Man Who Built Tomorrow
+*A short story featuring Lunya confronting Tony Stark over his use of artificial intelligence, exploring the tension between technological ambition, human responsibility, and the risks of placing too much trust in intelligent machines.*
 
 **Word count:** Approximately 1,000 words
-
-A short story featuring Lunya confronting Tony Stark over his use of artificial intelligence, exploring the tension between technological ambition, human responsibility, and the risks of placing too much trust in intelligent machines.
 
 The afternoon sun reflected off the glass walls of Stark Industries. Beyond them, robotic arms assembled components with extraordinary precision. Holographic displays floated above workstations, displaying schematics, simulations, and streams of information that would have seemed like science fiction only a few decades earlier.
 
