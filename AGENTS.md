@@ -40,5 +40,5 @@ A personal collection of standalone short stories and reflections exploring tech
 
 - Branch flow: `feature/* → dev → main`. Never push directly to `main`. `dev` may lag behind `main`; check branch state first, and if `dev` is stale, base the feature branch on `main` (or bring `dev` up to date first) so the eventual `dev → main` PR contains only the new work.
 - Use Conventional Commit messages (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
-- `main` is deployed by Cloudflare Workers Builds (`npx wrangler deploy`); the Worker serves `web/` only. The web reader fetches `index.json` for the library and `worldbuilding/character-sheet.md` for the Universe Bible page.
+- `main` is deployed by Cloudflare Workers Builds (`npx wrangler deploy`); the Worker serves `web/` plus the read counter in `worker.js` (`/api/reads`, `/healthz`; data in schema `chronicles` via Hyperdrive, see README). Run `npm test` after changing `worker.js`. The web reader fetches `index.json` for the library and `worldbuilding/character-sheet.md` for the Universe Bible page.
 - Do not commit OS metadata files such as `desktop.ini` or `.DS_Store`.

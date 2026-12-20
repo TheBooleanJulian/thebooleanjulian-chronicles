@@ -1,14 +1,26 @@
 {
+  // Chronicles reader on Cloudflare Workers. web/ is the reader; worker.js adds /api/reads (read counter) and /healthz.
+  // Data: schema chronicles (thebooleanjulian-db migration 20261221090000), role chronicles_app. No secrets.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "thebooleanjulian-chronicles",
+  "main": "worker.js",
   "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
   "assets": {
-    "directory": "./web"
+    "directory": "./web",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/healthz"]
   },
+  // Cutover: in thebooleanjulian-db apply the migration, then run
+  //   node scripts/provision.mjs <supabase.env> chronicles <out dir>
+  // which prints the Hyperdrive id. Uncomment this line with that id and deploy. Until then the counter is off and
+  // the reader shows no counts.
+  // "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "<chronicles-db hyperdrive id>" }],
   "routes": [
     {
       "pattern": "chronicles.thebooleanjulian.dev",
       "custom_domain": true
     }
-  ]
+  ],
+  "observability": { "enabled": true }
 }
