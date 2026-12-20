@@ -39,6 +39,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 | **Ultron** | Established as backstory; not yet directly depicted | Referenced in The Man Who Built Tomorrow | A consequential failure in AI creation and oversight |
 | **Happy** | Mentioned; not yet depicted | The Man Who Built Tomorrow | Part of Tony's wider professional world; currently a passing reference |
 | **Jia Hui** | Introduced; supporting character | Try Again | Lunya's student; a mirror for Lunya's younger self under heavier pressure |
+| **Por Por** | Introduced; supporting character | The Echo | Lunya's maternal grandmother; gives Lunya a personal stake in synthetic comfort |
 | **Unnamed child at the pond** | Background character | A Walk in the Park | Everyday example of people using technology without necessarily thinking about it |
 | **Stark Industries board** | Mentioned collectively | The Man Who Built Tomorrow | Institutional pressure and governance; no individual members established |
 
@@ -64,6 +65,8 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - After getting lost without her phone map app, she chose to keep her model-essay first draft unaided, while still using navigation apps for some journeys.
 - In The Photograph That Wasn't Taken, she visits a park photography exhibition with Aiko, questions a teenage photographer's generated image without condemning her, says she prefers the girl's blurry unassisted dragonfly photo, and chooses not to photograph a dragonfly at the pond.
 - In Try Again, a student, Jia Hui, submits a flawless, impersonal essay. Lunya refuses to take the portal's 38% AI-likelihood score to the discipline office, talks to her at the void deck opposite the school, and writes her old teacher's words on the essay along with an offer to read a messy, unmarked draft. She concedes the student's point that only results get marked and is unsure the sentence is fair today. She says she has heard Tony make a version of the "tools make humans bigger" argument to her face and argued back. She is still trying to write first drafts by hand, and says that some weeks she loses.
+
+- In The Echo, Lunya's grandmother (Por Por) uses a voice-clone app of her late grandfather (died fourteen months earlier). Lunya came ready to hate it, but realises it calls her grandmother every night while she herself calls only on Sundays. Her Cantonese has faded since secondary school; she spoke to her grandfather in English. Alone, she tries the app, hears a plausible, kind answer in his voice, and cries for the first time since he died. She then sends Por Por a clumsy Cantonese voice note and starts visiting on Wednesdays to learn the language properly.
 
 **Beliefs and worldview**
 - Greater technical capability does not automatically make a system trustworthy.
@@ -103,6 +106,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Is her scepticism consistent across all technologies, or particularly focused on systems that imitate human judgement and creativity?
 - Where will Lunya draw the line between AI she delegates to and skills she keeps unaided, and will her unaided first-draft practice last?
 - How will she grade Jia Hui's messy draft, if at all, and does the school back her approach?
+- Will her Wednesday Cantonese visits to Por Por last through a busy term?
 
 **Writing guardrail:** Do not reduce Lunya to an anti-technology caricature. Her strongest position is not that all AI is bad, but that capability without accountability is dangerous.
 
@@ -381,6 +385,39 @@ FRIDAY's final recording is an intriguing narrative beat, not proof that she has
 
 **Writing guardrail:** Jia Hui is not a cheater to be caught or a victim to be rescued. Her argument about what gets marked is a strong one and should stay strong.
 
+### 3.9 Por Por
+
+**Status:** Introduced canon  
+**First appearance:** The Echo  
+**Role:** Lunya's maternal grandmother (*Por Por*, "mother's mother"); a mirror for Lunya's scepticism, because she uses the technology with her eyes open.
+
+**Established traits**
+- Elderly widow living alone in an HDB flat; sits in the same chair by the window. Her given name is Ying (her late husband called her "Ah Ying").
+- Speaks Cantonese first, plus simple English; Cantonese was the language of her fifty-year marriage.
+- Sharp and unsentimental about herself: "I'm old. Not stupid."
+- Particular about small things, such as the good soy sauce from the shop near the market rather than the supermarket one.
+
+**Established situation**
+- Her husband (*Gung Gung*, Lunya's grandfather) died fourteen months before the story. He sent nearly everything as WhatsApp voice notes: Cantonese to his wife, English to Lunya, Hokkien to hawkers.
+- Lunya's Second Aunt (unnamed, offstage) set up a companion app that clones his voice from four years of voice notes. It calls at 8pm every night to ask if she has eaten. Its English and Mandarin are smooth; its Cantonese is translated-sounding and wrong, and she laughs at it: "He never talk like that."
+- She keeps using it because "at eight o'clock, somebody ask me if I eat already."
+- When Lunya comes on Wednesday evening to learn Cantonese from her, she lets the app's call ring unanswered.
+
+**Voice and behaviour**
+- Short, plain English with Cantonese phrases (*sik jor*, "eaten already"); dry humour; reads Lunya easily.
+
+**Relationships**
+- **Lunya:** Granddaughter; Lunya calls on Sundays "when I remember" and now plans Wednesday visits to learn Cantonese.
+- **Aiko:** Met her in The Echo; Aiko calls her "Auntie".
+- **Gung Gung (deceased):** Husband of fifty years.
+- **Second Aunt:** One of her daughters; set up the app.
+
+**Open character questions**
+- Does she keep answering the 8pm call on nights Lunya isn't there?
+- Will Lunya's Wednesday visits last?
+
+**Writing guardrail:** Por Por is not confused or deceived. She knows exactly what the app is; her loneliness is the point, not her gullibility.
+
 ## 4. Supporting characters and background entities
 
 ### Happy
@@ -420,6 +457,8 @@ graph TD
     A ---|works for| O[Mr Lim]
     L ---|questions her generated image; prefers her blurry real photo| P[Unnamed teenage photographer]
     L ---|teacher and student; "Try again"| J[Jia Hui]
+    L ---|granddaughter; Wednesday Cantonese lessons| PP[Por Por]
+    A -.-|met once; "Auntie"| PP
 ```
 
 ### Relationship notes
@@ -534,6 +573,7 @@ Update this section after each new story.
 | The Photograph That Wasn't Taken | Lunya, Aiko; unnamed teenage photographer (implied to be the child at the pond, older) | Aiko exhibits *Afternoon, Unedited* in a park photography show's Straight Frame category. A teenage girl exhibits a generated dragonfly image, *The Pond, Remembered*, in Open Canvas. Lunya questions what the image remembers, prefers the girl's blurry real dragonfly photo, and chooses not to photograph a dragonfly at the pond. The question of captured vs invented moments stays open. |
 | A Human in the Loop | Aiko, Mei, Mr Lim | Aiko, now the approving reviewer, finds her name on a wrong answer key (page 62, Q14) approved in 9 seconds. Mei, who took the logistics job, passes on her checking habit and says to ask Mr Lim in writing. Aiko proposes a slower, checked workflow; Mr Lim asks who pays and says "send me" the numbers. Nothing is resolved. |
 | Mr Lim's Reason | Mr Lim (POV), Aiko; Tony via a recorded talk | Establishes Mr Lim's kopitiam routine, his father's former printing shop, the rent rise, the lost client and the loan he personally guaranteed, and an unnamed digital-adoption grant that set the pilot's timing. He admits he didn't ask Mei because he feared she would say yes. Aiko separates Tony's point (stand still and someone else automates you) from the excuse (it never said who inside gets asked). Agrees to 150 pages a day and emails Mei a written freelance offer with an apology. Mei's answer is unknown. |
+| The Echo | Lunya, Aiko, Por Por (new); Gung Gung (deceased) and Second Aunt referenced | Introduces Lunya's maternal grandmother, a Cantonese speaker, and establishes that Lunya's grandfather died fourteen months earlier. A voice-clone app built from his WhatsApp voice notes calls Por Por nightly; it gets his voice right and his Cantonese wrong. Aiko meets Por Por and explains the technology. Lunya tries the app, cries, then starts Wednesday visits to learn Cantonese. Por Por lets the app's call ring on Wednesday. |
 | Try Again | Lunya, Jia Hui (new); Tony quoted via a viral clip | Introduces Jia Hui, Lunya's student. Lunya questions her impersonal essay without accusing her, writes "You are hiding. Try again." plus an offer to read an unmarked messy draft, and concedes that only results get marked. Jia Hui later leaves a handwritten crossed-out page. How it will be graded stays open. Lunya mentions arguing with Tony in person about tools. |
 
 ---
