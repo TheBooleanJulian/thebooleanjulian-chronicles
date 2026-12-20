@@ -58,6 +58,9 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Will acknowledge useful applications when presented with a convincing case.
 - Capable of humour, dry reactions, and respectful disagreement.
 - Will challenge people with direct questions rather than accept reassuring claims at face value.
+- Works as a teacher; has taught for eleven years and writes a model first draft for her students at the start of every term. A former literature teacher once made her rewrite a tidy but empty essay (*"You are hiding. Try again."*), a memory that informs her belief that thinking is something you practise.
+- Uses AI tools for lesson slides, emails, and feedback summaries. Recently used an AI assistant to draft a model essay opening paragraph and recognised with unease that she had stopped being able to start a bad first draft alone.
+- After getting lost without her phone map app, she chose to keep her model-essay first draft unaided, while still using navigation apps for some journeys.
 
 **Beliefs and worldview**
 - Greater technical capability does not automatically make a system trustworthy.
@@ -84,17 +87,18 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Humour is understated and usually a response to another character's confidence.
 
 **Relationships**
-- **Aiko:** Old friend. They disagree about AI but respect one another and share concerns about how technology should be used.
+- **Aiko:** Old friend. They disagree about AI but respect one another and share concerns about how technology should be used. In The Things We Delegate, Aiko listens without gloating and helps Lunya distinguish extending a skill from losing it.
 - **Tony Stark:** Has enough familiarity with Tony to address him directly and challenge him. She knows about Ultron and uses it as evidence in their discussion. The exact history of their acquaintance is not established.
 - **FRIDAY:** Wary of the assistant and what its presence represents. She distinguishes identifying uncertainty from genuinely understanding it.
 - **Ultron:** Regards the incident as a cautionary example of misplaced confidence, inadequate boundaries, and dangerous objectives.
 
 **Open character questions**
-- What experiences originally made Lunya so sceptical of AI?
-- Does she have a profession, creative practice, or personal history that informs her concerns?
-- Has she ever benefited from AI in a way that meaningfully changed her position?
+- What experiences originally made Lunya so sceptical of AI, beyond the teacher who taught her to rewrite?
+- What subject and year group does Lunya teach, and what is her school like?
+- Has she ever benefited from AI in a way that meaningfully changed her position, or only confirmed her concerns?
 - What would convince her that an AI system deserves trust?
 - Is her scepticism consistent across all technologies, or particularly focused on systems that imitate human judgement and creativity?
+- Where will Lunya draw the line between AI she delegates to and skills she keeps unaided, and will her unaided first-draft practice last?
 
 **Writing guardrail:** Do not reduce Lunya to an anti-technology caricature. Her strongest position is not that all AI is bad, but that capability without accountability is dangerous.
 
@@ -139,7 +143,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Should not sound like a corporate spokesperson or an unquestioning AI evangelist.
 
 **Relationships**
-- **Lunya:** Old friend. Their disagreement is longstanding enough to be familiar, but affectionate and respectful. In The Cost of Progress, Lunya does not gloat; she pushes Aiko to see the gap between the benefits she promised and the cost Mei bore.
+- **Lunya:** Old friend. Their disagreement is longstanding enough to be familiar, but affectionate and respectful. In The Cost of Progress, Lunya does not gloat; she pushes Aiko to see the gap between the benefits she promised and the cost Mei bore. In The Things We Delegate, Aiko returns the honesty: she does not gloat either, and helps Lunya see the difference between extending a skill and losing it.
 - **Mei:** Former colleague at the publisher. Aiko wrote the report that led to Mei's role being made redundant; they are not hostile, but Mei does not absolve her.
 - **Mr Lim:** Aiko's employer and the owner of the publisher that ran her pilot and made Mei redundant.
 - **Tony Stark:** No direct relationship established yet.
@@ -414,7 +418,7 @@ This matrix is a writing aid, not a claim that characters always hold perfectly 
 These are useful planning prompts. They are deliberately unanswered until a future story establishes them.
 
 - What is the history of Lunya and Aiko's friendship?
-- What are their professions, daily lives, and personal ambitions? (Aiko's publisher workplace is now established; Lunya's profession and Aiko's exact job title remain open.)
+- What are the details of their daily lives and personal ambitions? (Aiko works at a small educational publisher and Lunya is a teacher; Aiko's exact job title, Lunya's subject and year group, and their broader ambitions remain open.)
 - How did Lunya meet Tony Stark, and how long have they known each other?
 - Does Aiko know Tony, or will a future story introduce them?
 - What happens to Aiko's "Transition options for production staff" document, and does she stay in touch with Mei?
@@ -422,7 +426,7 @@ These are useful planning prompts. They are deliberately unanswered until a futu
 - What did Tony change after the Ultron incident?
 - How much operational independence does FRIDAY have?
 - What are FRIDAY's memory, privacy, and recording boundaries?
-- Does Lunya use AI in her own work beyond ordinary consumer tools?
+- Where will Lunya draw the line between AI she delegates to and skills she keeps unaided?
 - What event could make Lunya and Aiko genuinely reconsider their positions?
 - Which supporting characters should become recurring figures?
 
@@ -434,7 +438,7 @@ These are optional story seeds, not canon. The expanded slate, depth-first strat
 |---|---|---|
 | **A Second Opinion** | Lunya, Aiko, FRIDAY | Whether an AI can meaningfully challenge the assumptions of its operator |
 | **The Cost of Progress** — written | Aiko, Lunya, Mei, Mr Lim | Who benefits and who loses when a workplace adopts automation |
-| **The Things We Delegate** | Tony, FRIDAY, Lunya | The boundary between assistance, authority, and responsibility |
+| **The Things We Delegate** — written | Lunya, Aiko | Which skills are worth keeping through deliberate practice, and when does delegation become atrophy |
 | **After the Incident** | Tony, Lunya, Aiko | How the Ultron failure changed Tony's practices and relationships |
 | **A Human in the Loop** | FRIDAY, Tony, a new human reviewer | Whether human oversight is meaningful or merely ceremonial |
 | **The Photograph That Wasn't Taken** | Lunya, Aiko | Human creativity, authorship, and the value of choosing not to automate |
@@ -474,6 +478,7 @@ Update this section after each new story.
 | A Walk in the Park | Lunya, Aiko; unnamed child | Establishes Lunya and Aiko as old friends with differing but nuanced views on AI. |
 | The Man Who Built Tomorrow | Lunya, Tony Stark, FRIDAY; Ultron and Happy referenced | Establishes Lunya's familiarity with Tony, Tony's reliance on FRIDAY, and Ultron as a consequential past failure. |
 | The Cost of Progress | Aiko, Lunya, Mei, Mr Lim | Establishes Aiko's workplace (a small educational publisher owned by Mr Lim) and her AI production pilot; Mei's role is made redundant, and Aiko confronts who pays for the progress. Lunya does not gloat; Aiko drafts transition options but nothing is resolved. |
+| The Things We Delegate | Lunya, Aiko; a fruit seller (incidental) | Establishes Lunya as a teacher of eleven years who writes a model first draft each term. Her phone dies and she gets lost without map apps, prompting her to admit she has delegated other things too, including first-draft writing. Aiko helps her distinguish extension from atrophy; Lunya writes the next model first draft unaided (still using navigation apps for some journeys). |
 
 ---
 
