@@ -27,7 +27,7 @@ A personal collection of standalone short stories and reflections exploring tech
 
 ## Adding or editing stories
 
-- Follow the format in `README.md`: `stories/<slug>.md` starting with `# Title`, followed by an italic `*subtitle*` (required for the reader preview), metadata, and an optional last line `*Date: 20 December 2026*` for sorting. Keep the transparency credit convention used by published stories when applicable.
+- Follow the format in `README.md`: `stories/<slug>.md` starting with `# Title`, followed by an italic `*subtitle*` (required for the reader preview), metadata, and an optional last line `*Date: 20 December 2026*` for sorting. Include a transparency credit naming the actual model that drafted the story when AI-generated; do not copy an earlier story's model credit (the earlier stories credit GPT-6 because they were generated with GPT-6).
 - Add a row to the README story table.
 - `index.json` is rebuilt automatically on push by `.github/workflows/index.yml` when `stories/**` or `scripts/build_index.py` changes on `main` or `dev`. Locally: `python3 scripts/build_index.py` (`--check` verifies it is current).
 - After publishing, update `worldbuilding/character-sheet.md`, `worldbuilding/future-directions.md`, and the README story table.
