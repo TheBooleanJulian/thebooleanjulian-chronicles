@@ -38,6 +38,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 | **FRIDAY** | Established in this universe | The Man Who Built Tomorrow | AI assistant; illustrates the benefits and limits of delegated intelligence |
 | **Ultron** | Established as backstory; not yet directly depicted | Referenced in The Man Who Built Tomorrow | A consequential failure in AI creation and oversight |
 | **Happy** | Mentioned; not yet depicted | The Man Who Built Tomorrow | Part of Tony's wider professional world; currently a passing reference |
+| **Jia Hui** | Introduced; supporting character | Try Again | Lunya's student; a mirror for Lunya's younger self under heavier pressure |
 | **Unnamed child at the pond** | Background character | A Walk in the Park | Everyday example of people using technology without necessarily thinking about it |
 | **Stark Industries board** | Mentioned collectively | The Man Who Built Tomorrow | Institutional pressure and governance; no individual members established |
 
@@ -62,6 +63,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Uses AI tools for lesson slides, emails, and feedback summaries. Recently used an AI assistant to draft a model essay opening paragraph and recognised with unease that she had stopped being able to start a bad first draft alone.
 - After getting lost without her phone map app, she chose to keep her model-essay first draft unaided, while still using navigation apps for some journeys.
 - In The Photograph That Wasn't Taken, she visits a park photography exhibition with Aiko, questions a teenage photographer's generated image without condemning her, says she prefers the girl's blurry unassisted dragonfly photo, and chooses not to photograph a dragonfly at the pond.
+- In Try Again, a student, Jia Hui, submits a flawless, impersonal essay. Lunya refuses to take the portal's 38% AI-likelihood score to the discipline office, talks to her at the void deck opposite the school, and writes her old teacher's words on the essay along with an offer to read a messy, unmarked draft. She concedes the student's point that only results get marked and is unsure the sentence is fair today. She says she has heard Tony make a version of the "tools make humans bigger" argument to her face and argued back. She is still trying to write first drafts by hand, and says that some weeks she loses.
 
 **Beliefs and worldview**
 - Greater technical capability does not automatically make a system trustworthy.
@@ -100,6 +102,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - What would convince her that an AI system deserves trust?
 - Is her scepticism consistent across all technologies, or particularly focused on systems that imitate human judgement and creativity?
 - Where will Lunya draw the line between AI she delegates to and skills she keeps unaided, and will her unaided first-draft practice last?
+- How will she grade Jia Hui's messy draft, if at all, and does the school back her approach?
 
 **Writing guardrail:** Do not reduce Lunya to an anti-technology caricature. Her strongest position is not that all AI is bad, but that capability without accountability is dangerous.
 
@@ -341,6 +344,41 @@ FRIDAY's final recording is an intriguing narrative beat, not proof that she has
 
 ---
 
+### 3.8 Jia Hui
+
+**Status:** Introduced canon  
+**First appearance:** Try Again  
+**Role:** One of Lunya's students; a mirror for Lunya's younger self, facing more pressure and an easier way out.
+
+**Established traits**
+- About sixteen; has been in Lunya's class for at least a year, and her exams are next year.
+- Her own writing argues with itself mid-paragraph, puts her real opinion in brackets, and ends more bravely than it begins.
+- Attends a tuition centre that hands out weekly model essays, which she suspects are machine-written, to be memorised as building blocks.
+- Her mother keeps a colour-coded spreadsheet of her marks and did the same for her older brother; Jia Hui says her mother is not mean, just worried.
+- Calm, polite and sharp; makes her case quietly and accurately rather than defensively.
+- Shares a viral clip of Tony Stark saying *"tools are how humans get bigger"*.
+
+**Established situation**
+- Submitted a flawless, impersonal essay; the school portal rated it 38% likely AI-generated. She neither confessed nor denied using AI.
+- Argued that marks go only to the finished essay, so struggle is never rewarded, and that Lunya's own crossed-out model draft was still typed up neatly in the end.
+- Lunya wrote *"You are hiding. Try again."* and *"Not for marks. Bring me the messy one. I'll read it first."* on the essay. Two days later Jia Hui left one handwritten, heavily crossed-out page about a video call with her grandmother.
+- Asked which version Lunya would mark higher; Lunya did not answer.
+
+**Voice and behaviour**
+- Calls Lunya *"Cher"*, as students do; light Singlish.
+- Speaks in short, level sentences and lands her best points without raising her voice.
+
+**Relationships**
+- **Lunya:** Her teacher; challenged by her, and gives her a non-graded second chance.
+- **Tony Stark:** Knows him only from a viral talk; no meeting.
+
+**Open character questions**
+- What will she bring next, and will she keep writing messy drafts when they cost her marks?
+- What happens if her grades dip?
+- Subject and level are deliberately unstated.
+
+**Writing guardrail:** Jia Hui is not a cheater to be caught or a victim to be rescued. Her argument about what gets marked is a strong one and should stay strong.
+
 ## 4. Supporting characters and background entities
 
 ### Happy
@@ -379,6 +417,7 @@ graph TD
     A ---|former colleagues; Aiko's pilot led to Mei's redundancy| M[Mei]
     A ---|works for| O[Mr Lim]
     L ---|questions her generated image; prefers her blurry real photo| P[Unnamed teenage photographer]
+    L ---|teacher and student; "Try again"| J[Jia Hui]
 ```
 
 ### Relationship notes
@@ -492,6 +531,7 @@ Update this section after each new story.
 | The Things We Delegate | Lunya, Aiko; a fruit seller (incidental) | Establishes Lunya as a teacher of eleven years who writes a model first draft each term. Her phone dies and she gets lost without map apps, prompting her to admit she has delegated other things too, including first-draft writing. Aiko helps her distinguish extension from atrophy; Lunya writes the next model first draft unaided (still using navigation apps for some journeys). |
 | The Photograph That Wasn't Taken | Lunya, Aiko; unnamed teenage photographer (implied to be the child at the pond, older) | Aiko exhibits *Afternoon, Unedited* in a park photography show's Straight Frame category. A teenage girl exhibits a generated dragonfly image, *The Pond, Remembered*, in Open Canvas. Lunya questions what the image remembers, prefers the girl's blurry real dragonfly photo, and chooses not to photograph a dragonfly at the pond. The question of captured vs invented moments stays open. |
 | A Human in the Loop | Aiko, Mei, Mr Lim | Aiko, now the approving reviewer, finds her name on a wrong answer key (page 62, Q14) approved in 9 seconds. Mei, who took the logistics job, passes on her checking habit and says to ask Mr Lim in writing. Aiko proposes a slower, checked workflow; Mr Lim asks who pays and says "send me" the numbers. Nothing is resolved. |
+| Try Again | Lunya, Jia Hui (new); Tony quoted via a viral clip | Introduces Jia Hui, Lunya's student. Lunya questions her impersonal essay without accusing her, writes "You are hiding. Try again." plus an offer to read an unmarked messy draft, and concedes that only results get marked. Jia Hui later leaves a handwritten crossed-out page. How it will be graded stays open. Lunya mentions arguing with Tony in person about tools. |
 
 ---
 
