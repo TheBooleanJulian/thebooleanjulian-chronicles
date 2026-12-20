@@ -31,6 +31,7 @@ A personal collection of standalone short stories and reflections exploring tech
 - Add a row to the README story table.
 - `index.json` is rebuilt automatically on push by `.github/workflows/index.yml` when `stories/**` or `scripts/build_index.py` changes on `main` or `dev`. Locally: `python3 scripts/build_index.py` (`--check` verifies it is current).
 - After publishing, update `worldbuilding/character-sheet.md`, `worldbuilding/future-directions.md`, and the README story table.
+- The CUB (Chronicles Universe Bible) landing-page roster automatically reads the character profiles (`### 3.x Name` headings) from `worldbuilding/character-sheet.md`. Add every new named character there so the sidebar updates; also update `DEFAULT_ROSTER` in `web/index.html` if a new character should appear before the live fetch completes.
 
 ## Repository workflow
 
