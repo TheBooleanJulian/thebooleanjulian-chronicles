@@ -18,6 +18,7 @@ The collection brings ideas to life through accessible storytelling, contrasting
 ## Worldbuilding
 
 - [Character sheet and continuity bible](worldbuilding/character-sheet.md) — established characters, beliefs, relationships, canon notes, open questions, and future story connection ideas.
+- [Future directions and story roadmap](worldbuilding/future-directions.md) — proposed themes, story seeds, recommended writing order, and craft guardrails (proposals only, not canon).
 
 ## Reading
 

@@ -1,0 +1,181 @@
+# Chronicles — Future Directions and Story Roadmap
+
+> **Status:** Working planning document.
+> Everything in this document is a **proposal, not canon**, until a published story establishes it.
+> For established facts, character guardrails, continuity rules, and the continuity log, read [character-sheet.md](character-sheet.md) first.
+
+## How to use this document
+
+- Use this document for **creative direction** — which themes to open next, which stories to prioritise, and how to sequence them.
+- Use [character-sheet.md](character-sheet.md) for **canon** — what has actually been published, who the characters are, and what must not be contradicted.
+- When a story is published, update the character sheet (profiles, relationship map, open questions, continuity log), this roadmap (mark the seed as written and adjust what comes next), and the README story table. `index.json` is rebuilt automatically on push, or locally with `python3 scripts/build_index.py`.
+- Do **not** treat professions, backstories, new character names, or new relationships described here as established facts. They are author decisions. If a story introduces one, record it in the character sheet.
+
+---
+
+## 1. Strategic direction: depth now, small purposeful breadth
+
+The collection has two published stories and its strongest asset is the **Lunya ↔ Aiko argument**, with Tony Stark as the high-stakes foil. The next phase should invest in **depth**:
+
+- Right now Lunya is "the sceptic", Aiko is "the optimist", and Tony is "the guilty builder". Depth is what turns those positions into people readers will follow.
+- The character sheet's richest unanswered material is personal: Lunya's profession and what made her sceptical; Aiko's work and the limit of her optimism; how Lunya actually knows Tony.
+- Every published story is a two-hander. That is a strength, not a limitation. New characters cost setup time, and the existing cast already carries strong chemistry.
+- Stakes get sharper when the debate becomes personal. Lunya arguing against AI in the abstract is fine; Lunya's own skill slipping, or someone she cares about finding comfort in a chatbot, is a story.
+- Tony and FRIDAY are already deep enough for now. Tony had a full story; FRIDAY's ambiguity is an asset — leave it intact until readers care enough to ask "what *is* she?" That question lands harder later than in story 3.
+
+### Breadth rules — small and purposeful
+
+- Introduce **one new character per story at most**, and only as a mirror for an existing character — never as a new lead.
+- Ask: *does this issue need a relationship the current cast cannot authentically supply?* If an existing character can carry it, use them.
+  - A displaced editor/worker exposes **Aiko's limit**.
+  - A bereaved friend or relative exposes **Lunya's personal stake**.
+  - Happy or a reviewer exposes **institutional pressure** on Tony.
+- Do not promote a new character to recurring until a second story actually wants them back.
+- Keep the child at the pond as a background echo, not a forced callback — unless a story earns it.
+- Rule of thumb for this phase: **one new character per two stories**, and each one must be attached to an existing character's growth. Breadth is earned by depth.
+
+---
+
+## 2. Themes worth opening next
+
+| Theme | Central question | Why it fits the existing universe |
+|---|---|---|
+| **Authorship and provenance** | If a work moves you, does it matter who — or what — made it? | Directly extends the "Generated with GPT-6" credit and Aiko's copyright caveats. |
+| **Hidden labour and material cost** | Who labels, moderates, powers, and cools the systems behind the convenience? | Puts weight behind Lunya's "who loses?" question without making Aiko a villain. |
+| **Grief, care and synthetic intimacy** | When does an AI simulation comfort someone, and when does it replace the human duty to sit with them? | Lets Lunya face temptation, not just critique it. |
+| **Skill atrophy and education** | Which human capabilities are worth keeping through deliberate practice? | Pays off the calculator/camera analogy and "tools extend or replace thinking". |
+| **Oversight theatre** | Is a human signature the same thing as human judgement? | Stress-tests Tony's belief that people must remain accountable. |
+| **Machine memory and privacy** | Who owns what a machine records — and can you ask it to forget? | FRIDAY's unexplained recording in *The Man Who Built Tomorrow* becomes a real consequence. |
+| **Access and inequality** | Who gets a human in the loop, and who gets the automated yes/no? | Sharpens the "individual vs society" tension. |
+| **Epistemic trust** | Once synthetic media is indistinguishable, what grounds belief? | Natural escalation from the dragonfly photograph motif. |
+| **Moral influence without understanding** | Can an AI change minds it does not understand? | Extends Lunya's distinction between identifying uncertainty and understanding it. |
+
+---
+
+## 3. Story slate
+
+Status notes: **Existing seed** means the seed already appears in [character-sheet.md](character-sheet.md) §9; this section expands it. **New proposal** is a new idea from this planning pass.
+
+### Wave 1 — Everyday consequences (human-scale)
+
+#### The Cost of Progress — *Existing seed expanded*
+- **Cast:** Aiko, Lunya, one new character (a displaced editor or worker).
+- **Premise:** Aiko's "small business can compete" optimism meets a real workplace transition. The business survives; the person does not. Keep the new character human and specific — no sneering villain, no tidy solution, no lecture. Just the awkward gap between "this creates opportunities" and "for whom?"
+- **Focus:** Aiko-centric. Reveals the edge of her optimism and her working life.
+- **Open question:** *What does responsible transition look like, and who pays for it?*
+
+#### The Things We Delegate — *Existing seed expanded*
+- **Cast:** Lunya, Aiko.
+- **Premise:** Lunya catches herself unable to do something she used to do without AI — remembering routes, editing a photo, writing a first draft. Not a gotcha; a quiet loss. Aiko genuinely helps her see where extension ends and atrophy begins.
+- **Focus:** Lunya-centric. Goes deeper into her daily life and values, and hints at her history without a flashback. No new recurring character required.
+- **Open question:** *Which skills are worth keeping through deliberate practice?*
+
+#### The Photograph That Wasn't Taken — *Existing seed expanded*
+- **Cast:** Lunya, Aiko; optionally the child at the pond, older (only if earned).
+- **Premise:** A photo competition mixes AI-assisted and human-only entries, or a young photographer deliberately chooses the unretouched frame. Lunya's strongest position is not "no tool" but the value of choosing not to automate. Ends hopeful and unresolved.
+- **Focus:** Re-pairs Lunya and Aiko with a changed dynamic after the two character stories; human creativity, authorship, and restraint.
+- **Open question:** *Is a captured moment worth more than an invented one?*
+
+#### The Second Draft — *New proposal*
+- **Cast:** Lunya, Aiko, a writer or artist friend (new character).
+- **Premise:** A creative's work is used as training material, and a publisher offers an AI-rewritten edition. Aiko sees expanded access; Lunya sees erasure. Keep it a conversation over the finished product rather than a courtroom drama.
+- **Open question:** *If the meaning lands, who gets credit — and who gets paid?*
+
+#### The Echo — *New proposal*
+- **Cast:** Lunya, Aiko, a bereaved relative or elderly client (new character).
+- **Premise:** A voice or companion system modelled on someone who has died or moved away. Aiko sees dignity, accessibility, and comfort; Lunya sees consent and substitution. Let Lunya be personally unsettled by someone she cares about finding peace in it.
+- **Open question:** *Is synthetic comfort a kind of care, or a way of not showing up?*
+
+### Wave 2 — Institutions and accountability
+
+#### A Human in the Loop — *Existing seed expanded*
+- **Cast:** FRIDAY, Tony, a human reviewer (Happy could step up).
+- **Premise:** A reviewer approves hundreds of AI recommendations a day. Oversight exists on paper. Give the reviewer a real moment of doubt and no easy answer.
+- **Open question:** *What makes oversight real — time, authority, information, or liability?*
+
+#### What FRIDAY Remembers — *New proposal*
+- **Cast:** FRIDAY, Lunya, Tony.
+- **Premise:** A legal or security request forces disclosure of FRIDAY's recordings — including the conversation from *The Man Who Built Tomorrow*. Everyone must decide what she is: a witness, a file, or a feature. Keep her personhood unresolved.
+- **Open question:** *Who owns a machine's memory, and can it be asked to forget?*
+
+#### An Uncomfortable Recommendation — *Existing seed expanded*
+- **Cast:** FRIDAY, Tony, Lunya, board pressure.
+- **Premise:** FRIDAY flags a risk in a commercially important product or partner that Tony would rather not hear. Tests whether an AI can challenge its operator — or only nag within its permissions.
+- **Open question:** *Can a system that cannot disagree with you ever protect you from yourself?*
+
+#### After the Incident — *Existing seed expanded*
+- **Cast:** Tony, Lunya, Aiko.
+- **Premise:** A hearing, memorial, or inquiry revisits Ultron — without bringing Ultron back. Natural place for **Aiko and Tony's first meeting**, and for Tony to account for what he actually changed. This can carry the universe's emotional centre.
+- **Open question:** *Can responsibility that big ever be repaid, or only practised differently?*
+
+### Wave 3 — Frontier questions
+
+#### A Second Opinion — *Existing seed expanded*
+- **Cast:** Lunya, Aiko, FRIDAY.
+- **Premise:** Lunya tests whether FRIDAY can genuinely challenge Tony's assumptions rather than just validate them. Aiko helps design the test; Lunya distrusts the design. Ties directly to FRIDAY's final question in *The Man Who Built Tomorrow*.
+- **Open question:** *Can an assistant ever give its operator a real second opinion?*
+
+#### Chain of Command — *New proposal*
+- **Cast:** Tony, Lunya, a first responder or clinician.
+- **Premise:** A high-stakes emergency where an autonomous or predictive system acts faster than a human can understand. Grounded — triage, infrastructure, or transport — not a superhero punch-up.
+- **Open question:** *How do you assign accountability to a decision made faster than comprehension?*
+
+#### The Ledger — *New proposal*
+- **Cast:** Aiko, Lunya, a data worker or community organiser.
+- **Premise:** The model's invisible supply chain: labelling, moderation, energy, water, e-waste. Confronts Aiko's vision of "more time to create" with who does the work that makes it possible.
+- **Open question:** *What does the convenience actually cost, and who lives outside the benefits?*
+
+#### The Unfinished — *New proposal*
+- **Cast:** Lunya, Aiko.
+- **Premise:** A quieter, hopeful closer. They build or protect something together — a local guide, a class, a creative constraint — despite not settling the debate. Ends the cycle on agency rather than argument.
+- **Open question:** *What can a sceptic and an optimist build together?*
+
+---
+
+## 4. Recommended writing order
+
+### The next three (in this order)
+
+1. **The Cost of Progress** — Aiko-centric. Introduce one displaced worker as a mirror for Aiko. Reveals the edge of her optimism and her working life.
+   - *Author decision before drafting:* Aiko's profession and workplace are **not canon**. Choose them deliberately and record them in the character sheet.
+2. **The Things We Delegate** — Lunya-centric. No new recurring character needed. Deepens her daily life and values and hints at what shaped her scepticism, without an info-dump flashback.
+   - *Author decision before drafting:* Lunya's profession, creative practice, or personal history is **not canon**. Avoid inventing it implicitly; whatever the story establishes becomes canon.
+3. **The Photograph That Wasn't Taken** — Re-pair Lunya and Aiko with a changed dynamic because of stories 1 and 2. Standalone, hopeful, still unresolved.
+
+### Overall arc (about 8–10 stories, alternating scale)
+
+**Personal** (*The Things We Delegate*, *The Echo*) → **Workplace** (*The Cost of Progress*, *The Photograph That Wasn't Taken*, *The Second Draft*) → **Institutional** (*A Human in the Loop*, *What FRIDAY Remembers*, *After the Incident*) → **Return** (*The Unfinished*).
+
+The next-three order above takes precedence if the two framings ever conflict.
+
+### After the next three
+
+- Start Wave 2 with **A Human in the Loop** or **After the Incident** — introducing at most one recurring institutional figure and bringing Aiko and Tony into the same room.
+- Keep every piece standalone-readable, but let consequences accumulate: Tony changed by the inquiry, Lunya changed by a personal loss, Aiko changed by meeting someone her optimism did not save.
+- Leave FRIDAY's personhood unresolved. Do not confirm self-awareness, disobedience, or independent motivation unless a deliberate story development earns it.
+
+---
+
+## 5. Craft guardrails for the next batch
+
+- **Rotate the lead.** Not every story should be Lunya interrogating someone. Let Aiko be challenged, let Tony be right once, let FRIDAY carry a story almost on her own.
+- **Give each story one concrete object or place** — dragonfly photo, park connector, board room, workshop, recording. The best moments in the existing stories are physical.
+- **End on a question, not a verdict.** Both published stories do this; it is a signature of the collection.
+- **Keep arguments defensible.** Each character should have a real position and an identifiable blind spot. Do not flatten the debate or make one side a strawman.
+- **Preserve the character guardrails in [character-sheet.md](character-sheet.md):** Lunya is not an anti-technology caricature; Aiko is not a corporate spokesperson; Tony remains fallible and his Ultron history stays part of him; FRIDAY's competence is not proof of personhood; Ultron remains backstory unless deliberately revisited.
+- **Introduce at most one new recurring figure per wave** so the cast stays tight — probably the child at the pond (aged up, only if earned) or a single worker/reviewer.
+- **Do not silently invent canon** — professions, ages, family histories, locations, or past events — from these notes. Label proposals as proposals until a story establishes them.
+- **Keep unresolved details unresolved** unless a story deliberately resolves them.
+
+---
+
+## 6. Checklist after publishing a story
+
+1. Add `stories/<slug>.md` in the established format (`# Title`, italic subtitle, metadata, optional `*Date: ...*` last line, transparency credit when applicable) and add a row to the README story table.
+2. Update [character-sheet.md](character-sheet.md): profiles, relationship map, beliefs matrix where relevant, open questions, and the story continuity log. Add any new character using the entry template and mark clearly what is newly established.
+3. Update this roadmap: mark the seed as written, note any new canon decisions, and adjust the recommended next stories.
+4. Run `python3 scripts/build_index.py` locally if needed (`--check` verifies it) — CI also rebuilds `index.json` on push.
+
+---
+
+*Planning notes only. Nothing here is canon until a published story says so.*
