@@ -7,6 +7,7 @@ Use --check to exit 1 if index.json is out of date (for CI).
 import json
 import re
 import sys
+import subprocess
 from datetime import datetime
 from pathlib import Path
 
@@ -41,16 +42,43 @@ def parse(path):
         "title": title,
         "summary": summary,
         "date": date,
+        "published_at": "",
         "words": len(text.split()),
         "path": "stories/" + path.name,
     }
 
 
 def build():
+    previous = {}
+    if OUT.exists():
+        try:
+            previous = {
+                item["slug"]: item.get("published_at", "")
+                for item in json.loads(OUT.read_text(encoding="utf-8")).get("stories", [])
+            }
+        except (ValueError, KeyError, TypeError):
+            pass
+
     stories = [parse(p) for p in sorted(STORIES.glob("*.md"))]
-    # newest first; undated stories last, then by title
-    stories.sort(key=lambda s: s["title"].lower())
-    stories.sort(key=lambda s: s["date"], reverse=True)
+    for story in stories:
+        # Prefer the original add-to-repository commit, not later edits.
+        try:
+            result = subprocess.run(
+                ["git", "log", "--diff-filter=A", "--format=%aI", "--", story["path"]],
+                cwd=ROOT, capture_output=True, text=True, check=False,
+            )
+            git_timestamp = next(
+                (line.strip() for line in result.stdout.splitlines() if line.strip()), ""
+            )
+        except OSError:
+            git_timestamp = ""
+        story["published_at"] = git_timestamp or previous.get(story["slug"], "")
+
+    # Newest publication first. Keep undated entries at the bottom.
+    stories.sort(
+        key=lambda s: (bool(s["published_at"]), s["published_at"] or s["date"], s["title"].lower()),
+        reverse=True,
+    )
     return json.dumps({"stories": stories}, indent=2, ensure_ascii=False) + "\n"
 
 
