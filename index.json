@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "slug": "the-echo",
+      "title": "The Echo",
+      "summary": "Lunya's grandmother hears her husband's voice every night, in a language he never spoke to her",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T01:49:45+08:00",
+      "words": 1555,
+      "path": "stories/the-echo.md"
+    },
+    {
       "slug": "mr-lims-reason",
       "title": "Mr Lim's Reason",
       "summary": "The man who made the decision finally explains it, and finds the explanation is not the same as an excuse",
