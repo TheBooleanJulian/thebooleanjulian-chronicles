@@ -82,26 +82,34 @@ button { font:inherit; color:inherit; }
 }
 
 /* library */
-main { max-width:680px; margin:0 auto; padding:48px 16px 64px; }
-.hero h1 {
-  margin:0; font:700 28px/32px var(--display); letter-spacing:.04em; text-transform:uppercase;
-}
-.hero p { margin:8px 0 0; color:var(--ink-muted); max-width:46ch; }
-.hairline { height:1px; margin:24px 0; border:0; background:linear-gradient(90deg, var(--cyan), var(--magenta)); opacity:.7; }
-.list { display:grid; gap:12px; margin:0; padding:0; list-style:none; }
-.card {
-  display:block; width:100%; text-align:left; text-decoration:none; color:inherit;
-  padding:16px; background:var(--surface-raised);
-  border:1px solid var(--line); border-radius:var(--radius-lg);
-  transition:box-shadow 120ms var(--ease), border-color 120ms var(--ease);
-}
-.card:hover { border-color:var(--cyan-ink); box-shadow:var(--glow-cyan); }
-.card h2 { margin:0 0 4px; font:600 16px/22px var(--sans); }
-.card p { margin:0 0 12px; color:var(--ink-muted); font-size:14px; line-height:20px; }
-.card .meta { display:flex; gap:12px; color:var(--ink-faint); }
+.library-layout { max-width:1040px; margin:0 auto; padding:54px 24px 72px; display:grid; grid-template-columns:minmax(0,1fr) 250px; gap:44px; align-items:start; }
+.library-layout main { min-width:0; padding:0; }
+.hero .eyebrow { margin:0 0 12px; color:var(--cyan-ink); }
+.hero h1 { margin:0; font:700 clamp(30px,4vw,40px)/1.08 var(--display); letter-spacing:.045em; text-transform:uppercase; }
+.hero p { margin:12px 0 0; color:var(--ink-muted); max-width:54ch; font-size:15px; line-height:1.7; }
+.hero .count { display:block; margin-top:18px; color:var(--ink-faint); }
+.hairline { height:1px; margin:28px 0 22px; border:0; background:linear-gradient(90deg, var(--cyan), var(--magenta)); opacity:.65; }
+.section-heading { display:flex; justify-content:space-between; align-items:center; margin:0 0 12px; color:var(--ink-faint); }
+.list { display:grid; gap:10px; margin:0; padding:0; list-style:none; }
+.card { display:block; width:100%; text-align:left; text-decoration:none; color:inherit; padding:17px 18px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-lg); transition:transform 140ms var(--ease), border-color 140ms var(--ease), background 140ms var(--ease); }
+.card:hover { border-color:var(--cyan-ink); background:var(--surface-raised); transform:translateY(-1px); }
+.card h2 { margin:0 0 5px; font:600 16px/22px var(--sans); }
+.card p { margin:0 0 13px; color:var(--ink-muted); font-size:14px; line-height:1.55; }
+.card .meta { display:flex; flex-wrap:wrap; gap:12px; color:var(--ink-faint); }
 .card .meta .read { color:var(--cyan-ink); }
+.library-aside { position:sticky; top:72px; padding-top:4px; }
+.cub { padding:18px; border:1px solid var(--line); border-radius:var(--radius-lg); background:var(--surface); }
+.cub .label { color:var(--cyan-ink); }
+.cub h2 { margin:12px 0 7px; font:600 18px/1.25 var(--display); letter-spacing:.02em; }
+.cub p { margin:0; color:var(--ink-muted); font-size:13px; line-height:1.65; }
+.cub .roster { display:flex; flex-wrap:wrap; gap:6px; margin:15px 0 17px; }
+.cub .roster span { padding:4px 7px; border:1px solid var(--line); border-radius:4px; color:var(--ink-muted); font:11px var(--mono); }
+.cub a { display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:600; text-decoration:none; }
+.cub a:hover { text-decoration:underline; }
 .state { padding:32px 0; color:var(--ink-muted); }
 .state .err { color:var(--danger); }
+@media (max-width:760px) { .library-layout { grid-template-columns:1fr; gap:22px; padding:36px 18px 56px; } .library-aside { position:static; } .cub { padding:16px; } }
+
 
 /* reader */
 article {
@@ -123,7 +131,6 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
 .end { margin-top:3em; display:flex; justify-content:space-between; align-items:center; gap:12px; color:var(--ink-faint); }
 
 @media (max-width:520px) {
-  main { padding-top:32px; }
   article { padding-top:32px; }
 }
 @media (prefers-reduced-motion:reduce) {
@@ -243,18 +250,20 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
   }
   function showLibrary() {
     current = null; document.title = "Chronicles · TheBooleanJulian"; setChrome(false, "Chronicles");
-    var html = '<main><section class="hero"><h1>Chronicles</h1>' +
-      '<p>Short stories and reflections on technology, creativity and society, by TheBooleanJulian.</p></section>' +
-      '<hr class="hairline">';
-    if (stories === null) { view.innerHTML = html + '<div class="state"><span class="err">Could not load stories.</span> Check your connection and <a href="#/" id="retry">try again</a>.</div></main>'; $("retry").onclick = function (e) { e.preventDefault(); boot(); }; return; }
-    if (!stories.length) { view.innerHTML = html + '<div class="state">Loading stories&hellip;</div></main>'; return; }
-    html += '<ul class="list">' + stories.map(function (s) {
+    var html = '<div class="library-layout"><main><section class="hero">' +
+      '<p class="eyebrow label">THEBOOLEANJULIAN · STORY COLLECTION</p><h1>Chronicles</h1>' +
+      '<p>Short stories and reflections on technology, creativity, and society. A growing collection of conversations, characters, and ideas.</p>' +
+      '<span class="count mono">' + stories.length + (stories.length === 1 ? ' STORY' : ' STORIES') + ' · UPDATED AS THE COLLECTION GROWS</span></section>' +
+      '<hr class="hairline"><div class="section-heading label"><span>THE STORIES</span><span class="mono">01 — ' + String(stories.length).padStart(2, "0") + '</span></div>';
+    if (stories === null) { view.innerHTML = html + '<div class="state"><span class="err">Could not load stories.</span> Check your connection and <a href="#/" id="retry">try again</a>.</div></main></div>'; $("retry").onclick = function (e) { e.preventDefault(); boot(); }; return; }
+    if (!stories.length) { view.innerHTML = html + '<div class="state">Loading stories&hellip;</div></main></div>'; return; }
+    html += '<ul class="list">' + stories.map(function (s, i) {
       var pos = store("chron.pos." + s.slug), pct = pos ? Math.round(pos * 100) : 0;
       var status = pct >= 97 ? "Finished" : pct > 2 ? "Resume " + pct + "%" : "";
       return '<li><a class="card" href="#/' + encodeURIComponent(s.slug) + '"><h2>' + esc(s.title) + '</h2>' +
         (s.summary ? "<p>" + esc(s.summary) + "</p>" : "") +
         '<div class="meta mono"><span>' + readTime(s.words) + "</span>" + (s.date ? "<span>" + s.date + "</span>" : "") + (status ? '<span class="read">' + status + "</span>" : "") + "</div></a></li>";
-    }).join("") + "</ul></main>";
+    }).join("") + '</ul></main><aside class="library-aside"><section class="cub"><span class="label">WORLD GUIDE</span><h2>Chronicles Universe Bible</h2><p>Meet the characters, explore their relationships, and follow the threads connecting stories across the universe.</p><div class="roster"><span>Lunya</span><span>Aiko</span><span>Tony Stark</span><span>FRIDAY</span><span>Ultron</span></div><a href="https://github.com/TheBooleanJulian/thebooleanjulian-chronicles/blob/main/worldbuilding/character-sheet.md" target="_blank" rel="noopener noreferrer">Explore the character bible <span aria-hidden="true">↗</span></a></section></aside></div>';
     view.innerHTML = html;
     window.scrollTo(0, 0);
   }
