@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "slug": "try-again",
+      "title": "Try Again",
+      "summary": "Lunya hands a student the sentence that once saved her, and is not sure it still works",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T01:19:50+08:00",
+      "words": 1625,
+      "path": "stories/try-again.md"
+    },
+    {
       "slug": "a-human-in-the-loop",
       "title": "A Human in the Loop",
       "summary": "Aiko finds her own name on a mistake she never saw",
