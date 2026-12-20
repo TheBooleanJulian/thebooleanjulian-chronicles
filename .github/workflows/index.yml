@@ -16,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # full history so build_index.py can keep original published_at timestamps
       - run: python3 scripts/build_index.py
       - name: Commit index.json if it changed
         run: |
