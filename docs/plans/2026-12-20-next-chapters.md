@@ -35,7 +35,7 @@ Kopitiam and hawker centres (kopi-o, a queue for chicken rice), HDB void decks a
 - **New character:** none. **Tony:** none.
 - **Open question:** *What makes oversight real: time, authority, information, or someone who has done the work by hand?*
 
-### 2. Try Again — lead: Lunya
+### 2. Try Again — lead: Lunya — *written 21 Dec 2026*
 - **Object/place:** a flawless, empty essay; Lunya's classroom after school, or the void deck where the student waits for tuition.
 - **Premise:** A student submits an essay Lunya suspects is AI-written but cannot prove. Instead of accusing her, Lunya has to decide whether to say what her own teacher said: *"You are hiding. Try again."* The student's defence is about pressure from tuition, parents and grades, and it is a good one.
 - **Depth:** Lunya's teaching and school life; the limit of her principles when a student pays for them.
