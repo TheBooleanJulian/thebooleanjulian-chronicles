@@ -14,6 +14,7 @@ The collection brings ideas to life through accessible storytelling, contrasting
 |---|---|
 | [A Walk in the Park](stories/a-walk-in-the-park.md) | Lunya, a staunch critic of AI, and Aiko, an enthusiastic innovator, debate the role of artificial intelligence in everyday life. |
 | [The Man Who Built Tomorrow](stories/the-man-who-built-tomorrow.md) | Lunya challenges Tony Stark over his reliance on AI, exploring technological ambition, human responsibility, oversight, and the risks of unchecked automation. |
+| [The Cost of Progress](stories/the-cost-of-progress.md) | Aiko's small publisher adopts an AI production suite to survive. When a colleague is made redundant, Aiko confronts who actually pays for the progress. |
 
 ## Worldbuilding
 
