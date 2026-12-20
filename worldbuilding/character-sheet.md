@@ -359,7 +359,7 @@ These are useful planning prompts. They are deliberately unanswered until a futu
 
 ## 9. Future story connection opportunities
 
-These are optional story seeds, not canon.
+These are optional story seeds, not canon. The expanded slate, depth-first strategy, and recommended writing order are maintained in [future-directions.md](future-directions.md).
 
 | Story seed | Characters | What it could develop |
 |---|---|---|
