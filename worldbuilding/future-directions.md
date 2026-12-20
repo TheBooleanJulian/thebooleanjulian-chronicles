@@ -4,7 +4,7 @@
 > Everything in this document is a **proposal, not canon**, until a published story establishes it.
 > For established facts, character guardrails, continuity rules, and the continuity log, read [character-sheet.md](character-sheet.md) first.
 >
-> **Current status (20 December 2026):** *The Cost of Progress*, *The Things We Delegate*, and *The Photograph That Wasn't Taken* have been published, completing the initial next-three sequence. **Direction updated:** the stories now centre the local cast, with Singapore implied through detail, light Singlish in dialogue and Tony as an occasional visitor. *A Human in the Loop* and *Try Again* were published on 21 December 2026. See §0 and the revised order in §4. The full plan is in [docs/plans/2026-12-20-next-chapters.md](../docs/plans/2026-12-20-next-chapters.md).
+> **Current status (20 December 2026):** *The Cost of Progress*, *The Things We Delegate*, and *The Photograph That Wasn't Taken* have been published, completing the initial next-three sequence. **Direction updated:** the stories now centre the local cast, with Singapore implied through detail, light Singlish in dialogue and Tony as an occasional visitor. *A Human in the Loop*, *Try Again* and *Mr Lim's Reason* were published on 21 December 2026. See §0 and the revised order in §4. The full plan is in [docs/plans/2026-12-20-next-chapters.md](../docs/plans/2026-12-20-next-chapters.md).
 
 ## 0. Setting, voice and Tony's role (author decisions, 20 December 2026)
 
@@ -154,7 +154,7 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 
 1. **A Human in the Loop** — *Written* ([stories/a-human-in-the-loop.md](../stories/a-human-in-the-loop.md)).
 2. **Try Again** — *Written* ([stories/try-again.md](../stories/try-again.md)). Introduced Jia Hui; Tony appeared only as a quoted viral clip.
-3. **Mr Lim's Reason** (lead: Mr Lim, with Aiko). His side of the decision and who he answers to. Tony appears as a recorded talk Mr Lim keeps quoting. No new character.
+3. **Mr Lim's Reason** — *Written* ([stories/mr-lims-reason.md](../stories/mr-lims-reason.md)). No new character; Tony via a recorded talk.
 4. **The Echo** (leads: Lunya and Aiko). A grandparent finds comfort in a voice companion built from old voice notes, which cannot handle her dialect. New character: the grandparent. Whose family she belongs to, and her dialect, are open decisions.
 
 *Parked:* **After the Incident**, **What FRIDAY Remembers**, **An Uncomfortable Recommendation** and **A Second Opinion** are Tony/FRIDAY-led and stay parked while the local cast deepens. **The Second Draft** remains available.

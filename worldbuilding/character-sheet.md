@@ -159,7 +159,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - What is Aiko's exact job title and day-to-day work at the publisher?
 - What does she do next with the "Transition options for production staff" document, and does Mr Lim listen?
 - Does Mr Lim agree to the slower, checked workflow, and who does the hand-checking if he does?
-- Does she ask Mr Lim for Mei's return in writing, as Mei told her to? (Mei found new work: the logistics admin job.)
+- Does Mei accept the freelance offer that Aiko's Option D led to?
 - Has she experienced technology failing someone she cares about before Mei?
 - What is the limit of her optimism now?
 - Does she and Lunya's friendship ever suffer because of their disagreements?
@@ -196,7 +196,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - **Lunya:** No meeting established.
 
 **Open character questions**
-- Does she ever go back to the publisher, even part-time, if Mr Lim puts it in writing?
+- Does she accept Mr Lim's written freelance offer (two afternoons a week, paid by the page, one quarter)?
 - Does she keep in touch with Aiko beyond this one call? (She said "next time you buy lunch.")
 - What was her life outside the publisher? Only what a future story establishes becomes canon.
 
@@ -211,6 +211,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Closes the meeting-room door when delivering the redundancy news.
 - Explains Aiko's retention as overseeing the new workflow, without quite meeting her eye.
 - Not portrayed as a cartoon villain; the story leaves his reasoning mostly unspoken.
+- In Mr Lim's Reason (told from his point of view): he has drunk kopi-o kosong at the same cracked marble kopitiam table across from the studio every weekday for nineteen years; his late father's printing shop was next door (now a phone repair shop). Last October the landlord raised the rent and the biggest client left for a cheaper overseas software-led firm; he took a bank loan he personally guaranteed, putting his flat at risk. A government digital-adoption grant (unnamed) paying half the software cost, with a deadline, shaped the timing of the pilot. He kept rewatching a Tony Stark talk as justification. He admits he did not ask Mei because he was afraid she would say yes, which would have made the decision visibly his; he let the report decide. He agrees to 150 pages a day (a compromise on Aiko's 120) and emails Mei a written freelance offer (two afternoons a week, paid by the page, one quarter), ending with *"sorry I didn't ask the first time."* He promises to tell her face to face if it doesn't work out.
 - In A Human in the Loop he reads the suite's "average review time" aloud like a score, first treats the wrong key as a typo to fix with a correction slip, then accepts it is more and says he will call the schools himself. He asks "who pays for the checking" and tells Aiko to send him the numbers; his answer is neither yes nor no. He nearly says that the error rate was higher "when Mei was" there and stops.
 
 **Relationships**
@@ -218,8 +219,9 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - **Mei:** Made her role redundant.
 
 **Open character questions**
-- How does he respond to Aiko's "Transition options for production staff" document?
-- Was the studio genuinely close to closing? Aiko says it was three months from closing last year; that is her account, not independently established.
+- Will the 150-pages-a-day workflow and Mei's freelance checking keep the bank and the clients satisfied?
+- Will he keep his promise to tell Mei face to face if the arrangement ends?
+- The studio's financial danger is now established from his side (rent rise, lost client, personally guaranteed loan); the exact months to closing remain Aiko's figure.
 
 **Writing guardrail:** Do not flatten Mr Lim into a sneering executive. The story's point is that the decision was made by ordinary people who found it quicker not to ask who would pay.
 
@@ -470,7 +472,7 @@ These are useful planning prompts. They are deliberately unanswered until a futu
 - Does Aiko know Tony, or will a future story introduce them?
 - What happens to Aiko's "Transition options for production staff" document, and does she stay in touch with Mei?
 - Will Mei ever return to the publisher? (She now works at the logistics firm.)
-- Does Mr Lim slow the workflow after the page 62 error, and what does it cost the studio?
+- Does Mei accept Mr Lim's freelance offer, and does the 150-pages-a-day compromise hold?
 - What did Tony change after the Ultron incident?
 - How much operational independence does FRIDAY have?
 - What are FRIDAY's memory, privacy, and recording boundaries?
@@ -531,6 +533,7 @@ Update this section after each new story.
 | The Things We Delegate | Lunya, Aiko; a fruit seller (incidental) | Establishes Lunya as a teacher of eleven years who writes a model first draft each term. Her phone dies and she gets lost without map apps, prompting her to admit she has delegated other things too, including first-draft writing. Aiko helps her distinguish extension from atrophy; Lunya writes the next model first draft unaided (still using navigation apps for some journeys). |
 | The Photograph That Wasn't Taken | Lunya, Aiko; unnamed teenage photographer (implied to be the child at the pond, older) | Aiko exhibits *Afternoon, Unedited* in a park photography show's Straight Frame category. A teenage girl exhibits a generated dragonfly image, *The Pond, Remembered*, in Open Canvas. Lunya questions what the image remembers, prefers the girl's blurry real dragonfly photo, and chooses not to photograph a dragonfly at the pond. The question of captured vs invented moments stays open. |
 | A Human in the Loop | Aiko, Mei, Mr Lim | Aiko, now the approving reviewer, finds her name on a wrong answer key (page 62, Q14) approved in 9 seconds. Mei, who took the logistics job, passes on her checking habit and says to ask Mr Lim in writing. Aiko proposes a slower, checked workflow; Mr Lim asks who pays and says "send me" the numbers. Nothing is resolved. |
+| Mr Lim's Reason | Mr Lim (POV), Aiko; Tony via a recorded talk | Establishes Mr Lim's kopitiam routine, his father's former printing shop, the rent rise, the lost client and the loan he personally guaranteed, and an unnamed digital-adoption grant that set the pilot's timing. He admits he didn't ask Mei because he feared she would say yes. Aiko separates Tony's point (stand still and someone else automates you) from the excuse (it never said who inside gets asked). Agrees to 150 pages a day and emails Mei a written freelance offer with an apology. Mei's answer is unknown. |
 | Try Again | Lunya, Jia Hui (new); Tony quoted via a viral clip | Introduces Jia Hui, Lunya's student. Lunya questions her impersonal essay without accusing her, writes "You are hiding. Try again." plus an offer to read an unmarked messy draft, and concedes that only results get marked. Jia Hui later leaves a handwritten crossed-out page. How it will be graded stays open. Lunya mentions arguing with Tony in person about tools. |
 
 ---

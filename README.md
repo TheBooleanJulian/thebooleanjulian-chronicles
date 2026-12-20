@@ -19,6 +19,7 @@ The collection brings ideas to life through accessible storytelling, contrasting
 | [The Photograph That Wasn't Taken](stories/the-photograph-that-wasnt-taken.md) | At a park photography exhibition, Lunya and Aiko weigh Aiko's unedited photo and a girl's generated dragonfly image — and the blurry real photo nobody entered. |
 | [A Human in the Loop](stories/a-human-in-the-loop.md) | A wrong answer in a workbook key goes out under Aiko's approval, nine seconds after she opened it. She phones Mei to learn the checking habit nobody wrote down. |
 | [Try Again](stories/try-again.md) | A student hands Lunya a flawless, empty essay. Lunya gives her the words her own teacher once gave her, then has to ask whether they are fair when only the result gets marked. |
+| [Mr Lim's Reason](stories/mr-lims-reason.md) | At his kopitiam table, Mr Lim tells Aiko why he never asked Mei what she wanted, and why a Tony Stark talk was never really his reason. |
 
 ## Worldbuilding
 
