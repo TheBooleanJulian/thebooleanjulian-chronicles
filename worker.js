@@ -4,8 +4,8 @@
 //   GET  /healthz            DB check
 //   everything else          web/
 //
-// Data: schema chronicles in the shared Supabase project (thebooleanjulian-db migration 20261221090000), reached
-// through the Hyperdrive config "chronicles-db" as role chronicles_app (select, insert, update on story_reads only).
+// Data: schema thebooleanjulian_chronicles in the shared Supabase project (thebooleanjulian-db migration 20261221090000), reached
+// through the Hyperdrive config "thebooleanjulian-chronicles-db" as role thebooleanjulian_chronicles_app (select, insert, update on story_reads only).
 // Until the Hyperdrive binding is added to wrangler.jsonc, GET returns empty counts and POST returns 503, so the
 // reader simply shows no counts. No secrets.
 import { withDb, dbCheck } from 'thebooleanjulian-bot-core/db';
@@ -29,14 +29,14 @@ export async function publishedSlugs(fetchImpl = fetch) {
 }
 
 export async function allReads(sql) {
-  const rows = await sql`select slug, reads from chronicles.story_reads`;
+  const rows = await sql`select slug, reads from thebooleanjulian_chronicles.story_reads`;
   return Object.fromEntries(rows.map((r) => [r.slug, Number(r.reads)]));
 }
 
 export async function addRead(sql, slug) {
   const rows = await sql`
-    insert into chronicles.story_reads (slug, reads) values (${slug}, 1)
-    on conflict (slug) do update set reads = chronicles.story_reads.reads + 1, updated_at = now()
+    insert into thebooleanjulian_chronicles.story_reads (slug, reads) values (${slug}, 1)
+    on conflict (slug) do update set reads = thebooleanjulian_chronicles.story_reads.reads + 1, updated_at = now()
     returning reads`;
   return Number(rows[0].reads);
 }

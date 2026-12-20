@@ -58,11 +58,11 @@ test('without a database binding the reader still works and shows no counts', as
   assert.equal(await (await call(env, '/')).text(), 'reader');
 });
 
-test('queries are scoped to the chronicles schema', async () => {
+test('queries are scoped to the thebooleanjulian_chronicles schema', async () => {
   const sql = fakeSql({});
   await allReads(sql);
   await addRead(sql, 'the-echo');
-  assert.ok(sql.calls.every((t) => t.includes('chronicles.story_reads')));
+  assert.ok(sql.calls.every((t) => t.includes('thebooleanjulian_chronicles.story_reads')));
 });
 
 test('unknown API paths 404; everything else is the reader', async () => {

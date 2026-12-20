@@ -42,7 +42,7 @@ The collection brings ideas to life through accessible storytelling, contrasting
 
 Branch flow is `feature/*` → `dev` → `main`. Cloudflare Workers Builds deploys `main` with `npx wrangler deploy`. The Worker serves `web/` and adds one small API in `worker.js`:
 
-- **Read counter:** `GET /api/reads` returns every story's count; `POST /api/reads/<slug>` adds one (the reader sends it once per browser per story, and only for slugs listed in `index.json` on `main`). Counts live in schema `chronicles` of the shared Supabase project ([thebooleanjulian-db](https://github.com/TheBooleanJulian/thebooleanjulian-db)), reached through a Hyperdrive config as role `chronicles_app`. No cookies or personal data are stored. Until the Hyperdrive line in `wrangler.jsonc` is filled in, the counter is off and the reader shows no counts.
+- **Read counter:** `GET /api/reads` returns every story's count; `POST /api/reads/<slug>` adds one (the reader sends it once per browser per story, and only for slugs listed in `index.json` on `main`). Counts live in schema `thebooleanjulian_chronicles` of the shared Supabase project ([thebooleanjulian-db](https://github.com/TheBooleanJulian/thebooleanjulian-db)), reached through a Hyperdrive config as role `thebooleanjulian_chronicles_app`. No cookies or personal data are stored. Until the Hyperdrive line in `wrangler.jsonc` is filled in, the counter is off and the reader shows no counts.
 - `GET /healthz` checks the database.
 - Tests: `npm install && npm test`.
 Live at https://chronicles.thebooleanjulian.dev (custom domain declared in `wrangler.jsonc`; the first deploy creates the DNS record, provided `thebooleanjulian.dev` is a zone on the same Cloudflare account).
