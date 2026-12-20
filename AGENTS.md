@@ -1,0 +1,39 @@
+# AGENTS.md — TheBooleanJulian Chronicles
+
+A personal collection of standalone short stories and reflections exploring technology, creativity, society, and the human experience, built around a shared story universe. Live reader: https://chronicles.thebooleanjulian.dev (Cloudflare Workers serving `web/`).
+
+## Read these first, in order
+
+1. `README.md` — repository layout, story format, deployment, how to add a story.
+2. `worldbuilding/character-sheet.md` — established canon, character profiles, writing guardrails, continuity rules, open questions, continuity log.
+3. `worldbuilding/future-directions.md` — current creative strategy, themes worth opening, story slate, recommended writing order, craft guardrails.
+
+## Canon policy
+
+- Published stories and the canon sections of `worldbuilding/character-sheet.md` are **established canon**.
+- Everything in `worldbuilding/future-directions.md` is **proposal only**. Do not treat professions, ages, family histories, locations, new characters, or new relationships from planning notes as established facts.
+- Keep proposals labelled as proposals until a published story establishes them.
+- Preserve the character guardrails: Lunya is not an anti-technology caricature; Aiko is not an unquestioning AI evangelist; Tony remains fallible and his Ultron history stays part of him; FRIDAY's competence and recording behaviour do not prove consciousness or autonomy; Ultron remains backstory and is not returned or connected to FRIDAY without a deliberate story establishing it.
+- Keep unresolved details unresolved unless a story deliberately resolves them. Do not contradict earlier encounters or tracked first meetings.
+- When a story establishes a new fact, update `worldbuilding/character-sheet.md` (profiles, relationships, belief matrix where relevant, open questions, continuity log) and the story table in `README.md`.
+
+## Current creative direction (as of December 2026)
+
+- **Depth first:** deepen the existing characters — especially Lunya and Aiko — before expanding the ensemble. Allow only small, purposeful breadth: at most one new character per story, used as a mirror for an existing character; at most one new recurring figure per two stories.
+- **Next three stories, in order:** `The Cost of Progress` → `The Things We Delegate` → `The Photograph That Wasn't Taken`. See `worldbuilding/future-directions.md` for cast, focus, and open questions.
+- **Tony and FRIDAY:** do not expand them yet; FRIDAY's ambiguity is an asset. Do not force a callback of the child at the pond.
+- **Craft:** rotate the lead; ground each story in one concrete object or place; keep arguments defensible and characters intellectually honest; end on a question, not a verdict; keep every story standalone-readable while letting consequences accumulate.
+
+## Adding or editing stories
+
+- Follow the format in `README.md`: `stories/<slug>.md` starting with `# Title`, followed by an italic `*subtitle*` (required for the reader preview), metadata, and an optional last line `*Date: 20 December 2026*` for sorting. Keep the transparency credit convention used by published stories when applicable.
+- Add a row to the README story table.
+- `index.json` is rebuilt automatically on push by `.github/workflows/index.yml` when `stories/**` or `scripts/build_index.py` changes on `main` or `dev`. Locally: `python3 scripts/build_index.py` (`--check` verifies it is current).
+- After publishing, update `worldbuilding/character-sheet.md`, `worldbuilding/future-directions.md`, and the README story table.
+
+## Repository workflow
+
+- Branch flow: `feature/* → dev → main`. Never push directly to `main`. `dev` may lag behind `main`; check branch state first, and if `dev` is stale, base the feature branch on `main` (or bring `dev` up to date first) so the eventual `dev → main` PR contains only the new work.
+- Use Conventional Commit messages (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
+- `main` is deployed by Cloudflare Workers Builds (`npx wrangler deploy`); the Worker serves `web/` only. The web reader fetches `index.json` for the library and `worldbuilding/character-sheet.md` for the Universe Bible page.
+- Do not commit OS metadata files such as `desktop.ini` or `.DS_Store`.
