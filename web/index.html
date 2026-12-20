@@ -220,10 +220,10 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
         while (i < lines.length && !/^```/.test(lines[i])) code.push(lines[i++]);
         i++; out.push("<pre><code>" + esc(code.join("\n")) + "</code></pre>"); continue;
       }
-      if (i + 1 < lines.length && /^\\s*\\|?.+\\|.+\\|?\\s*$/.test(l) && /^\\s*\\|?\\s*:?-{3,}:?\\s*(\\|\\s*:?-{3,}:?\\s*)+\\|?\\s*$/.test(lines[i+1])) {
+      if (i + 1 < lines.length && /^\s*\|?.+\|.+\|?\s*$/.test(l) && /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(lines[i+1])) {
         var rows = [l]; i += 2;
-        while (i < lines.length && /^\\s*\\|?.+\\|.+\\|?\\s*$/.test(lines[i])) rows.push(lines[i++]);
-        function cells(row) { return row.trim().replace(/^\\|/, "").replace(/\\|$/, "").split("|").map(function (x) { return x.trim(); }); }
+        while (i < lines.length && /^\s*\|?.+\|.+\|?\s*$/.test(lines[i])) rows.push(lines[i++]);
+        function cells(row) { return row.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(function (x) { return x.trim(); }); }
         var head = cells(rows[0]);
         var table = "<table><thead><tr>" + head.map(function (x) { return "<th>" + inline(x) + "</th>"; }).join("") + "</tr></thead><tbody>";
         rows.slice(1).forEach(function (row) { table += "<tr>" + cells(row).map(function (x) { return "<td>" + inline(x) + "</td>"; }).join("") + "</tr>"; });
