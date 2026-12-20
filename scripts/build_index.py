@@ -25,10 +25,9 @@ def parse(path):
             if m:
                 title, seen_title = m.group(1), True
             continue
-        if line:  # first non-empty line after the title, if it is *italic*
-            m = re.match(r"^\*([^*].*[^*]|[^*])\*$", line)
-            if m:
-                summary = m.group(1)
+        if line:  # first non-empty line after the title is the optional italic subtitle
+            if line.startswith("*") and line.endswith("*") and not line.startswith("**"):
+                summary = line[1:-1].strip()
             break
     date = ""
     m = re.search(r"^\*?Date:\s*(\d{1,2} \w+ \d{4})\*?\s*$", text, re.MULTILINE)
