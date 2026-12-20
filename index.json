@@ -1,0 +1,12 @@
+{
+  "stories": [
+    {
+      "slug": "a-walk-in-the-park",
+      "title": "A Walk in the Park",
+      "summary": "A Conversation Between Two Perspectives on AI",
+      "date": "2026-12-20",
+      "words": 988,
+      "path": "stories/a-walk-in-the-park.md"
+    }
+  ]
+}

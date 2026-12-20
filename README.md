@@ -16,7 +16,19 @@ The collection brings ideas to life through accessible storytelling, contrasting
 
 ## Reading
 
-Stories are written in Markdown. Open any story in the `stories/` directory to read it directly on GitHub.
+- **Web reader:** a minimal, single-file reader lives in `web/` and is deployed to Cloudflare Workers (static assets, see `wrangler.jsonc`). It reads stories from this repository, so a new story appears without redeploying.
+- **On GitHub:** stories are written in Markdown. Open any file in `stories/` to read it directly.
+
+## Adding a story
+
+1. Add `stories/<slug>.md`. Start with `# Title`, then an optional `*one-line summary*`. An optional last line `*Date: 20 December 2026*` sets the sort date.
+2. Add a row to the table above.
+3. `index.json` is rebuilt automatically on push by `.github/workflows/index.yml`. To rebuild locally: `python3 scripts/build_index.py` (`--check` verifies it is current).
+
+## Deployment
+
+Branch flow is `feature/*` → `dev` → `main`. Cloudflare Workers Builds deploys `main` with `npx wrangler deploy`; the Worker serves `web/` only.
+Live at https://chronicles.thebooleanjulian.dev (custom domain declared in `wrangler.jsonc`; the first deploy creates the DNS record, provided `thebooleanjulian.dev` is a zone on the same Cloudflare account).
 
 ## Contributing
 

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chronicles · TheBooleanJulian</title>
+<meta name="description" content="A minimal reader for TheBooleanJulian Chronicles, short stories and reflections.">
+<meta name="color-scheme" content="dark light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Julian Unified UI tokens (tbj-brand/tokens/unified.json) */
+:root, [data-theme="dark"] {
+  --bg:#05060d; --surface:#0b0e1a; --surface-raised:#121629; --surface-overlay:#1a2040;
+  --line:#262d52; --line-strong:#6370b6;
+  --ink:#e8ecff; --ink-muted:#9ca5d4; --ink-faint:#8089bd;
+  --cyan:#00e5ff; --magenta:#ff2bd6; --cyan-ink:#19e6ff; --magenta-ink:#ff6be2;
+  --cyan-tint:rgba(0,229,255,.10); --on-accent:#02101a;
+  --danger:#ff6482;
+  --glow-cyan:0 0 0 1px rgba(0,229,255,.55), 0 0 18px rgba(0,229,255,.30);
+  color-scheme: dark;
+}
+[data-theme="light"] {
+  --bg:#f3f5ff; --surface:#ffffff; --surface-raised:#eaeefc; --surface-overlay:#dde3f9;
+  --line:#cdd4f0; --line-strong:#6c76a8;
+  --ink:#0b1030; --ink-muted:#414a78; --ink-faint:#5a6391;
+  --cyan:#00c8e8; --magenta:#f01fc8; --cyan-ink:#00657d; --magenta-ink:#a8008a;
+  --cyan-tint:rgba(0,101,125,.08); --on-accent:#02101a;
+  --danger:#c4003a;
+  --glow-cyan:0 0 0 1px rgba(0,101,125,.60), 0 4px 14px rgba(0,200,232,.28);
+  color-scheme: light;
+}
+:root {
+  --display:"Chakra Petch","Rajdhani",system-ui,sans-serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"Cascadia Code",Consolas,monospace;
+  --radius-md:6px; --radius-lg:10px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --read-size:19px;
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body {
+  margin:0; background:var(--bg); color:var(--ink);
+  font:400 15px/1.5 var(--sans);
+  min-height:100vh; min-height:100dvh;
+}
+a { color:var(--cyan-ink); }
+button { font:inherit; color:inherit; }
+:focus-visible { outline:2px solid var(--cyan-ink); outline-offset:2px; }
+.label {
+  font:600 11px/14px var(--display); letter-spacing:.14em; text-transform:uppercase;
+}
+.mono { font-family:var(--mono); font-size:11.5px; letter-spacing:.02em; font-weight:500; }
+.muted { color:var(--ink-muted); }
+
+/* top bar */
+.bar {
+  position:sticky; top:0; z-index:5;
+  display:flex; align-items:center; gap:8px;
+  height:48px; padding:0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
+  background:var(--bg); border-bottom:1px solid var(--line);
+}
+.bar .brand { flex:1; min-width:0; display:flex; align-items:center; gap:10px; }
+.bar .title { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.btn {
+  height:32px; min-width:32px; padding:0 10px;
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  background:transparent; border:1px solid var(--line-strong); border-radius:var(--radius-md);
+  cursor:pointer; transition:box-shadow 120ms var(--ease), background 120ms var(--ease);
+}
+.btn:hover { background:var(--cyan-tint); box-shadow:var(--glow-cyan); }
+.btn[hidden] { display:none; }
+.progress {
+  position:absolute; left:0; bottom:-1px; height:2px; width:100%;
+  background:transparent; pointer-events:none;
+}
+.progress i {
+  display:block; height:100%; width:0%;
+  background:linear-gradient(90deg, var(--cyan), var(--magenta));
+}
+
+/* library */
+main { max-width:680px; margin:0 auto; padding:48px 16px 64px; }
+.hero h1 {
+  margin:0; font:700 28px/32px var(--display); letter-spacing:.04em; text-transform:uppercase;
+}
+.hero p { margin:8px 0 0; color:var(--ink-muted); max-width:46ch; }
+.hairline { height:1px; margin:24px 0; border:0; background:linear-gradient(90deg, var(--cyan), var(--magenta)); opacity:.7; }
+.list { display:grid; gap:12px; margin:0; padding:0; list-style:none; }
+.card {
+  display:block; width:100%; text-align:left; text-decoration:none; color:inherit;
+  padding:16px; background:var(--surface-raised);
+  border:1px solid var(--line); border-radius:var(--radius-lg);
+  transition:box-shadow 120ms var(--ease), border-color 120ms var(--ease);
+}
+.card:hover { border-color:var(--cyan-ink); box-shadow:var(--glow-cyan); }
+.card h2 { margin:0 0 4px; font:600 16px/22px var(--sans); }
+.card p { margin:0 0 12px; color:var(--ink-muted); font-size:14px; line-height:20px; }
+.card .meta { display:flex; gap:12px; color:var(--ink-faint); }
+.card .meta .read { color:var(--cyan-ink); }
+.state { padding:32px 0; color:var(--ink-muted); }
+.state .err { color:var(--danger); }
+
+/* reader */
+article {
+  max-width:38rem; margin:0 auto;
+  padding:48px 20px 96px;
+  font-size:var(--read-size); line-height:1.75;
+}
+article h1 { font:700 28px/32px var(--display); letter-spacing:.04em; text-transform:uppercase; margin:0 0 12px; }
+article h2 { font:600 20px/26px var(--display); letter-spacing:.02em; margin:2.2em 0 .6em; }
+article h3 { font:600 16px/22px var(--sans); margin:1.8em 0 .5em; }
+article p { margin:0 0 1.15em; }
+article p em:only-child { color:var(--ink-muted); }
+article hr { border:0; height:1px; background:var(--line); margin:2.2em 0; }
+article blockquote { margin:0 0 1.15em; padding:0 0 0 16px; border-left:2px solid var(--line-strong); color:var(--ink-muted); }
+article ul, article ol { margin:0 0 1.15em; padding-left:1.4em; }
+article code { font:400 .85em var(--mono); background:var(--surface-raised); padding:.1em .35em; border-radius:2px; }
+article pre { margin:0 0 1.15em; padding:12px 16px; overflow-x:auto; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-md); }
+article pre code { background:none; padding:0; font-size:13px; line-height:18px; }
+.end { margin-top:3em; display:flex; justify-content:space-between; align-items:center; gap:12px; color:var(--ink-faint); }
+
+@media (max-width:520px) {
+  main { padding-top:32px; }
+  article { padding-top:32px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  * { transition:none !important; scroll-behavior:auto !important; }
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="brand">
+    <button class="btn" id="back" aria-label="Back to library" hidden>&larr; <span class="label">Library</span></button>
+    <span class="label title" id="barTitle">Chronicles</span>
+  </div>
+  <button class="btn" id="smaller" aria-label="Smaller text" hidden><span class="mono">A&minus;</span></button>
+  <button class="btn" id="larger" aria-label="Larger text" hidden><span class="mono">A+</span></button>
+  <button class="btn" id="theme" aria-label="Toggle light and dark theme"><span class="mono" id="themeLabel">Light</span></button>
+  <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+</header>
+<div id="view" aria-live="polite"></div>
+
+<script>
+"use strict";
+(function () {
+  var REPO = "TheBooleanJulian/thebooleanjulian-chronicles";
+  var BRANCH = "main";
+  var RAW = "https://raw.githubusercontent.com/" + REPO + "/" + BRANCH + "/";
+  var WPM = 230;
+
+  var $ = function (id) { return document.getElementById(id); };
+  var view = $("view");
+  var stories = [];     // {slug, path, title, summary, date, words, text (loaded on open)}
+  var current = null;   // slug being read
+
+  /* ---------- storage (always guarded) ---------- */
+  function store(key, val) {
+    try { if (val === undefined) return JSON.parse(localStorage.getItem(key)); localStorage.setItem(key, JSON.stringify(val)); } catch (e) { return null; }
+  }
+
+  /* ---------- theme + text size ---------- */
+  function applyTheme(t) {
+    document.documentElement.setAttribute("data-theme", t);
+    $("themeLabel").textContent = t === "dark" ? "Light" : "Dark";
+  }
+  var savedTheme = store("chron.theme");
+  applyTheme(savedTheme || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+  $("theme").onclick = function () {
+    var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    applyTheme(next); store("chron.theme", next);
+  };
+  var size = store("chron.size") || 19;
+  function applySize() { document.documentElement.style.setProperty("--read-size", size + "px"); }
+  applySize();
+  $("smaller").onclick = function () { size = Math.max(15, size - 1); store("chron.size", size); applySize(); };
+  $("larger").onclick = function () { size = Math.min(28, size + 1); store("chron.size", size); applySize(); };
+  $("back").onclick = function () { location.hash = "#/"; };
+
+  /* ---------- tiny markdown renderer ---------- */
+  function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function inline(s) {
+    s = esc(s);
+    s = s.replace(/`([^`]+)`/g, "<code>$1</code>");
+    s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s"]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+    s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    s = s.replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, "$1<em>$2</em>");
+    return s;
+  }
+  function render(md) {
+    var lines = md.replace(/\r\n?/g, "\n").split("\n");
+    var out = [], i = 0, m;
+    while (i < lines.length) {
+      var l = lines[i];
+      if (!l.trim()) { i++; continue; }
+      if (/^```/.test(l)) {
+        var code = []; i++;
+        while (i < lines.length && !/^```/.test(lines[i])) code.push(lines[i++]);
+        i++; out.push("<pre><code>" + esc(code.join("\n")) + "</code></pre>"); continue;
+      }
+      if ((m = /^(#{1,3})\s+(.*)$/.exec(l))) { out.push("<h" + m[1].length + ">" + inline(m[2]) + "</h" + m[1].length + ">"); i++; continue; }
+      if (/^(-{3,}|\*{3,}|_{3,})\s*$/.test(l)) { out.push("<hr>"); i++; continue; }
+      if (/^>\s?/.test(l)) {
+        var q = [];
+        while (i < lines.length && /^>\s?/.test(lines[i])) q.push(lines[i++].replace(/^>\s?/, ""));
+        out.push("<blockquote>" + render(q.join("\n")) + "</blockquote>"); continue;
+      }
+      if (/^\s*([-*+]|\d+\.)\s+/.test(l)) {
+        var ordered = /^\s*\d+\./.test(l), items = [];
+        while (i < lines.length && /^\s*([-*+]|\d+\.)\s+/.test(lines[i])) items.push("<li>" + inline(lines[i++].replace(/^\s*([-*+]|\d+\.)\s+/, "")) + "</li>");
+        out.push((ordered ? "<ol>" : "<ul>") + items.join("") + (ordered ? "</ol>" : "</ul>")); continue;
+      }
+      var p = [];
+      while (i < lines.length && lines[i].trim() && !/^(#{1,3}\s|```|>|\s*([-*+]|\d+\.)\s|(-{3,}|\*{3,}|_{3,})\s*$)/.test(lines[i])) p.push(lines[i++]);
+      out.push("<p>" + inline(p.join(" ")) + "</p>");
+    }
+    return out.join("\n");
+  }
+
+  /* ---------- data ---------- */
+  function getRaw(path) {
+    return fetch(RAW + path.split("/").map(encodeURIComponent).join("/")).then(function (r) {
+      if (!r.ok) throw new Error(r.status + " " + path);
+      return r;
+    });
+  }
+  function loadIndex() { // index.json is built by scripts/build_index.py
+    return getRaw("index.json").then(function (r) { return r.json(); }).then(function (d) { return d.stories; });
+  }
+  function loadText(s) {
+    if (s.text) return Promise.resolve(s.text);
+    return getRaw(s.path).then(function (r) { return r.text(); }).then(function (t) { s.text = t; return t; });
+  }
+
+  /* ---------- views ---------- */
+  function readTime(words) { return Math.max(1, Math.round(words / WPM)) + " min read"; }
+  function setChrome(reading, titleText) {
+    $("back").hidden = !reading; $("smaller").hidden = !reading; $("larger").hidden = !reading;
+    $("barTitle").textContent = titleText; $("bar").style.width = "0%";
+  }
+  function showLibrary() {
+    current = null; document.title = "Chronicles · TheBooleanJulian"; setChrome(false, "Chronicles");
+    var html = '<main><section class="hero"><h1>Chronicles</h1>' +
+      '<p>Short stories and reflections on technology, creativity and society, by TheBooleanJulian.</p></section>' +
+      '<hr class="hairline">';
+    if (stories === null) { view.innerHTML = html + '<div class="state"><span class="err">Could not load stories.</span> Check your connection and <a href="#/" id="retry">try again</a>.</div></main>'; $("retry").onclick = function (e) { e.preventDefault(); boot(); }; return; }
+    if (!stories.length) { view.innerHTML = html + '<div class="state">Loading stories&hellip;</div></main>'; return; }
+    html += '<ul class="list">' + stories.map(function (s) {
+      var pos = store("chron.pos." + s.slug), pct = pos ? Math.round(pos * 100) : 0;
+      var status = pct >= 97 ? "Finished" : pct > 2 ? "Resume " + pct + "%" : "";
+      return '<li><a class="card" href="#/' + encodeURIComponent(s.slug) + '"><h2>' + esc(s.title) + '</h2>' +
+        (s.summary ? "<p>" + esc(s.summary) + "</p>" : "") +
+        '<div class="meta mono"><span>' + readTime(s.words) + "</span>" + (s.date ? "<span>" + s.date + "</span>" : "") + (status ? '<span class="read">' + status + "</span>" : "") + "</div></a></li>";
+    }).join("") + "</ul></main>";
+    view.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+  function showPending() { // deep link opened before the index has loaded (or failed)
+    current = null; setChrome(false, "Chronicles");
+    view.innerHTML = stories === null
+      ? '<main><div class="state"><span class="err">Could not load stories.</span> Check your connection and <a href="#/" id="retry">try again</a>.</div></main>'
+      : '<main><div class="state">Loading&hellip;</div></main>';
+    var r = $("retry"); if (r) r.onclick = function (e) { e.preventDefault(); boot(); };
+  }
+  function showStory(slug) {
+    var s = stories.filter(function (x) { return x.slug === slug; })[0];
+    if (!s) { location.hash = "#/"; return; }
+    current = slug; document.title = s.title + " · Chronicles"; setChrome(true, s.title);
+    view.innerHTML = '<main><div class="state">Loading&hellip;</div></main>';
+    window.scrollTo(0, 0);
+    loadText(s).then(function (text) {
+      if (current !== slug) return;
+      view.innerHTML = "<article>" + render(text) + '<div class="end mono"><span>' + readTime(s.words) + '</span><a href="#/">Back to library</a></div></article>';
+      var pos = store("chron.pos." + slug);
+      if (pos > 0.02 && pos < 0.97) window.scrollTo(0, pos * maxScroll());
+      updateProgress();
+    }).catch(function () {
+      if (current !== slug) return;
+      view.innerHTML = '<main><div class="state"><span class="err">Could not load this story.</span> <a href="#/">Back to library</a></div></main>';
+    });
+  }
+  function maxScroll() { return Math.max(1, document.documentElement.scrollHeight - innerHeight); }
+  function updateProgress() {
+    if (!current) return;
+    var f = Math.min(1, Math.max(0, scrollY / maxScroll()));
+    $("bar").style.width = (f * 100) + "%";
+    return f;
+  }
+  var tick = null;
+  addEventListener("scroll", function () {
+    if (!current || tick) return;
+    tick = setTimeout(function () { tick = null; var f = updateProgress(); if (f !== undefined && current) store("chron.pos." + current, f); }, 150);
+  }, { passive: true });
+
+  function route() {
+    var m = /^#\/(.+)$/.exec(location.hash);
+    if (!m) showLibrary();
+    else if (stories && stories.length) showStory(decodeURIComponent(m[1]));
+    else showPending();
+  }
+  addEventListener("hashchange", route);
+  addEventListener("keydown", function (e) { if (e.key === "Escape" && current) location.hash = "#/"; });
+
+  /* ---------- boot: show cached index instantly, then refresh ---------- */
+  function boot() {
+    var cache = store("chron.index");
+    var hadCache = !!(cache && cache.length);
+    stories = hadCache ? cache : [];
+    route();
+    loadIndex().then(function (list) {
+      stories = list; store("chron.index", list);
+      if (!current) route(); // don't re-render a story that is already open
+    }).catch(function () {
+      if (!hadCache) { stories = null; route(); }
+    });
+  }
+  boot();
+})();
+</script>
+</body>
+</html>
