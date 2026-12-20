@@ -61,6 +61,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Works as a teacher; has taught for eleven years and writes a model first draft for her students at the start of every term. A former literature teacher once made her rewrite a tidy but empty essay (*"You are hiding. Try again."*), a memory that informs her belief that thinking is something you practise.
 - Uses AI tools for lesson slides, emails, and feedback summaries. Recently used an AI assistant to draft a model essay opening paragraph and recognised with unease that she had stopped being able to start a bad first draft alone.
 - After getting lost without her phone map app, she chose to keep her model-essay first draft unaided, while still using navigation apps for some journeys.
+- In The Photograph That Wasn't Taken, she visits a park photography exhibition with Aiko, questions a teenage photographer's generated image without condemning her, says she prefers the girl's blurry unassisted dragonfly photo, and chooses not to photograph a dragonfly at the pond.
 
 **Beliefs and worldview**
 - Greater technical capability does not automatically make a system trustworthy.
@@ -116,6 +117,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Optimistic without claiming that innovation is automatically good.
 - Works at a small educational publisher owned by Mr Lim. Proposed and ran the pilot of an AI production suite that cut production time from eight days to two.
 - After the pilot, the publisher made a production editor, Mei, redundant while keeping the other staff and Aiko's role. Aiko feels responsible for the part her report played and recognises that transition options were never put on the table.
+- In The Photograph That Wasn't Taken, Aiko exhibits her photograph *Afternoon, Unedited* (the light-through-branches photo she took in A Walk in the Park) in the exhibition's Straight Frame category. She kept it uncropped and unedited; she is unsure whether it belongs on a wall, but she is glad she made something that was not for a client or deadline. She and Lunya discuss the girl's generated image without either of them settling the question.
 
 **Beliefs and worldview**
 - Technology can create opportunities as well as disruption.
@@ -347,10 +349,11 @@ FRIDAY's final recording is an intriguing narrative beat, not proof that she has
 - **Not established:** Any individual member, political position, or specific conflict.
 - **Potential use:** A source of institutional pressure, commercial priorities, or disagreement over technology governance.
 
-### The child at the pond
+### The child at the pond / unnamed teenage photographer
 - **Established:** A child attempts to photograph a dragonfly with a smartphone in A Walk in the Park.
-- **Not established:** Name, age, identity, or future significance.
-- **Potential use:** A small recurring background detail showing how ordinary people interact with technology.
+- **The Photograph That Wasn't Taken:** A teenage girl exhibits a generated image, *The Pond, Remembered*, in the exhibition's Open Canvas category. She says she has come to the pond since she was small and used to try to photograph dragonflies with her phone; when Lunya asks whether she was the child from years ago, she says "Probably. I was always here." She also has hundreds of real dragonfly photos on her phone, including a blurry one that Lunya says she likes best. The girl says she will think about printing it, maybe next year.
+- **Not established:** Her name, exact age, or how many years have passed since A Walk in the Park. The identification with the child at the pond is strongly implied but phrased ambiguously.
+- **Potential use:** A recurring reminder that the people in the park grow up and make their own choices about technology and creativity. Keep her unnamed unless a future story names her.
 
 ---
 
@@ -371,6 +374,7 @@ graph TD
     A -.-> F
     A ---|former colleagues; Aiko's pilot led to Mei's redundancy| M[Mei]
     A ---|works for| O[Mr Lim]
+    L ---|questions her generated image; prefers her blurry real photo| P[Unnamed teenage photographer]
 ```
 
 ### Relationship notes
@@ -429,6 +433,8 @@ These are useful planning prompts. They are deliberately unanswered until a futu
 - Where will Lunya draw the line between AI she delegates to and skills she keeps unaided?
 - What event could make Lunya and Aiko genuinely reconsider their positions?
 - Which supporting characters should become recurring figures?
+- Will the teenage photographer print her blurry dragonfly photo, and what will she enter next year?
+- Will Aiko keep entering photographs, and does she stay in the Straight Frame category?
 
 ## 9. Future story connection opportunities
 
@@ -441,7 +447,7 @@ These are optional story seeds, not canon. The expanded slate, depth-first strat
 | **The Things We Delegate** — written | Lunya, Aiko | Which skills are worth keeping through deliberate practice, and when does delegation become atrophy |
 | **After the Incident** | Tony, Lunya, Aiko | How the Ultron failure changed Tony's practices and relationships |
 | **A Human in the Loop** | FRIDAY, Tony, a new human reviewer | Whether human oversight is meaningful or merely ceremonial |
-| **The Photograph That Wasn't Taken** | Lunya, Aiko | Human creativity, authorship, and the value of choosing not to automate |
+| **The Photograph That Wasn't Taken** — written | Lunya, Aiko, unnamed teenage photographer | Human creativity, authorship, and the value of choosing not to automate |
 | **An Uncomfortable Recommendation** | FRIDAY, Tony, Lunya | What happens when an AI identifies a risk its user would rather ignore |
 
 ## 10. Character entry template
@@ -479,6 +485,7 @@ Update this section after each new story.
 | The Man Who Built Tomorrow | Lunya, Tony Stark, FRIDAY; Ultron and Happy referenced | Establishes Lunya's familiarity with Tony, Tony's reliance on FRIDAY, and Ultron as a consequential past failure. |
 | The Cost of Progress | Aiko, Lunya, Mei, Mr Lim | Establishes Aiko's workplace (a small educational publisher owned by Mr Lim) and her AI production pilot; Mei's role is made redundant, and Aiko confronts who pays for the progress. Lunya does not gloat; Aiko drafts transition options but nothing is resolved. |
 | The Things We Delegate | Lunya, Aiko; a fruit seller (incidental) | Establishes Lunya as a teacher of eleven years who writes a model first draft each term. Her phone dies and she gets lost without map apps, prompting her to admit she has delegated other things too, including first-draft writing. Aiko helps her distinguish extension from atrophy; Lunya writes the next model first draft unaided (still using navigation apps for some journeys). |
+| The Photograph That Wasn't Taken | Lunya, Aiko; unnamed teenage photographer (implied to be the child at the pond, older) | Aiko exhibits *Afternoon, Unedited* in a park photography show's Straight Frame category. A teenage girl exhibits a generated dragonfly image, *The Pond, Remembered*, in Open Canvas. Lunya questions what the image remembers, prefers the girl's blurry real dragonfly photo, and chooses not to photograph a dragonfly at the pond. The question of captured vs invented moments stays open. |
 
 ---
 

@@ -108,6 +108,10 @@ button { font:inherit; color:inherit; }
 .cub .roster span { padding:4px 7px; border:1px solid var(--line); border-radius:4px; color:var(--ink-muted); font:11px var(--mono); }
 .cub a { display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:600; text-decoration:none; }
 .cub a:hover { text-decoration:underline; }
+.site-footer { max-width:1040px; margin:0 auto; padding:0 24px 30px; color:var(--ink-faint); font:11px/1.5 var(--mono); letter-spacing:.04em; text-align:center; }
+.site-footer a { color:inherit; text-decoration:none; }
+.site-footer a:hover { color:var(--cyan-ink); text-decoration:underline; }
+@media (max-width:760px) { .site-footer { padding:0 18px 24px; } }
 .state { padding:32px 0; color:var(--ink-muted); }
 .state .err { color:var(--danger); }
 @media (max-width:760px) { .library-layout { grid-template-columns:1fr; gap:22px; padding:36px 18px 56px; } .library-aside { position:static; } .cub { padding:16px; } }
@@ -300,6 +304,9 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     $("back").hidden = !reading; $("smaller").hidden = !reading; $("larger").hidden = !reading;
     $("barTitle").textContent = titleText; $("bar").style.width = "0%";
   }
+  function siteFooter() {
+    return '<footer class="site-footer">Built by <a href="https://thebooleanjulian.dev/" target="_blank" rel="noopener noreferrer">TheBooleanJulian</a></footer>';
+  }
   function showLibrary() {
     current = null; document.title = "Chronicles · TheBooleanJulian"; setChrome(false, "Chronicles");
     var html = '<div class="library-layout"><main><section class="hero">' +
@@ -316,7 +323,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
         (s.summary ? "<p>" + esc(s.summary) + "</p>" : "") +
         '<div class="meta mono"><span>' + readTime(s.words) + "</span>" + (s.published_at ? '<time datetime="' + esc(s.published_at) + '">' + esc(publishedLabel(s.published_at)) + "</time>" : (s.date ? "<span>" + s.date + "</span>" : "")) + (status ? '<span class="read">' + status + "</span>" : "") + "</div></a></li>";
     }).join("") + '</ul></main><aside class="library-aside"><section class="cub"><span class="label">WORLD GUIDE</span><h2>Chronicles Universe Bible</h2><p>Meet the characters, explore their relationships, and follow the threads connecting stories across the universe.</p><div class="roster" id="roster">' + rosterHTML() + '</div><a href="#/universe-bible">Explore the character bible <span aria-hidden="true">→</span></a></section></aside></div>';
-    view.innerHTML = html;
+    view.innerHTML = html + siteFooter();
     window.scrollTo(0, 0);
   }
   function showBible() {
@@ -325,7 +332,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     window.scrollTo(0, 0);
     getRaw("worldbuilding/character-sheet.md").then(function (r) { return r.text(); }).then(function (md) {
       if (location.hash !== "#/universe-bible") return;
-      view.innerHTML = '<article class="bible"><nav class="bible-nav"><a href="#/">← Back to stories</a><span class="label muted">WORLD GUIDE · LIVING DOCUMENT</span></nav><p class="bible-intro">A reference to the people, relationships, beliefs, and unresolved threads that connect the Chronicles. Established canon is distinguished from interpretation and possible future developments.</p>' + render(md) + '<div class="end mono"><span>CHRONICLES UNIVERSE BIBLE</span><a href="#/">Back to stories</a></div></article>';
+      view.innerHTML = '<article class="bible"><nav class="bible-nav"><a href="#/">← Back to stories</a><span class="label muted">WORLD GUIDE · LIVING DOCUMENT</span></nav><p class="bible-intro">A reference to the people, relationships, beliefs, and unresolved threads that connect the Chronicles. Established canon is distinguished from interpretation and possible future developments.</p>' + render(md) + '<div class="end mono"><span>CHRONICLES UNIVERSE BIBLE</span><a href="#/">Back to stories</a></div></article>' + siteFooter();
     }).catch(function () {
       if (location.hash !== "#/universe-bible") return;
       view.innerHTML = '<main><div class="state"><span class="err">Could not load the universe bible.</span> <a href="#/">Back to stories</a></div></main>';
@@ -346,7 +353,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     window.scrollTo(0, 0);
     loadText(s).then(function (text) {
       if (current !== slug) return;
-      view.innerHTML = "<article>" + render(text) + '<div class="end mono"><span>' + readTime(s.words) + '</span><a href="#/">Back to library</a></div></article>';
+      view.innerHTML = "<article>" + render(text) + '<div class="end mono"><span>' + readTime(s.words) + '</span><a href="#/">Back to library</a></div></article>' + siteFooter();
       var pos = store("chron.pos." + slug);
       if (pos > 0.02 && pos < 0.97) window.scrollTo(0, pos * maxScroll());
       updateProgress();
