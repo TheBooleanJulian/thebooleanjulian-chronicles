@@ -4,7 +4,7 @@
 > Everything in this document is a **proposal, not canon**, until a published story establishes it.
 > For established facts, character guardrails, continuity rules, and the continuity log, read [character-sheet.md](character-sheet.md) first.
 >
-> **Current status (20 December 2026):** *The Cost of Progress* and *The Things We Delegate* have been published. The next story, in order, is **The Photograph That Wasn't Taken**.
+> **Current status (20 December 2026):** *The Cost of Progress*, *The Things We Delegate*, and *The Photograph That Wasn't Taken* have been published, completing the initial next-three sequence. Recommended next: begin Wave 2 with **A Human in the Loop** or **After the Incident**.
 
 ## How to use this document
 
@@ -74,11 +74,12 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 - **Established canon:** Lunya teaches, has taught for eleven years, and writes a termly model first draft for her students. She uses AI for lesson slides, emails, and feedback summaries. A former literature teacher once made her rewrite a tidy but empty essay (*"You are hiding. Try again."*). She still uses AI and navigation tools selectively; she is not rejecting technology wholesale.
 - **Open question:** *Which skills are worth keeping through deliberate practice — and how will we know when we have stopped choosing?*
 
-#### The Photograph That Wasn't Taken — *Existing seed expanded*
-- **Cast:** Lunya, Aiko; optionally the child at the pond, older (only if earned).
-- **Premise:** A photo competition mixes AI-assisted and human-only entries, or a young photographer deliberately chooses the unretouched frame. Lunya's strongest position is not "no tool" but the value of choosing not to automate. Ends hopeful and unresolved.
-- **Focus:** Re-pairs Lunya and Aiko with a changed dynamic after the two character stories; human creativity, authorship, and restraint.
-- **Open question:** *Is a captured moment worth more than an invented one?*
+#### The Photograph That Wasn't Taken - *Written*
+**Status:** Published in [stories/the-photograph-that-wasnt-taken.md](../stories/the-photograph-that-wasnt-taken.md).
+- **Cast:** Lunya, Aiko; an unnamed teenage photographer (the child at the pond, older, implied but left ambiguous).
+- **What the story does:** At a park-connector photography exhibition, Aiko's unedited photo *Afternoon, Unedited* hangs in the Straight Frame category. A teenage girl draws a crowd with *The Pond, Remembered*, a generated dragonfly image in Open Canvas. Lunya asks what the image remembers, concedes the girl's authorship, and finds she prefers the girl's blurry, unsubmitted real dragonfly photo. Aiko and Lunya notice their own changed perspectives without settling the debate; Lunya chooses not to photograph a dragonfly they see at the pond.
+- **Established canon:** Aiko took *Afternoon, Unedited* on the day of A Walk in the Park and entered it uncropped; she is unsure it belongs on a wall. The exhibition has two categories, Straight Frame and Open Canvas. The girl has been visiting the pond since childhood and claims (ambiguously) to be the child from A Walk in the Park; she keeps hundreds of real dragonfly photos, including a blurry one Lunya likes, and says she will think about printing it next year. Her name and exact age remain unestablished.
+- **Open question:** *Is a captured moment worth more than an invented one - and who gets to decide which one is truer?*
 
 #### The Second Draft — *New proposal*
 - **Cast:** Lunya, Aiko, a writer or artist friend (new character).
@@ -138,11 +139,13 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 
 ## 4. Recommended writing order
 
-### Next story
+### Next stories (Wave 2)
 
-*The Cost of Progress and The Things We Delegate are written. The next story is:*
+*The Cost of Progress, The Things We Delegate, and The Photograph That Wasn't Taken are written, completing the initial next-three sequence. Recommended next:*
 
-1. **The Photograph That Wasn't Taken** — Re-pair Lunya and Aiko with a changed dynamic because of *The Cost of Progress* and *The Things We Delegate*. Standalone, hopeful, still unresolved. Lunya is a teacher who has begun deliberately keeping some first-draft practice unaided; Aiko is a recovering optimist carrying the Mei decision. Let those changes inform their conversation without recapping them.
+1. **A Human in the Loop** or **After the Incident** - begin Wave 2 by bringing Aiko and Tony into the same room around institutional pressure and meaningful oversight. Introduce at most one recurring institutional figure.
+2. Wave 1 remaining seeds (**The Second Draft**, **The Echo**) stay available as standalone follow-ups, but the roadmapped sequence now points to Wave 2.
+3. Carry forward the current dynamic: Lunya is a teacher who deliberately keeps some first-draft practice unaided and has seen the cost of a transition close up; Aiko is a recovering optimist carrying the Mei decision and making things that are not for a client or deadline.
 
 ### Overall arc (about 8–10 stories, alternating scale)
 
@@ -150,11 +153,12 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 
 The next-stories order above takes precedence if the two framings ever conflict.
 
-### After the next story
+### After the initial sequence
 
-- Start Wave 2 with **A Human in the Loop** or **After the Incident** — introducing at most one recurring institutional figure and bringing Aiko and Tony into the same room.
-- Keep every piece standalone-readable, but let consequences accumulate: Tony changed by the inquiry, Lunya changed by noticing what she had delegated, Aiko changed by the cost Mei bore.
+- Wave 2 starts with **A Human in the Loop** or **After the Incident** - introducing at most one recurring institutional figure and bringing Aiko and Tony into the same room.
+- Keep every piece standalone-readable, but let consequences accumulate: Tony changed by the inquiry, Lunya changed by noticing what she had delegated, Aiko changed by the cost Mei bore and by making something unoptimised.
 - Leave FRIDAY's personhood unresolved. Do not confirm self-awareness, disobedience, or independent motivation unless a deliberate story development earns it.
+- The unnamed teenage photographer from The Photograph That Wasn't Taken is available to recur (keep her unnamed unless a story names her), but do not force her into a story that does not earn the return.
 
 ---
 
