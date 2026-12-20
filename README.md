@@ -15,6 +15,10 @@ The collection brings ideas to life through accessible storytelling, contrasting
 | [A Walk in the Park](stories/a-walk-in-the-park.md) | Lunya, a staunch critic of AI, and Aiko, an enthusiastic innovator, debate the role of artificial intelligence in everyday life. |
 | [The Man Who Built Tomorrow](stories/the-man-who-built-tomorrow.md) | Lunya challenges Tony Stark over his reliance on AI, exploring technological ambition, human responsibility, oversight, and the risks of unchecked automation. |
 
+## Worldbuilding
+
+- [Character sheet and continuity bible](worldbuilding/character-sheet.md) — established characters, beliefs, relationships, canon notes, open questions, and future story connection ideas.
+
 ## Reading
 
 - **Web reader:** a minimal, single-file reader lives in `web/` and is deployed to Cloudflare Workers (static assets, see `wrangler.jsonc`). It reads stories from this repository, so a new story appears without redeploying.
