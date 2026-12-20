@@ -4,7 +4,7 @@
 > Everything in this document is a **proposal, not canon**, until a published story establishes it.
 > For established facts, character guardrails, continuity rules, and the continuity log, read [character-sheet.md](character-sheet.md) first.
 >
-> **Current status (20 December 2026):** *The Cost of Progress* has been published. The next stories, in order, are **The Things We Delegate**, then **The Photograph That Wasn't Taken**.
+> **Current status (20 December 2026):** *The Cost of Progress* and *The Things We Delegate* have been published. The next story, in order, is **The Photograph That Wasn't Taken**.
 
 ## How to use this document
 
@@ -67,11 +67,12 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 - **Established canon:** Aiko works at a small educational publisher owned by Mr Lim; her exact job title remains open. Mei was made redundant and has an interview for a lower-paid admin role at a logistics firm. Aiko offered a reference; Mei did not absolve her.
 - **Open question:** *Who decides who pays for progress — and what happens when those who decide are not the ones who pay?*
 
-#### The Things We Delegate — *Existing seed expanded*
-- **Cast:** Lunya, Aiko.
-- **Premise:** Lunya catches herself unable to do something she used to do without AI — remembering routes, editing a photo, writing a first draft. Not a gotcha; a quiet loss. Aiko genuinely helps her see where extension ends and atrophy begins.
-- **Focus:** Lunya-centric. Goes deeper into her daily life and values, and hints at her history without a flashback. No new recurring character required.
-- **Open question:** *Which skills are worth keeping through deliberate practice?*
+#### The Things We Delegate — *Written*
+**Status:** Published in [stories/the-things-we-delegate.md](../stories/the-things-we-delegate.md).
+- **Cast:** Lunya, Aiko; an incidental fruit seller.
+- **What the story does:** Lunya's phone dies and she gets lost without her map app, which cracks open a larger unease: she is a teacher of eleven years who writes a model first draft for her students every term, and she recently used an AI assistant to draft the opening paragraph instead. She confesses this to Aiko, who does not gloat; she shares her own experience of nearly waiting for software to proofread for her, and helps Lunya distinguish extending a skill from losing it. Lunya chooses to write her next model first draft unaided, while still using navigation apps for some journeys.
+- **Established canon:** Lunya teaches, has taught for eleven years, and writes a termly model first draft for her students. She uses AI for lesson slides, emails, and feedback summaries. A former literature teacher once made her rewrite a tidy but empty essay (*"You are hiding. Try again."*). She still uses AI and navigation tools selectively; she is not rejecting technology wholesale.
+- **Open question:** *Which skills are worth keeping through deliberate practice — and how will we know when we have stopped choosing?*
 
 #### The Photograph That Wasn't Taken — *Existing seed expanded*
 - **Cast:** Lunya, Aiko; optionally the child at the pond, older (only if earned).
@@ -137,13 +138,11 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 
 ## 4. Recommended writing order
 
-### Next stories (in this order)
+### Next story
 
-*The Cost of Progress is written. The next two are:*
+*The Cost of Progress and The Things We Delegate are written. The next story is:*
 
-1. **The Things We Delegate** — Lunya-centric. No new recurring character needed. Deepens her daily life and values and hints at what shaped her scepticism, without an info-dump flashback. Carry forward Aiko's experience with Mei: Aiko is no longer a detached optimist, and Lunya has seen the cost of a transition close up.
-   - *Author decision before drafting:* Lunya's profession, creative practice, or personal history is **not canon**. Avoid inventing it implicitly; whatever the story establishes becomes canon.
-2. **The Photograph That Wasn't Taken** — Re-pair Lunya and Aiko with a changed dynamic because of *The Cost of Progress* and *The Things We Delegate*. Standalone, hopeful, still unresolved.
+1. **The Photograph That Wasn't Taken** — Re-pair Lunya and Aiko with a changed dynamic because of *The Cost of Progress* and *The Things We Delegate*. Standalone, hopeful, still unresolved. Lunya is a teacher who has begun deliberately keeping some first-draft practice unaided; Aiko is a recovering optimist carrying the Mei decision. Let those changes inform their conversation without recapping them.
 
 ### Overall arc (about 8–10 stories, alternating scale)
 
@@ -151,10 +150,10 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 
 The next-stories order above takes precedence if the two framings ever conflict.
 
-### After the next two
+### After the next story
 
 - Start Wave 2 with **A Human in the Loop** or **After the Incident** — introducing at most one recurring institutional figure and bringing Aiko and Tony into the same room.
-- Keep every piece standalone-readable, but let consequences accumulate: Tony changed by the inquiry, Lunya changed by a personal loss, Aiko changed by the cost Mei bore.
+- Keep every piece standalone-readable, but let consequences accumulate: Tony changed by the inquiry, Lunya changed by noticing what she had delegated, Aiko changed by the cost Mei bore.
 - Leave FRIDAY's personhood unresolved. Do not confirm self-awareness, disobedience, or independent motivation unless a deliberate story development earns it.
 
 ---
