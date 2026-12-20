@@ -13,6 +13,7 @@ The collection brings ideas to life through accessible storytelling, contrasting
 | Title | Summary |
 |---|---|
 | [A Walk in the Park](stories/a-walk-in-the-park.md) | Lunya, a staunch critic of AI, and Aiko, an enthusiastic innovator, debate the role of artificial intelligence in everyday life. |
+| [The Man Who Built Tomorrow](stories/the-man-who-built-tomorrow.md) | Lunya challenges Tony Stark over his reliance on AI, exploring technological ambition, human responsibility, oversight, and the risks of unchecked automation. |
 
 ## Reading
 
@@ -21,7 +22,7 @@ The collection brings ideas to life through accessible storytelling, contrasting
 
 ## Adding a story
 
-1. Add `stories/<slug>.md`. Start with `# Title`, then an optional `*one-line summary*`. An optional last line `*Date: 20 December 2026*` sets the sort date.
+1. Add `stories/<slug>.md`. Start with `# Title`, followed immediately by an italicised `*subtitle*` (required for the reader preview). Add any metadata after the subtitle. An optional last line `*Date: 20 December 2026*` sets the sort date.
 2. Add a row to the table above.
 3. `index.json` is rebuilt automatically on push by `.github/workflows/index.yml`. To rebuild locally: `python3 scripts/build_index.py` (`--check` verifies it is current).
 
