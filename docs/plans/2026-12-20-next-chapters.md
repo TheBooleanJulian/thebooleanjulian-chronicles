@@ -43,14 +43,14 @@ Kopitiam and hawker centres (kopi-o, a queue for chicken rice), HDB void decks a
 - **Tony:** optional. The student quotes a line from one of his talks ("tools are how humans get bigger") and Lunya has to answer it.
 - **Open question:** *Is it fair to demand struggle from someone who is judged only on the result?*
 
-### 3. Mr Lim's Reason — lead: Mr Lim (with Aiko)
+### 3. Mr Lim's Reason — lead: Mr Lim (with Aiko) — *written 21 Dec 2026*
 - **Object/place:** the studio's books, or a kopitiam table near the office.
 - **Premise:** Aiko brings Mr Lim her *Transition options for production staff*. He finally explains what "three months from closing" meant, who he answers to (a bank, a family, a landlord) and why he chose not to ask. A digital-adoption grant may have pushed the timing; verify any real scheme first or keep it generic.
 - **Tony:** Mr Lim keeps a recorded Tony Stark talk on his phone and quotes it as cover. The talk makes a fair point, and Aiko has to separate the point from the excuse.
 - **New character:** none.
 - **Open question:** *When survival and fairness pull in different directions, who gets to say the choice was necessary?*
 
-### 4. The Echo — leads: Lunya and Aiko
+### 4. The Echo — leads: Lunya and Aiko — *written 21 Dec 2026* (Lunya's grandmother; Cantonese)
 - **Object/place:** a phone of old voice notes; an HDB flat.
 - **Premise:** A grandparent finds comfort in a voice companion built from a late spouse's voice notes. It speaks fluent English but cannot follow her dialect, which is the language they actually shared. Lunya is tempted rather than only critical; Aiko sees the dignity and the gap at once.
 - **New character:** the grandparent.
