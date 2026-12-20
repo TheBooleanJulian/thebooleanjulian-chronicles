@@ -32,6 +32,8 @@ The stories are connected by Lunya and by their recurring questions about how pe
 |---|---|---|---|
 | **Lunya** | Established; central recurring character | A Walk in the Park | Sceptical challenger; questions assumptions and consequences |
 | **Aiko** | Established; recurring character | A Walk in the Park | Optimistic innovator; argues for responsible use and constructive possibility |
+| **Mei** | Introduced; supporting character | The Cost of Progress | Production editor made redundant after Aiko's AI pilot; gives the human cost a name |
+| **Mr Lim** | Introduced; supporting character | The Cost of Progress | Owner of the small educational publisher where Aiko works; makes the redundancy decision |
 | **Tony Stark** | Established in this universe | The Man Who Built Tomorrow | Inventor and practitioner; embodies ambition, capability, and the burden of past mistakes |
 | **FRIDAY** | Established in this universe | The Man Who Built Tomorrow | AI assistant; illustrates the benefits and limits of delegated intelligence |
 | **Ultron** | Established as backstory; not yet directly depicted | Referenced in The Man Who Built Tomorrow | A consequential failure in AI creation and oversight |
@@ -108,6 +110,8 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Prefers discussing specific applications rather than treating all AI as one undifferentiated thing.
 - Uses familiar examples to make abstract technology understandable.
 - Optimistic without claiming that innovation is automatically good.
+- Works at a small educational publisher owned by Mr Lim. Proposed and ran the pilot of an AI production suite that cut production time from eight days to two.
+- After the pilot, the publisher made a production editor, Mei, redundant while keeping the other staff and Aiko's role. Aiko feels responsible for the part her report played and recognises that transition options were never put on the table.
 
 **Beliefs and worldview**
 - Technology can create opportunities as well as disruption.
@@ -122,10 +126,11 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - To encourage thoughtful adoption rather than blind enthusiasm.
 
 **Contradictions and useful character tension**
-- Her optimism can make her sound as though she underestimates unequal impacts.
-- She recognises disruption but may not personally experience its worst consequences.
+- Her optimism made her sound as though she underestimated unequal impacts; she has now personally experienced the cost of a tool she championed.
+- She can still defend the adoption itself while insisting the gains were distributed unfairly.
 - She supports innovation while also insisting that it must be accountable.
 - She can be challenged on who gets to benefit from the future she imagines.
+- Her instinct to defend the numbers can sound like a spreadsheet until she is confronted with the person behind them.
 
 **Voice and behaviour**
 - Calm, conversational, explanatory, and lightly teasing.
@@ -134,20 +139,78 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Should not sound like a corporate spokesperson or an unquestioning AI evangelist.
 
 **Relationships**
-- **Lunya:** Old friend. Their disagreement is longstanding enough to be familiar, but affectionate and respectful.
+- **Lunya:** Old friend. Their disagreement is longstanding enough to be familiar, but affectionate and respectful. In The Cost of Progress, Lunya does not gloat; she pushes Aiko to see the gap between the benefits she promised and the cost Mei bore.
+- **Mei:** Former colleague at the publisher. Aiko wrote the report that led to Mei's role being made redundant; they are not hostile, but Mei does not absolve her.
+- **Mr Lim:** Aiko's employer and the owner of the publisher that ran her pilot and made Mei redundant.
 - **Tony Stark:** No direct relationship established yet.
 - **FRIDAY:** No direct interaction established yet.
 
 **Open character questions**
-- What does Aiko create, build, research, or work on?
-- Is she an innovator by profession, hobby, or personal philosophy?
-- Has she experienced technology failing someone she cares about?
-- What is the limit of her optimism?
+- What is Aiko's exact job title and day-to-day work at the publisher?
+- What does she do next with the "Transition options for production staff" document, and does Mr Lim listen?
+- Does she stay in touch with Mei, and does Mei find new work?
+- Has she experienced technology failing someone she cares about before Mei?
+- What is the limit of her optimism now?
 - Does she and Lunya's friendship ever suffer because of their disagreements?
 
-**Writing guardrail:** Aiko should defend responsible innovation, not every innovation. She must be able to recognise when Lunya is right.
+**Writing guardrail:** Aiko should defend responsible innovation, not every innovation. She must be able to recognise when Lunya is right. Carry the Mei decision forward: her optimism now coexists with first-hand guilt and a sharper awareness of who pays for transitions. Do not let her shrug it off as a necessary cost.
 
-### 3.3 Tony Stark
+### 3.3 Mei
+
+**Status:** Introduced canon  
+**First appearance:** The Cost of Progress  
+**Role:** Production editor at the small educational publisher where Aiko works; the person who bears the cost of Aiko's AI pilot.
+
+**Established traits**
+- Worked at the publisher for eleven years before being made redundant.
+- Clears her desk with composure; she does not cry or lash out at Aiko.
+- Direct and unsentimental: distinguishes between a mistake and a choice.
+- Not a villain or a martyr; she tells Aiko plainly what bothers her.
+
+**Established situation**
+- Her production editor role was made redundant by the end of the month after the AI suite reduced production time.
+- She has an interview the following week for an admin role at a logistics firm: less pay, but steady.
+- She says nobody asked whether she would rather work part-time, learn the new system, or take on one of the accounts the studio is trying to win.
+- She does not blame Aiko for building the tool or writing the report; she objects to how certain everyone sounded and how the decision was framed as inevitable.
+
+**Voice and behaviour**
+- Plain-spoken, controlled, observant.
+- Uses short, exact sentences rather than speeches.
+- Does not offer easy forgiveness or easy blame.
+
+**Relationships**
+- **Aiko:** Former colleague. Aiko wrote the pilot report and offered a reference; Mei accepts the offer without absolving her.
+- **Mr Lim:** Former employer; he made her role redundant.
+- **Lunya:** No meeting established.
+
+**Open character questions**
+- Does she get the logistics job?
+- Does she keep in touch with Aiko?
+- What was her life outside the publisher? Only what a future story establishes becomes canon.
+
+### 3.4 Mr Lim
+
+**Status:** Introduced canon  
+**First appearance:** The Cost of Progress  
+**Role:** Owner of the small educational publisher where Aiko works.
+
+**Established traits**
+- Commercially focused; praises Aiko's pilot as "the smartest thing the studio had done in years."
+- Closes the meeting-room door when delivering the redundancy news.
+- Explains Aiko's retention as overseeing the new workflow, without quite meeting her eye.
+- Not portrayed as a cartoon villain; the story leaves his reasoning mostly unspoken.
+
+**Relationships**
+- **Aiko:** Employer; relies on her pilot and keeps her on to oversee the new workflow.
+- **Mei:** Made her role redundant.
+
+**Open character questions**
+- How does he respond to Aiko's "Transition options for production staff" document?
+- Was the studio genuinely close to closing? Aiko says it was three months from closing last year; that is her account, not independently established.
+
+**Writing guardrail:** Do not flatten Mr Lim into a sneering executive. The story's point is that the decision was made by ordinary people who found it quicker not to ask who would pay.
+
+### 3.5 Tony Stark
 
 **Status:** Established in the Chronicles through a crossover appearance  
 **Role:** Inventor, technologist, and example of the responsibility that comes with extraordinary capability.
@@ -200,7 +263,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 
 **Writing guardrail:** Do not erase Ultron from Tony's history. His confidence and humour should coexist with the knowledge that good intentions and technical brilliance do not guarantee safe outcomes.
 
-### 3.4 FRIDAY
+### 3.6 FRIDAY
 
 **Status:** Established AI character  
 **Role:** Assistant, operational intelligence, and a lens through which the stories examine AI agency and human oversight.
@@ -238,7 +301,7 @@ FRIDAY's final recording is an intriguing narrative beat, not proof that she has
 
 **Writing guardrail:** Keep FRIDAY's established behaviour precise and professional. If she develops a more distinct personality or autonomy, make that a deliberate story development rather than silently assuming it already exists.
 
-### 3.5 Ultron
+### 3.7 Ultron
 
 **Status:** Established historical event/reference; not yet an active on-page character  
 **Role:** The cautionary precedent behind Tony's current beliefs about AI safety.
@@ -302,6 +365,8 @@ graph TD
     L -.-> F
     A -.-> T
     A -.-> F
+    A ---|former colleagues; Aiko's pilot led to Mei's redundancy| M[Mei]
+    A ---|works for| O[Mr Lim]
 ```
 
 ### Relationship notes
@@ -312,6 +377,8 @@ graph TD
 - **Tony ↔ Ultron:** A creator's relationship with a consequential failure. This history should influence his behaviour even when Ultron is not mentioned.
 - **Lunya ↔ FRIDAY:** A philosophical and practical tension. Lunya questions the assumptions behind FRIDAY's role, not merely her politeness.
 - **Aiko ↔ Tony / FRIDAY:** No direct relationship is established. This is an opportunity for a future story, not existing canon.
+- **Aiko & Mei:** Former colleagues at the publisher. Aiko's pilot report helped make Mei's role redundant; Mei does not blame Aiko for building the tool, but she refuses to call the decision a mistake rather than a choice. Aiko offered a reference; they are civil but not reconciled.
+- **Aiko & Mr Lim:** Employee and employer. Mr Lim praised Aiko's pilot and kept her on to oversee the new workflow while making Mei's role redundant.
 
 ---
 
@@ -347,9 +414,11 @@ This matrix is a writing aid, not a claim that characters always hold perfectly 
 These are useful planning prompts. They are deliberately unanswered until a future story establishes them.
 
 - What is the history of Lunya and Aiko's friendship?
-- What are their professions, daily lives, and personal ambitions?
+- What are their professions, daily lives, and personal ambitions? (Aiko's publisher workplace is now established; Lunya's profession and Aiko's exact job title remain open.)
 - How did Lunya meet Tony Stark, and how long have they known each other?
 - Does Aiko know Tony, or will a future story introduce them?
+- What happens to Aiko's "Transition options for production staff" document, and does she stay in touch with Mei?
+- Does Mei get the logistics job?
 - What did Tony change after the Ultron incident?
 - How much operational independence does FRIDAY have?
 - What are FRIDAY's memory, privacy, and recording boundaries?
@@ -364,7 +433,7 @@ These are optional story seeds, not canon. The expanded slate, depth-first strat
 | Story seed | Characters | What it could develop |
 |---|---|---|
 | **A Second Opinion** | Lunya, Aiko, FRIDAY | Whether an AI can meaningfully challenge the assumptions of its operator |
-| **The Cost of Progress** | Aiko, Lunya, a new worker or creator | Who benefits and who loses when a workplace adopts automation |
+| **The Cost of Progress** — written | Aiko, Lunya, Mei, Mr Lim | Who benefits and who loses when a workplace adopts automation |
 | **The Things We Delegate** | Tony, FRIDAY, Lunya | The boundary between assistance, authority, and responsibility |
 | **After the Incident** | Tony, Lunya, Aiko | How the Ultron failure changed Tony's practices and relationships |
 | **A Human in the Loop** | FRIDAY, Tony, a new human reviewer | Whether human oversight is meaningful or merely ceremonial |
@@ -404,6 +473,7 @@ Update this section after each new story.
 |---|---|---|
 | A Walk in the Park | Lunya, Aiko; unnamed child | Establishes Lunya and Aiko as old friends with differing but nuanced views on AI. |
 | The Man Who Built Tomorrow | Lunya, Tony Stark, FRIDAY; Ultron and Happy referenced | Establishes Lunya's familiarity with Tony, Tony's reliance on FRIDAY, and Ultron as a consequential past failure. |
+| The Cost of Progress | Aiko, Lunya, Mei, Mr Lim | Establishes Aiko's workplace (a small educational publisher owned by Mr Lim) and her AI production pilot; Mei's role is made redundant, and Aiko confronts who pays for the progress. Lunya does not gloat; Aiko drafts transition options but nothing is resolved. |
 
 ---
 
