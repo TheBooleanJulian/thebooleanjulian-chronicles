@@ -1,6 +1,15 @@
 {
   "stories": [
     {
+      "slug": "a-human-in-the-loop",
+      "title": "A Human in the Loop",
+      "summary": "Aiko finds her own name on a mistake she never saw",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T00:28:40+08:00",
+      "words": 1435,
+      "path": "stories/a-human-in-the-loop.md"
+    },
+    {
       "slug": "the-photograph-that-wasnt-taken",
       "title": "The Photograph That Wasn't Taken",
       "summary": "Lunya and Aiko visit a photography exhibition where the most honest picture never makes it onto the wall",

@@ -4,7 +4,15 @@
 > Everything in this document is a **proposal, not canon**, until a published story establishes it.
 > For established facts, character guardrails, continuity rules, and the continuity log, read [character-sheet.md](character-sheet.md) first.
 >
-> **Current status (20 December 2026):** *The Cost of Progress*, *The Things We Delegate*, and *The Photograph That Wasn't Taken* have been published, completing the initial next-three sequence. Recommended next: begin Wave 2 with **A Human in the Loop** or **After the Incident**.
+> **Current status (20 December 2026):** *The Cost of Progress*, *The Things We Delegate*, and *The Photograph That Wasn't Taken* have been published, completing the initial next-three sequence. **Direction updated:** the stories now centre the local cast, with Singapore implied through detail, light Singlish in dialogue and Tony as an occasional visitor. *A Human in the Loop* was published on 21 December 2026. See §0 and the revised order in §4. The full plan is in [docs/plans/2026-12-20-next-chapters.md](../docs/plans/2026-12-20-next-chapters.md).
+
+## 0. Setting, voice and Tony's role (author decisions, 20 December 2026)
+
+- **Local cast first.** Lunya, Aiko, Mei, Mr Lim and the people around them carry the stories.
+- **Singapore implied, not named.** Use concrete texture: kopitiam and hawker centres, HDB void decks and corridors, the MRT, park connectors, PayNow, parents' WhatsApp groups, PSLE/O-level and tuition pressure, retraining courses. Verify any real scheme, policy or institution before naming it; otherwise keep it generic.
+- **Language.** Neutral English dialogue with a light sprinkling of Singlish where it suits the speaker. Every line must stay understandable to non-native readers from the word or its context, with no glossaries. Narration stays standard English. Suggested register: Mei and Mr Lim slightly more colloquial; Lunya dry and mostly standard; Aiko in between.
+- **Tony as visitor.** At most one short scene per story, never the lead. He appears in person, on a call, or as a quoted talk, to move the plot or make one pro-AI point that the local cast must answer. He is pro-AI with safeguards, remains fallible, and Ultron stays backstory. FRIDAY stays offstage for now.
+- **Breadth.** Each new character is a mirror for an existing one. This slate adds two (a student, a grandparent) across four stories.
 
 ## How to use this document
 
@@ -93,10 +101,11 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 
 ### Wave 2 — Institutions and accountability
 
-#### A Human in the Loop — *Existing seed expanded*
-- **Cast:** FRIDAY, Tony, a human reviewer (Happy could step up).
-- **Premise:** A reviewer approves hundreds of AI recommendations a day. Oversight exists on paper. Give the reviewer a real moment of doubt and no easy answer.
-- **Open question:** *What makes oversight real — time, authority, information, or liability?*
+#### A Human in the Loop — *Written*
+**Status:** Published in [stories/a-human-in-the-loop.md](../stories/a-human-in-the-loop.md) as an Aiko-led story set at the publisher. The original Tony/FRIDAY/reviewer version is parked.
+- **Cast:** Aiko, Mei, Mr Lim.
+- **What the story does:** A wrong answer key goes out under Aiko's approval (9 seconds, one of 212 pages that day). Mei gives her the checking habit nobody wrote down. Aiko asks Mr Lim for a slower, checked workflow; he asks who pays.
+- **Open question:** *What makes oversight real — time, authority, information, or someone who has done the work by hand?*
 
 #### What FRIDAY Remembers — *New proposal*
 - **Cast:** FRIDAY, Lunya, Tony.
@@ -139,13 +148,18 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 
 ## 4. Recommended writing order
 
-### Next stories (Wave 2)
+### Next stories (revised 20 December 2026, local cast first)
 
-*The Cost of Progress, The Things We Delegate, and The Photograph That Wasn't Taken are written, completing the initial next-three sequence. Recommended next:*
+*The Cost of Progress, The Things We Delegate, and The Photograph That Wasn't Taken are written. Recommended next, in order. Details are in [docs/plans/2026-12-20-next-chapters.md](../docs/plans/2026-12-20-next-chapters.md):*
 
-1. **A Human in the Loop** or **After the Incident** - begin Wave 2 by bringing Aiko and Tony into the same room around institutional pressure and meaningful oversight. Introduce at most one recurring institutional figure.
-2. Wave 1 remaining seeds (**The Second Draft**, **The Echo**) stay available as standalone follow-ups, but the roadmapped sequence now points to Wave 2.
-3. Carry forward the current dynamic: Lunya is a teacher who deliberately keeps some first-draft practice unaided and has seen the cost of a transition close up; Aiko is a recovering optimist carrying the Mei decision and making things that are not for a client or deadline.
+1. **A Human in the Loop** — *Written* ([stories/a-human-in-the-loop.md](../stories/a-human-in-the-loop.md)).
+2. **Try Again** (lead: Lunya). A student hands in a flawless, empty essay. New character: the student, as a mirror for Lunya's younger self. Tony optional, as a quoted line the student uses in defence.
+3. **Mr Lim's Reason** (lead: Mr Lim, with Aiko). His side of the decision and who he answers to. Tony appears as a recorded talk Mr Lim keeps quoting. No new character.
+4. **The Echo** (leads: Lunya and Aiko). A grandparent finds comfort in a voice companion built from old voice notes, which cannot handle her dialect. New character: the grandparent. Whose family she belongs to, and her dialect, are open decisions.
+
+*Parked:* **After the Incident**, **What FRIDAY Remembers**, **An Uncomfortable Recommendation** and **A Second Opinion** are Tony/FRIDAY-led and stay parked while the local cast deepens. **The Second Draft** remains available.
+
+5. Carry forward the current dynamic: Lunya is a teacher who deliberately keeps some first-draft practice unaided and has seen the cost of a transition close up; Aiko is a recovering optimist carrying the Mei decision and making things that are not for a client or deadline.
 
 ### Overall arc (about 8–10 stories, alternating scale)
 

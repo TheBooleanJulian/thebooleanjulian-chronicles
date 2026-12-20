@@ -118,6 +118,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Works at a small educational publisher owned by Mr Lim. Proposed and ran the pilot of an AI production suite that cut production time from eight days to two.
 - After the pilot, the publisher made a production editor, Mei, redundant while keeping the other staff and Aiko's role. Aiko feels responsible for the part her report played and recognises that transition options were never put on the table.
 - In The Photograph That Wasn't Taken, Aiko exhibits her photograph *Afternoon, Unedited* (the light-through-branches photo she took in A Walk in the Park) in the exhibition's Straight Frame category. She kept it uncropped and unedited; she is unsure whether it belongs on a wall, but she is glad she made something that was not for a client or deadline. She and Lunya discuss the girl's generated image without either of them settling the question.
+- In A Human in the Loop she is the human approving the AI suite's output, about 212 pages a day at an average of 11 seconds each. A workbook answer key (page 62, Q14, a ratio question) goes out wrong because an overnight consistency pass reworded the question and left the key unchanged; her name is on the approval, viewed for 9 seconds, and she does not remember the page. She asks Mei for the checking habit, takes the log to Mr Lim, and proposes a limit of 120 pages a day, answer keys read from the bottom up, one answer in five worked by hand, and a second person on numbers. She works one answer by hand at the end, in four minutes, and it is right. She does not know whether anyone else will be asked to do it.
 
 **Beliefs and worldview**
 - Technology can create opportunities as well as disruption.
@@ -154,7 +155,8 @@ The stories are connected by Lunya and by their recurring questions about how pe
 **Open character questions**
 - What is Aiko's exact job title and day-to-day work at the publisher?
 - What does she do next with the "Transition options for production staff" document, and does Mr Lim listen?
-- Does she stay in touch with Mei, and does Mei find new work?
+- Does Mr Lim agree to the slower, checked workflow, and who does the hand-checking if he does?
+- Does she ask Mr Lim for Mei's return in writing, as Mei told her to? (Mei found new work: the logistics admin job.)
 - Has she experienced technology failing someone she cares about before Mei?
 - What is the limit of her optimism now?
 - Does she and Lunya's friendship ever suffer because of their disagreements?
@@ -178,6 +180,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - She has an interview the following week for an admin role at a logistics firm: less pay, but steady.
 - She says nobody asked whether she would rather work part-time, learn the new system, or take on one of the accounts the studio is trying to win.
 - She does not blame Aiko for building the tool or writing the report; she objects to how certain everyone sounded and how the decision was framed as inevitable.
+- **A Human in the Loop:** she took the admin job at the logistics firm (an industrial estate out west). When Aiko phones on her lunch break, she explains the checking habit she used at the publisher and nobody ever wrote down: read an answer key from the last question upwards, and work every fifth answer by hand (always the ratio and fraction ones). She notes that her new workplace has a screen that flags suspect orders and that everyone only looks where it points. She tells Aiko to ask Mr Lim in writing, with her hours and name, before asking her; she does not say no, and it is not a favour.
 
 **Voice and behaviour**
 - Plain-spoken, controlled, observant.
@@ -190,8 +193,8 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - **Lunya:** No meeting established.
 
 **Open character questions**
-- Does she get the logistics job?
-- Does she keep in touch with Aiko?
+- Does she ever go back to the publisher, even part-time, if Mr Lim puts it in writing?
+- Does she keep in touch with Aiko beyond this one call? (She said "next time you buy lunch.")
 - What was her life outside the publisher? Only what a future story establishes becomes canon.
 
 ### 3.4 Mr Lim
@@ -205,6 +208,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Closes the meeting-room door when delivering the redundancy news.
 - Explains Aiko's retention as overseeing the new workflow, without quite meeting her eye.
 - Not portrayed as a cartoon villain; the story leaves his reasoning mostly unspoken.
+- In A Human in the Loop he reads the suite's "average review time" aloud like a score, first treats the wrong key as a typo to fix with a correction slip, then accepts it is more and says he will call the schools himself. He asks "who pays for the checking" and tells Aiko to send him the numbers; his answer is neither yes nor no. He nearly says that the error rate was higher "when Mei was" there and stops.
 
 **Relationships**
 - **Aiko:** Employer; relies on her pilot and keeps her on to oversee the new workflow.
@@ -385,7 +389,7 @@ graph TD
 - **Tony ↔ Ultron:** A creator's relationship with a consequential failure. This history should influence his behaviour even when Ultron is not mentioned.
 - **Lunya ↔ FRIDAY:** A philosophical and practical tension. Lunya questions the assumptions behind FRIDAY's role, not merely her politeness.
 - **Aiko ↔ Tony / FRIDAY:** No direct relationship is established. This is an opportunity for a future story, not existing canon.
-- **Aiko & Mei:** Former colleagues at the publisher. Aiko's pilot report helped make Mei's role redundant; Mei does not blame Aiko for building the tool, but she refuses to call the decision a mistake rather than a choice. Aiko offered a reference; they are civil but not reconciled.
+- **Aiko & Mei:** Former colleagues at the publisher. Aiko's pilot report helped make Mei's role redundant; Mei does not blame Aiko for building the tool, but she refuses to call the decision a mistake rather than a choice. Aiko offered a reference; they are civil but not reconciled. In A Human in the Loop Aiko phones Mei for help; Mei shares her checking habit and says to ask Mr Lim in writing first.
 - **Aiko & Mr Lim:** Employee and employer. Mr Lim praised Aiko's pilot and kept her on to oversee the new workflow while making Mei's role redundant.
 
 ---
@@ -426,7 +430,8 @@ These are useful planning prompts. They are deliberately unanswered until a futu
 - How did Lunya meet Tony Stark, and how long have they known each other?
 - Does Aiko know Tony, or will a future story introduce them?
 - What happens to Aiko's "Transition options for production staff" document, and does she stay in touch with Mei?
-- Does Mei get the logistics job?
+- Will Mei ever return to the publisher? (She now works at the logistics firm.)
+- Does Mr Lim slow the workflow after the page 62 error, and what does it cost the studio?
 - What did Tony change after the Ultron incident?
 - How much operational independence does FRIDAY have?
 - What are FRIDAY's memory, privacy, and recording boundaries?
@@ -446,7 +451,7 @@ These are optional story seeds, not canon. The expanded slate, depth-first strat
 | **The Cost of Progress** — written | Aiko, Lunya, Mei, Mr Lim | Who benefits and who loses when a workplace adopts automation |
 | **The Things We Delegate** — written | Lunya, Aiko | Which skills are worth keeping through deliberate practice, and when does delegation become atrophy |
 | **After the Incident** | Tony, Lunya, Aiko | How the Ultron failure changed Tony's practices and relationships |
-| **A Human in the Loop** | FRIDAY, Tony, a new human reviewer | Whether human oversight is meaningful or merely ceremonial |
+| **A Human in the Loop** — written (Aiko-led version; the Tony/FRIDAY version is parked) | Aiko, Mei, Mr Lim | Whether human oversight is meaningful or merely ceremonial |
 | **The Photograph That Wasn't Taken** — written | Lunya, Aiko, unnamed teenage photographer | Human creativity, authorship, and the value of choosing not to automate |
 | **An Uncomfortable Recommendation** | FRIDAY, Tony, Lunya | What happens when an AI identifies a risk its user would rather ignore |
 
@@ -486,6 +491,7 @@ Update this section after each new story.
 | The Cost of Progress | Aiko, Lunya, Mei, Mr Lim | Establishes Aiko's workplace (a small educational publisher owned by Mr Lim) and her AI production pilot; Mei's role is made redundant, and Aiko confronts who pays for the progress. Lunya does not gloat; Aiko drafts transition options but nothing is resolved. |
 | The Things We Delegate | Lunya, Aiko; a fruit seller (incidental) | Establishes Lunya as a teacher of eleven years who writes a model first draft each term. Her phone dies and she gets lost without map apps, prompting her to admit she has delegated other things too, including first-draft writing. Aiko helps her distinguish extension from atrophy; Lunya writes the next model first draft unaided (still using navigation apps for some journeys). |
 | The Photograph That Wasn't Taken | Lunya, Aiko; unnamed teenage photographer (implied to be the child at the pond, older) | Aiko exhibits *Afternoon, Unedited* in a park photography show's Straight Frame category. A teenage girl exhibits a generated dragonfly image, *The Pond, Remembered*, in Open Canvas. Lunya questions what the image remembers, prefers the girl's blurry real dragonfly photo, and chooses not to photograph a dragonfly at the pond. The question of captured vs invented moments stays open. |
+| A Human in the Loop | Aiko, Mei, Mr Lim | Aiko, now the approving reviewer, finds her name on a wrong answer key (page 62, Q14) approved in 9 seconds. Mei, who took the logistics job, passes on her checking habit and says to ask Mr Lim in writing. Aiko proposes a slower, checked workflow; Mr Lim asks who pays and says "send me" the numbers. Nothing is resolved. |
 
 ---
 
