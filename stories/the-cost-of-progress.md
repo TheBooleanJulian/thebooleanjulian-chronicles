@@ -121,6 +121,6 @@ Progress wasn't free. She had always known that, in the abstract. But the bill h
 
 **Who decides who pays for progress — and what happens when those who decide are not the ones who pay?**
 
-*Generated with GPT-6*
+*Generated with DeepSeek V4.1 Flash 1214*
 
 *Date: 20 December 2026*
