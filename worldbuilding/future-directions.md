@@ -42,7 +42,7 @@ The collection has two published stories and its strongest asset is the **Lunya 
 
 | Theme | Central question | Why it fits the existing universe |
 |---|---|---|
-| **Authorship and provenance** | If a work moves you, does it matter who — or what — made it? | Directly extends the "Generated with GPT-6" credit and Aiko's copyright caveats. |
+| **Authorship and provenance** | If a work moves you, does it matter who — or what — made it? | Directly extends the model-credit line under each story and Aiko's copyright caveats. |
 | **Hidden labour and material cost** | Who labels, moderates, powers, and cools the systems behind the convenience? | Puts weight behind Lunya's "who loses?" question without making Aiko a villain. |
 | **Grief, care and synthetic intimacy** | When does an AI simulation comfort someone, and when does it replace the human duty to sit with them? | Lets Lunya face temptation, not just critique it. |
 | **Skill atrophy and education** | Which human capabilities are worth keeping through deliberate practice? | Pays off the calculator/camera analogy and "tools extend or replace thinking". |
