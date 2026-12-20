@@ -20,7 +20,8 @@ A personal collection of standalone short stories and reflections exploring tech
 ## Current creative direction (as of December 2026)
 
 - **Depth first:** deepen the existing characters — especially Lunya and Aiko — before expanding the ensemble. Allow only small, purposeful breadth: at most one new character per story, used as a mirror for an existing character; at most one new recurring figure per two stories.
-- **Next three stories, in order:** `The Cost of Progress` → `The Things We Delegate` → `The Photograph That Wasn't Taken`. See `worldbuilding/future-directions.md` for cast, focus, and open questions.
+- **Published so far:** `A Walk in the Park`, `The Man Who Built Tomorrow`, `The Cost of Progress`.
+- **Next stories, in order:** `The Things We Delegate` → `The Photograph That Wasn't Taken`. See `worldbuilding/future-directions.md` for cast, focus, and open questions. Carry forward that Aiko's AI pilot led to her colleague Mei being made redundant; Aiko is no longer a detached optimist.
 - **Tony and FRIDAY:** do not expand them yet; FRIDAY's ambiguity is an asset. Do not force a callback of the child at the pond.
 - **Craft:** rotate the lead; ground each story in one concrete object or place; keep arguments defensible and characters intellectually honest; end on a question, not a verdict; keep every story standalone-readable while letting consequences accumulate.
 

@@ -3,6 +3,8 @@
 > **Status:** Working planning document.
 > Everything in this document is a **proposal, not canon**, until a published story establishes it.
 > For established facts, character guardrails, continuity rules, and the continuity log, read [character-sheet.md](character-sheet.md) first.
+>
+> **Current status (20 December 2026):** *The Cost of Progress* has been published. The next stories, in order, are **The Things We Delegate**, then **The Photograph That Wasn't Taken**.
 
 ## How to use this document
 
@@ -58,11 +60,12 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 
 ### Wave 1 — Everyday consequences (human-scale)
 
-#### The Cost of Progress — *Existing seed expanded*
-- **Cast:** Aiko, Lunya, one new character (a displaced editor or worker).
-- **Premise:** Aiko's "small business can compete" optimism meets a real workplace transition. The business survives; the person does not. Keep the new character human and specific — no sneering villain, no tidy solution, no lecture. Just the awkward gap between "this creates opportunities" and "for whom?"
-- **Focus:** Aiko-centric. Reveals the edge of her optimism and her working life.
-- **Open question:** *What does responsible transition look like, and who pays for it?*
+#### The Cost of Progress — *Written*
+**Status:** Published in [stories/the-cost-of-progress.md](../stories/the-cost-of-progress.md).
+- **Cast:** Aiko, Lunya, Mei (new character), Mr Lim (new character).
+- **What the story does:** Aiko's small educational publisher is close to closing; her AI production suite pilot cuts production time from eight days to two, and the studio survives. Her colleague Mei, a production editor of eleven years, is then made redundant while the other staff and Aiko remain. Lunya does not gloat; she presses Aiko on the gap between the benefits she promised and the cost Mei bore. Aiko drafts *Transition options for production staff* but nothing is resolved.
+- **Established canon:** Aiko works at a small educational publisher owned by Mr Lim; her exact job title remains open. Mei was made redundant and has an interview for a lower-paid admin role at a logistics firm. Aiko offered a reference; Mei did not absolve her.
+- **Open question:** *Who decides who pays for progress — and what happens when those who decide are not the ones who pay?*
 
 #### The Things We Delegate — *Existing seed expanded*
 - **Cast:** Lunya, Aiko.
@@ -134,24 +137,24 @@ Status notes: **Existing seed** means the seed already appears in [character-she
 
 ## 4. Recommended writing order
 
-### The next three (in this order)
+### Next stories (in this order)
 
-1. **The Cost of Progress** — Aiko-centric. Introduce one displaced worker as a mirror for Aiko. Reveals the edge of her optimism and her working life.
-   - *Author decision before drafting:* Aiko's profession and workplace are **not canon**. Choose them deliberately and record them in the character sheet.
-2. **The Things We Delegate** — Lunya-centric. No new recurring character needed. Deepens her daily life and values and hints at what shaped her scepticism, without an info-dump flashback.
+*The Cost of Progress is written. The next two are:*
+
+1. **The Things We Delegate** — Lunya-centric. No new recurring character needed. Deepens her daily life and values and hints at what shaped her scepticism, without an info-dump flashback. Carry forward Aiko's experience with Mei: Aiko is no longer a detached optimist, and Lunya has seen the cost of a transition close up.
    - *Author decision before drafting:* Lunya's profession, creative practice, or personal history is **not canon**. Avoid inventing it implicitly; whatever the story establishes becomes canon.
-3. **The Photograph That Wasn't Taken** — Re-pair Lunya and Aiko with a changed dynamic because of stories 1 and 2. Standalone, hopeful, still unresolved.
+2. **The Photograph That Wasn't Taken** — Re-pair Lunya and Aiko with a changed dynamic because of *The Cost of Progress* and *The Things We Delegate*. Standalone, hopeful, still unresolved.
 
 ### Overall arc (about 8–10 stories, alternating scale)
 
 **Personal** (*The Things We Delegate*, *The Echo*) → **Workplace** (*The Cost of Progress*, *The Photograph That Wasn't Taken*, *The Second Draft*) → **Institutional** (*A Human in the Loop*, *What FRIDAY Remembers*, *After the Incident*) → **Return** (*The Unfinished*).
 
-The next-three order above takes precedence if the two framings ever conflict.
+The next-stories order above takes precedence if the two framings ever conflict.
 
-### After the next three
+### After the next two
 
 - Start Wave 2 with **A Human in the Loop** or **After the Incident** — introducing at most one recurring institutional figure and bringing Aiko and Tony into the same room.
-- Keep every piece standalone-readable, but let consequences accumulate: Tony changed by the inquiry, Lunya changed by a personal loss, Aiko changed by meeting someone her optimism did not save.
+- Keep every piece standalone-readable, but let consequences accumulate: Tony changed by the inquiry, Lunya changed by a personal loss, Aiko changed by the cost Mei bore.
 - Leave FRIDAY's personhood unresolved. Do not confirm self-awareness, disobedience, or independent motivation unless a deliberate story development earns it.
 
 ---
