@@ -175,7 +175,7 @@ The next-stories order above takes precedence if the two framings ever conflict.
 ## 6. Checklist after publishing a story
 
 1. Add `stories/<slug>.md` in the established format (`# Title`, italic subtitle, metadata, optional `*Date: ...*` last line, transparency credit when applicable) and add a row to the README story table.
-2. Update [character-sheet.md](character-sheet.md): profiles, relationship map, beliefs matrix where relevant, open questions, and the story continuity log. Add any new character using the entry template and mark clearly what is newly established.
+2. Update [character-sheet.md](character-sheet.md): profiles, relationship map, beliefs matrix where relevant, open questions, and the story continuity log. Add any new character using the entry template and mark clearly what is newly established. The CUB sidebar roster auto-reads the `### 3.x Name` profile headings, so new named characters appear on the next load; also add them to `DEFAULT_ROSTER` in `web/index.html` as the fallback/cached first paint.
 3. Update this roadmap: mark the seed as written, note any new canon decisions, and adjust the recommended next stories.
 4. Run `python3 scripts/build_index.py` locally if needed (`--check` verifies it) — CI also rebuilds `index.json` on push.
 
