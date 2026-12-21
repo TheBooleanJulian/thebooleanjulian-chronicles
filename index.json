@@ -1,6 +1,33 @@
 {
   "stories": [
     {
+      "slug": "two-afternoons",
+      "title": "Two Afternoons",
+      "summary": "Mei comes back to the studio she was let go from, two afternoons a week, to do the one thing the suite cannot",
+      "date": "2026-12-21",
+      "published_at": "",
+      "words": 1346,
+      "path": "stories/two-afternoons.md"
+    },
+    {
+      "slug": "the-second-draft",
+      "title": "The Second Draft",
+      "summary": "A distributor offers to refresh the studio's backlist overnight. The name on the cover belongs to a man who cannot object",
+      "date": "2026-12-21",
+      "published_at": "",
+      "words": 1562,
+      "path": "stories/the-second-draft.md"
+    },
+    {
+      "slug": "eight-oclock",
+      "title": "Eight O'Clock",
+      "summary": "The app has been learning Cantonese from Por Por. So has Lunya. Only one of them is getting faster",
+      "date": "2026-12-21",
+      "published_at": "",
+      "words": 1622,
+      "path": "stories/eight-oclock.md"
+    },
+    {
       "slug": "the-echo",
       "title": "The Echo",
       "summary": "Lunya's grandmother hears her husband's voice every night, in a language he never spoke to her",

@@ -188,6 +188,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - She says nobody asked whether she would rather work part-time, learn the new system, or take on one of the accounts the studio is trying to win.
 - She does not blame Aiko for building the tool or writing the report; she objects to how certain everyone sounded and how the decision was framed as inevitable.
 - **A Human in the Loop:** she took the admin job at the logistics firm (an industrial estate out west). When Aiko phones on her lunch break, she explains the checking habit she used at the publisher and nobody ever wrote down: read an answer key from the last question upwards, and work every fifth answer by hand (always the ratio and fraction ones). She notes that her new workplace has a screen that flags suspect orders and that everyone only looks where it points. She tells Aiko to ask Mr Lim in writing, with her hours and name, before asking her; she does not say no, and it is not a favour.
+- **Two Afternoons:** she accepts Mr Lim's written offer on her own terms — Tuesday and Thursday afternoons, leaves at six, her name on the checking log only for pages she actually checked, one quarter then renegotiate. She catches a fractions key error Aiko had approved past, and starts teaching Aiko the warm-up habit in person. She is explicit that accepting is a contract she can read, not forgiveness. She edited the late Mr Devan's last series and typed his letters at the end; she keeps his pencil drafts in a folder.
 
 **Voice and behaviour**
 - Plain-spoken, controlled, observant.
@@ -200,8 +201,8 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - **Lunya:** No meeting established.
 
 **Open character questions**
-- Does she accept Mr Lim's written freelance offer (two afternoons a week, paid by the page, one quarter)?
-- Does she keep in touch with Aiko beyond this one call? (She said "next time you buy lunch.")
+- Does the freelance quarter renew, and on whose terms?
+- Does she keep in touch with Aiko beyond the two afternoons? (She said "next time you buy lunch.")
 - What was her life outside the publisher? Only what a future story establishes becomes canon.
 
 ### 3.4 Mr Lim
@@ -402,6 +403,7 @@ FRIDAY's final recording is an intriguing narrative beat, not proof that she has
 - Lunya's Second Aunt (unnamed, offstage) set up a companion app that clones his voice from four years of voice notes. It calls at 8pm every night to ask if she has eaten. Its English and Mandarin are smooth; its Cantonese is translated-sounding and wrong, and she laughs at it: "He never talk like that."
 - She keeps using it because "at eight o'clock, somebody ask me if I eat already."
 - When Lunya comes on Wednesday evening to learn Cantonese from her, she lets the app's call ring unanswered.
+- **Eight O'Clock:** the app is upgraded and now speaks fluent Cantonese, learned from her own nightly corrections (it uses the family's word for the good soy sauce). She teaches the app words and Lunya the "why", including *laang cing* — the shaped quiet of a room missing a person. She lets Lunya record her teaching (with conditions: record properly, and practise), answers the eight o'clock call to narrate Lunya's lesson to the voice, and replies to Lunya's own clumsy eight o'clock voice notes on nights Lunya is not there.
 
 **Voice and behaviour**
 - Short, plain English with Cantonese phrases (*sik jor*, "eaten already"); dry humour; reads Lunya easily.
@@ -413,7 +415,7 @@ FRIDAY's final recording is an intriguing narrative beat, not proof that she has
 - **Second Aunt:** One of her daughters; set up the app.
 
 **Open character questions**
-- Does she keep answering the 8pm call on nights Lunya isn't there?
+- Does she keep answering the 8pm call on nights Lunya isn't there? (In Eight O'Clock she answers it and narrates Lunya's lesson to the voice; she also replies to Lunya's own eight o'clock voice notes.)
 - Will Lunya's Wednesday visits last?
 
 **Writing guardrail:** Por Por is not confused or deceived. She knows exactly what the app is; her loneliness is the point, not her gullibility.
@@ -429,6 +431,11 @@ FRIDAY's final recording is an intriguing narrative beat, not proof that she has
 - **Established:** Tony refers to the board of directors in a joke.
 - **Not established:** Any individual member, political position, or specific conflict.
 - **Potential use:** A source of institutional pressure, commercial priorities, or disagreement over technology governance.
+
+### Mr Devan (deceased, referenced)
+- **Established:** A workbook author who wrote eleven titles for Mr Lim's studio over twenty years and died two and a half years before The Second Draft. His series features Uncle Ravi, a hawker-stallholder who teaches fractions through chicken rice; children wrote letters to Uncle Ravi, which Mr Devan answered in pencil. He wrote jokes in pencil first ("funny before correct") and fought to keep a line about fairness not always being equal. Mei edited his last series and typed his letters at the end. His estate holds the rights; his daughter sent a card after his death.
+- **Not established:** His full name, his daughter's name or views, whether the estate accepts the studio's counter-offer terms.
+- **Potential use:** The collection's clearest case of authorship after death — what a name on a cover promises when the author cannot object.
 
 ### The child at the pond / unnamed teenage photographer
 - **Established:** A child attempts to photograph a dragonfly with a smartphone in A Walk in the Park.
@@ -575,6 +582,9 @@ Update this section after each new story.
 | Mr Lim's Reason | Mr Lim (POV), Aiko; Tony via a recorded talk | Establishes Mr Lim's kopitiam routine, his father's former printing shop, the rent rise, the lost client and the loan he personally guaranteed, and an unnamed digital-adoption grant that set the pilot's timing. He admits he didn't ask Mei because he feared she would say yes. Aiko separates Tony's point (stand still and someone else automates you) from the excuse (it never said who inside gets asked). Agrees to 150 pages a day and emails Mei a written freelance offer with an apology. Mei's answer is unknown. |
 | The Echo | Lunya, Aiko, Por Por (new); Gung Gung (deceased) and Second Aunt referenced | Introduces Lunya's maternal grandmother, a Cantonese speaker, and establishes that Lunya's grandfather died fourteen months earlier. A voice-clone app built from his WhatsApp voice notes calls Por Por nightly; it gets his voice right and his Cantonese wrong. Aiko meets Por Por and explains the technology. Lunya tries the app, cries, then starts Wednesday visits to learn Cantonese. Por Por lets the app's call ring on Wednesday. |
 | Try Again | Lunya, Jia Hui (new); Tony quoted via a viral clip | Introduces Jia Hui, Lunya's student. Lunya questions her impersonal essay without accusing her, writes "You are hiding. Try again." plus an offer to read an unmarked messy draft, and concedes that only results get marked. Jia Hui later leaves a handwritten crossed-out page. How it will be graded stays open. Lunya mentions arguing with Tony in person about tools. |
+| Two Afternoons | Mei, Aiko, Mr Lim | Mei accepts Mr Lim's written freelance offer on her own terms: two afternoons a week (Tuesday and Thursday), leaves at six, her name on the checking log only for pages she actually checked, one quarter then renegotiate. She returns to the studio, catches a fractions key error Aiko's eye had forgiven, and begins teaching Aiko the warm-up habit in person. Mr Lim keeps his face-to-face promise in miniature. Mei is explicit that accepting is a contract she can read, not forgiveness. Whether the quarter renews is open. |
+| The Second Draft | Aiko, Mr Lim, Mei, Lunya; Mr Devan referenced (deceased author) | A regional distributor offers to license and AI-refresh forty backlist titles, including the late Mr Devan's series (he died two and a half years earlier; his recurring character Uncle Ravi is established). The refresh removes Devan's authorial fingerprints. Aiko drafts a counter-offer: facts may be refreshed, authorial matter may not; cover carries an AI-assistance revision line; the estate is informed in writing and may refuse. Mr Lim agrees to send it. The distributor's answer is open. |
+| Eight O'Clock | Lunya, Por Por, Aiko; Second Aunt referenced | Weeks into the Wednesday Cantonese visits, the voice app is upgraded and now speaks fluent Cantonese — learned from Por Por's own nightly corrections. Por Por teaches the app words and Lunya the "why" (including *laang cing*, the shaped quiet of a room missing a person). Aiko names the app as an archive of Por Por's exact speech. Lunya records Por Por teaching her (with permission) and starts sending her own clumsy Cantonese voice notes at eight on nights she is not there. Por Por replies to both. |
 
 ---
 

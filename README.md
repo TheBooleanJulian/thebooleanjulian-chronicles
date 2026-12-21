@@ -21,6 +21,9 @@ The collection brings ideas to life through accessible storytelling, contrasting
 | [Try Again](stories/try-again.md) | A student hands Lunya a flawless, empty essay. Lunya gives her the words her own teacher once gave her, then has to ask whether they are fair when only the result gets marked. |
 | [Mr Lim's Reason](stories/mr-lims-reason.md) | At his kopitiam table, Mr Lim tells Aiko why he never asked Mei what she wanted, and why a Tony Stark talk was never really his reason. |
 | [The Echo](stories/the-echo.md) | Lunya's grandmother talks every night to an app that speaks in her late husband's voice, but not his Cantonese. Lunya came ready to hate it, and finds it has been turning up more often than she has. |
+| [Two Afternoons](stories/two-afternoons.md) | Mei accepts Mr Lim's written freelance offer on her own terms and returns two afternoons a week to check what the suite cannot. Being asked, she finds, is not the same as being restored. |
+| [The Second Draft](stories/the-second-draft.md) | A distributor offers to AI-refresh the studio's backlist, including a dead author's beloved series. Aiko has to decide what a name on a cover promises. |
+| [Eight O'Clock](stories/eight-oclock.md) | The voice app has been learning Cantonese from Por Por every night, faster than Lunya learns it on Wednesdays. Lunya starts recording the teacher instead of competing with the student. |
 
 ## Worldbuilding
 
@@ -40,11 +43,7 @@ The collection brings ideas to life through accessible storytelling, contrasting
 
 ## Deployment
 
-Branch flow is `feature/*` → `dev` → `main`. Cloudflare Workers Builds deploys `main` with `npx wrangler deploy`. The Worker serves `web/` and adds one small API in `worker.js`:
-
-- **Read counter:** `GET /api/reads` returns every story's count; `POST /api/reads/<slug>` adds one (the reader sends it once per browser per story, and only for slugs listed in `index.json` on `main`). Counts live in schema `thebooleanjulian_chronicles` of the shared Supabase project ([thebooleanjulian-db](https://github.com/TheBooleanJulian/thebooleanjulian-db)), reached through a Hyperdrive config as role `thebooleanjulian_chronicles_app`. No cookies or personal data are stored. Until the Hyperdrive line in `wrangler.jsonc` is filled in, the counter is off and the reader shows no counts.
-- `GET /healthz` checks the database.
-- Tests: `npm install && npm test`.
+Branch flow is `feature/*` → `dev` → `main`. Cloudflare Workers Builds deploys `main` with `npx wrangler deploy`; the Worker serves `web/` only.
 Live at https://chronicles.thebooleanjulian.dev (custom domain declared in `wrangler.jsonc`; the first deploy creates the DNS record, provided `thebooleanjulian.dev` is a zone on the same Cloudflare account).
 
 ## Contributing
