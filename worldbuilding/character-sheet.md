@@ -70,6 +70,9 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - In The Second Draft, she argues against AI-levelled school tiers adding neat morals to Farah's story *The Lift on the Ninth Floor*, while acknowledging Aiko's point about reluctant readers.
 - In Eight O'Clock, during marking crunch, she takes a phone call from Tony Stark about automated grading and co-pilots; she uses the school portal's summary button for eight internal moderation boxes (editing one word) so she can leave on time, bring peanut soup to Por Por, and mark Jia Hui's draft by hand at the dining table.
 - In The Wednesday Word, she discovers the voice app now speaks fluent Cantonese learned from Por Por's nightly corrections, faster than her own Wednesday lessons progress; she admits she has used the summary button twice more, and — with Por Por's permission — begins recording Por Por teaching her, starting with the *laang cing* sentence. Jia Hui's latest draft has a three-line ending: she saved her five minutes.
+- In After the Incident, she brings Aiko kopi-o kosong the morning page 47 goes public, does not say *I told you so*, and sets up a fifteen-minute video call with Tony; Tony mentions she has been "educating" him about the voice clone's language.
+- In The Top Door (reported by Farah), she tells Farah "the top door is open now" and that the money is "a separate insult"; she replies to Farah's signing text: *The lift doors open empty. We don't get to know yet.*
+- In The Last Five Minutes, she reads Jia Hui's 54 at the void deck, refuses to call it winning or losing, says the rubric pays for polish and speed in the same column as thought, and advises her to show her mother the last paragraph before the mark. She admits that some terms her own unaided model essay ends in "three lines and a prayer". Jia Hui mentions Wednesday sessions that are "not officially sessions" (when these happen relative to Lunya's Wednesday visits to Por Por is not established).
 
 **Beliefs and worldview**
 - Greater technical capability does not automatically make a system trustworthy.
@@ -130,6 +133,10 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - In A Human in the Loop she finds her name on a wrong answer key (page 62, Q14) approved in 9 seconds and proposes a slower, checked workflow.
 - In Off the List, she confirms the publisher is running 150 pages a day with hand-checked fifth answers, acknowledges the strain on the team, and welcomes Mei's written terms for freelance checking.
 - In The Second Draft, she argues for the classroom-access value of levelled reading tiers while noting that the imprint's pipeline usually resists custom editorial redlines.
+- In After the Incident, a science workbook diagram (Chapter 6, page 47) goes out with current direction inverted by an overnight consistency pass; her name is on the batch approval. A school's photo reaches parents' groups, who start saying "your AI books". She owns it, talks to Tony Stark by video call (their first meeting, set up by Lunya), locks the chapter, queues hand re-checks of every science diagram in the tender sample, and sends a plain public note without jargon or blame.
+- In The Top Door, she suggests Farah ask for a quarterly usage statement instead of royalties ("ask for the counting without the money"), says she learned to think that way from Mei's mismatch sheets, and dates her new caution "since page forty-seven". Her old brightness has given way to a flatter register.
+- In The Mismatch Sheet, she meets Mei at the door, tells Mr Lim that Mei "doesn't do traffic lights", and has locked the suite's unit propagation and diagram-label rules.
+- In Across the Road, she witnesses the March review: the big tender is lost on price, the page-47 school renews direct, and she laughs for the first time since the photograph. She drafts emails for Mei to read before sending them.
 
 **Beliefs and worldview**
 - Technology can create opportunities as well as disruption.
@@ -141,13 +148,14 @@ The stories are connected by Lunya and by their recurring questions about how pe
 **Relationships**
 - **Lunya:** Old friend.
 - **Farah:** Old friend.
-- **Mei:** Former colleague; now returning two afternoons a week on written freelance checking terms.
+- **Mei:** Former colleague; working together on the monthly mismatch log. From April Mei comes one afternoon a week, half checking and half teaching.
 - **Mr Lim:** Employer.
-- **Tony Stark / FRIDAY:** Met Tony in person in After the Incident, after the page-47 error went public.
+- **Tony Stark:** First met him by video call in After the Incident (fifteen minutes, arranged by Lunya), after the page-47 error went public. They have not met in person.
+- **FRIDAY:** No contact established.
 
 **Open character questions**
 - What is Aiko's exact job title and day-to-day work at the publisher?
-- Will the 150-pages-a-day workflow and Mei's monthly error log hold through the March tender review?
+- Can the studio keep paying for the check after the grant ends in June, and what does Aiko's role become as Mei's habit spreads to the designers and juniors?
 
 **Writing guardrail:** Aiko should defend responsible innovation, not every innovation. Carry the Mei decision forward: her optimism now coexists with first-hand guilt and a sharper awareness of who pays for transitions.
 
@@ -162,11 +170,15 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Direct, unsentimental, observant.
 - In A Human in the Loop, she took an admin job at a logistics firm and shared her checking habit.
 - In Off the List, after watching a misrouted medical order slip past her logistics firm's anomaly screen because carton weights matched, she accepts Mr Lim's written freelance offer (Tuesdays and Thursdays, 2–6 pm, paid by the page) on her own terms: she picks which pages to check, reads from the back, and keeps a joint monthly root-cause mismatch log. She meets Mr Lim briefly on her first Tuesday back and asks for no slides at the March review.
+- In The Mismatch Sheet, she delivers her first monthly log: seven columns (*Date. Chapter. Page. What the page said. What was true. How it got through. Who caught it.*), thirty-one print-ready mismatches, including two of her own misses entered first. She files page 47 as *Not caught by: us*, because she designed the check it went through. She refuses to let the log become tender sales material ("This sheet is for us") and asks that her self-reported misses be on record if the log is ever used to decide who stays. She keeps the spreadsheet on a thumb drive.
+- In Across the Road, the log has fallen from 31 to 22 to 17 a month, with nine of the seventeen caught by other people or the suite. She proposes, and Mr Lim agrees in writing, that from April she comes one afternoon a week at the same per-page rate, half checking and half teaching others to read from the back and write the verification note (*date, time, method, name*). Her week is now logistics in the mornings, the publisher's pages, and Saturdays to herself. She starts a notebook of lessons.
+- She has never met Tony Stark but concedes he was right about putting human effort where the software has no concept.
 
 **Relationships**
-- **Aiko:** Former colleague; civil and working together again on the error log.
-- **Mr Lim:** Former employer and freelance client; agrees to a straight March-end review.
+- **Aiko:** Former colleague; civil and working together on the error log. Aiko now runs drafts past her.
+- **Mr Lim:** Former employer and freelance client. The March review happened as promised: the books on the table, no slides "ever", and changes agreed in writing.
 - **Lunya:** No meeting established.
+- **Tony Stark:** Never met.
 
 ### 3.4 Mr Lim
 
@@ -178,10 +190,13 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Commercially focused, personally carrying a guaranteed loan and rent pressure.
 - In Mr Lim's Reason, agreed to 150 pages a day and emailed Mei a written freelance offer with an apology.
 - In Off the List, greets Mei directly on her first Tuesday back, confirms invoices go straight to him, and agrees to sit down across the road at the end of March without slides.
+- In After the Incident, takes the school's 7:40 am call about page 47, tapes the photograph to the whiteboard, and asks Aiko what to tell schools when "the system that was supposed to make us safer" still got it wrong. Later moves the photograph to the wall by his own desk (The Mismatch Sheet).
+- In The Mismatch Sheet, he is tempted to send Mei's log to the tender committee instead of Aiko's dashboard numbers, and accepts her refusal. He notes "in writing" that she reported her own misses first.
+- In Across the Road, he arrives first, brings a paper ledger and a bank statement, and tells them straight: the big tender was lost to a bid eleven percent cheaper with a fully automated pipeline. The page-47 school renewed direct for two years, and two more schools asked for the real quality checklist. The grant ends in June. He commits to keep paying for the check ("I want that said first") but cannot promise the rate or days after June. He admits that he let a pilot and a spreadsheet decide Mei was a cost.
 
 **Relationships**
 - **Aiko:** Employer.
-- **Mei:** Former employer and freelance client.
+- **Mei:** Former employer and freelance client; now reads her monthly log and has agreed to her one-afternoon checking-and-teaching proposal.
 
 ### 3.5 Tony Stark
 
@@ -191,11 +206,13 @@ The stories are connected by Lunya and by their recurring questions about how pe
 **Established traits**
 - Witty, ambitious, fallible; Ultron remains part of his history.
 - In Eight O'Clock, calls Lunya by phone (FRIDAY offstage) after reading a white paper on grading detectors and teacher co-pilots, arguing against spending human hours on clerical audit prose while leaving a student's draft unread and missing dinner with Por Por.
+- In After the Incident, in the region for an industry closed-door, he gives Aiko fifteen minutes by video call from a hotel desk (no FRIDAY voice). He frames the failure as using visual consistency as a proxy for physical correctness, recommends independent hand verification of every circuit, ratio and safety instruction until the tender is decided, and calls "responsible AI" a phrase for taking credit for the upside "and a committee for the downside". He says he has "buried systems that looked beautiful and still killed people".
 
 **Relationships**
-- **Lunya:** Familiar interlocutor.
-- **FRIDAY:** Creator/operator (offstage in Eight O'Clock).
-- **Aiko:** No direct meeting yet.
+- **Lunya:** Familiar interlocutor; she brokers introductions and has been "educating" him about the voice clone.
+- **FRIDAY:** Creator/operator (offstage in Eight O'Clock and After the Incident).
+- **Aiko:** Met once, by video call, in After the Incident. Not in person.
+- **Mei:** Never met; his advice reaches her second-hand through Aiko.
 
 ### 3.6 FRIDAY
 
@@ -214,6 +231,12 @@ The stories are connected by Lunya and by their recurring questions about how pe
 
 **Established traits**
 - In Eight O'Clock, scores 58 on her first unaided timed test (down from her earlier template-driven essays, though her flat-window image stands out); two classmates have also begun leaving voluntary messy drafts on Lunya's tray. Lunya marks her Wednesday draft by hand at Por Por's table.
+- In The Last Five Minutes, she reserves the last five minutes of her second unaided timed test, writes her own ending (about the void deck at night) and finishes in time, but scores 54. That is down from 58, and from about 70 for the template essays at the start of term, one of which her mother framed on the fridge. She asks Lunya, without "the teacher thing", whether this is winning. She shows her mother the last paragraph first; her mother recognises the chess uncles (Jia Hui's grandfather plays there on Tuesdays) and puts the script in the middle of the table. She calls Lunya "Cher" and takes a van home.
+
+**Relationships**
+- **Lunya:** Teacher; void-deck conversations; unofficial Wednesday sessions.
+- **Her mother:** Unnamed; proud of marks, now shown the writing before the number.
+- **Her grandfather:** Unnamed; plays chess at the void deck on Tuesdays.
 
 ### 3.9 Por Por
 
@@ -232,16 +255,18 @@ The stories are connected by Lunya and by their recurring questions about how pe
 **Role:** Writer friend of Lunya and Aiko; mirror for authorship, consent, and access.
 
 **Established traits**
+- Full name Farah Othman (on the reader cover in The Second Draft; "Ms Othman" in The Top Door).
 - Works day-to-day in insurance compliance; published one slim short-story collection six years ago (including *The Lift on the Ninth Floor*) that went out of print after four hundred copies and later appeared unpaid in an open training dataset.
 - Offered $2,400 for a three-year digital school-reader licence featuring AI-levelled *Bridge* and *Foundation* tiers.
-- Redlines out the machine-added moral endings and flattened dialogue, restores phrasing by hand, and counter-proposes per-school royalties after twenty licences; outcome unresolved.
+- Redlines out the machine-added moral endings and flattened dialogue, restores phrasing by hand, and counter-proposes per-school royalties after twenty licences.
+- In The Top Door, the imprint accepts every editorial redline (with a teacher discussion prompt placed beneath the story) but refuses royalties because its platform settles flat fees only. Her mother needs a cataract co-payment of about the same amount. On Aiko's suggestion she accepts the flat $2,400 on one non-financial condition, a quarterly usage statement (licensed schools, student accounts, tier distribution) for the life of the licence. The imprint accepts and she signs: *"Ramp built, door open, turnstile counting. Ask me in three years what it was worth."* She notes the platform named her unnamed boy "Amir", a flattening she did not redline.
 
 **Voice and behaviour**
 - Dry, pragmatic, unsentimental about her own obscurity; willing to negotiate rather than posture.
 
 **Relationships**
 - **Lunya:** Old friend; aligned on protecting the story's silences.
-- **Aiko:** Old friend; respects her argument for reluctant readers.
+- **Aiko:** Old friend; respects her argument for reluctant readers. Aiko's reporting-clause idea shapes the deal she signs.
 
 ---
 
@@ -271,11 +296,11 @@ graph TD
     T -.-> H[Happy]
     T -.-> B[Stark Industries board]
     L -.-> F
-    A -.-> T
+    A ---|met once by video call; page 47| T
     A -.-> F
-    A ---|former colleagues; freelance checking log| M[Mei]
+    A ---|former colleagues; monthly mismatch log| M[Mei]
     A ---|works for| O[Mr Lim]
-    M ---|freelance client; March review| O
+    M ---|freelance client; log + teaching from April| O
     L ---|questions her generated image; prefers her blurry real photo| P[Unnamed teenage photographer]
     L ---|teacher and student; "Try again"| J[Jia Hui]
     L ---|granddaughter; Wednesday Cantonese lessons| PP[Por Por]
@@ -303,7 +328,7 @@ graph TD
 3. Do not flatten the debate.
 4. Carry consequences forward.
 5. Separate AI capability from AI personhood.
-6. Track first meetings (Aiko and Tony still have not met).
+6. Track first meetings. Aiko and Tony met once, by video call, in After the Incident (not in person). Mei has never met Tony or Lunya. Farah has not met Mei, Mr Lim or Tony.
 7. Distinguish cameo from ongoing cast.
 8. Keep unresolved details unresolved.
 9. Let relationships evolve visibly.
@@ -311,9 +336,11 @@ graph TD
 
 ## 8. Open continuity questions
 
-- Will the imprint accept Farah's redlines and per-school royalty counter-proposal?
-- Will the 150-pages-a-day workflow and Mei's monthly error log hold through the March tender review?
+- *Resolved in The Top Door:* the imprint accepted Farah's redlines and refused royalties; she signed the flat fee with a quarterly usage statement. *Open:* what the statements show, and what she does at renewal in three years.
+- *Resolved in Across the Road:* the 150-pages-a-day workflow and the log held through March. The big tender was lost on price; the page-47 school renewed for two years. *Open:* what happens after the grant ends in June (150 pages without the check, or 120 with it), and whether Mei's teaching afternoons make the check outlast her.
 - How will Lunya balance routine compliance prose against her unaided first-draft and marking standards next term?
+- Jia Hui finished her own essay and scored lower (54). Will the mark recover as speed and polish come, and will her mother's response hold if it doesn't?
+- **Timeline note:** the stories place the page-47 incident around February (After the Incident; Across the Road) while Mei's first monthly log already includes it and three monthly sheets exist by the last Tuesday of March. Avoid pinning exact months for Mei's return and the incident until a story needs them.
 - The voice app's Cantonese archive is now trained by Por Por herself: who owns those recordings, and what happens to them — and to Lunya's own lesson recordings — as Por Por ages?
 
 ## 9. Future story connection opportunities
@@ -331,7 +358,11 @@ graph TD
 | **The Second Draft** | Farah, Aiko, Lunya | Written |
 | **Eight O'Clock** | Lunya, Jia Hui, Por Por, Tony Stark | Written |
 | **The Wednesday Word** | Lunya, Por Por | Written |
-| **After the Incident** | Tony, Lunya, Aiko | Parked (Wave 2; first Aiko/Tony meeting) |
+| **After the Incident** | Aiko, Mr Lim, Lunya, Tony Stark (video call) | Written (Wave 2 opener; first Aiko/Tony meeting) |
+| **The Top Door** | Farah, Aiko | Written |
+| **The Mismatch Sheet** | Mei, Aiko, Mr Lim | Written |
+| **The Last Five Minutes** | Lunya, Jia Hui | Written |
+| **Across the Road** | Mei, Mr Lim, Aiko | Written (slate closer) |
 | **What FRIDAY Remembers** | FRIDAY, Lunya, Tony | Parked |
 | **An Uncomfortable Recommendation** | FRIDAY, Tony, Lunya | Parked |
 | **A Second Opinion** | Lunya, Aiko, FRIDAY | Parked |
@@ -363,8 +394,8 @@ Use this template whenever a new character is introduced.
 | The Second Draft | Farah, Aiko, Lunya | Introduces Farah; she redlines AI-levelled tiers of her out-of-print collection and counters with per-school royalties. |
 | Eight O'Clock | Lunya, Jia Hui, Por Por, Tony Stark (call) | Jia Hui scores 58 on her first unaided timed test; Tony calls during marking crunch; Lunya uses the portal summary button for eight internal moderation boxes so she can reach Por Por and mark Jia Hui's draft by hand. |
 | The Wednesday Word | Lunya, Por Por | The voice app now speaks fluent Cantonese learned from Por Por's nightly corrections, outpacing Lunya's Wednesday lessons; Lunya admits two further summary-button uses and, with permission, starts recording Por Por teaching her. Por Por withholds the word *gwai* from the phone. Jia Hui's latest draft has a timed three-line ending. |
-| After the Incident | Aiko, Mr Lim, Tony Stark | A wrong circuit diagram (page 47) goes out under Aiko's approval and into parents' groups; Aiko meets Tony, the man who built the tools, in person for the first time. |
+| After the Incident | Aiko, Mr Lim, Lunya, Tony Stark (video call) | A wrong circuit diagram (page 47) goes out under Aiko's approval and into parents' groups ("your AI books"). Lunya arranges a fifteen-minute video call, Aiko's first meeting with Tony (not in person). Aiko switches to hand verification of every science diagram in the tender sample and sends a plain public note. |
 | The Top Door | Farah, Aiko | Imprint accepts Farah's redlines, refuses royalties; she signs flat $2,400 with a quarterly usage-statement condition. |
 | The Mismatch Sheet | Mei, Aiko, Mr Lim | First monthly log: 31 mismatches, page 47 filed as "Not caught by: us"; Mei's own two misses included; log refused as tender sales material. |
 | The Last Five Minutes | Lunya, Jia Hui | Second unaided timed test: own ending, 54 (down from 58); mother shown the last paragraph before the mark. |
-| Across the Road | Mei, Mr Lim, Aiko | March: big tender lost on price; page-47 school renews direct two years; Mei proposes one afternoon/week from April before the June grant cliff. |
+| Across the Road | Mei, Mr Lim, Aiko | March: big tender lost on price (11% cheaper automated bid); page-47 school renews direct for two years, and two schools ask for the real checklist; log down to 17 (9 caught by others). Mr Lim commits to keep paying for the check; after June, rates and days depend on orders. Mei moves to one afternoon a week from April (half checking, half teaching), agreed in writing with no slides "ever". |

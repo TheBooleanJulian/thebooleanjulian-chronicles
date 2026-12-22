@@ -4,7 +4,7 @@
 > Everything in this document is a **proposal, not canon**, until a published story establishes it.
 > For established facts, character guardrails, continuity rules, and the continuity log, read [character-sheet.md](character-sheet.md) first.
 >
-> **Current status (21 December 2026):** The four-story local-cast slate (*A Human in the Loop*, *Try Again*, *Mr Lim's Reason*, *The Echo*) is complete, the Wave 1.5 continuation (*Off the List*, *The Second Draft*, *Eight O'Clock*) is published, and *The Wednesday Word* (Lunya/Por Por) continues it. Next slate seeds are in §3–§4 below.
+> **Current status (22 December 2026):** 18 stories published. The local-cast slate, Wave 1.5 and *The Wednesday Word* are complete. *After the Incident* opened Wave 2 (Aiko's first meeting with Tony, by video call), and Batch 2 closed the slate: *The Top Door*, *The Mismatch Sheet*, *The Last Five Minutes*, *Across the Road*. No next slate is planned yet; the threads left open are in §3a, and the parked Wave 2/3 seeds are in §3.
 
 ## 0. Setting, voice and Tony's role (author decisions, 20 December 2026)
 
@@ -28,24 +28,34 @@ Prioritise character depth and accumulated consequences before reopening Tony/FR
 
 ## 3. Story slate
 
-- **Off the List** — *Drafted* (`stories/off-the-list.md`). Mei, Aiko, Mr Lim; no new character.
-- **The Second Draft** — *Drafted* (`stories/the-second-draft.md`). Farah (new character), Aiko, Lunya.
-- **Eight O'Clock** — *Drafted* (`stories/eight-oclock.md`). Lunya, Jia Hui, Por Por, Tony Stark (phone call); no new character.
-- **The Wednesday Word** — *Drafted* (`stories/the-wednesday-word.md`). Lunya, Por Por; no new character. The app learns Por Por's Cantonese from her corrections; one word withheld.
-- **Farah's answer** — *Published*. Farah, Aiko. The imprint replies: redlines accepted, royalties refused; Farah decides what a ramp with the top door open is worth.
-- **The first monthly log** — *Published*. Mei, Aiko, Mr Lim. Mei's first root-cause mismatch sheet reaches Mr Lim's desk.
-- **Jia Hui, timed** — *Published*. Lunya, Jia Hui. Second unaided timed test; finishing at a lower mark, and whether that feels like winning.
-- **March, across the road** — *Published* (slate closer). Mei, Mr Lim, Aiko. The tender result and the promised straight conversation, log on the table, no slides.
-- **After the Incident** — *Published* 22 Dec 2026 (Wave 2 opener, ahead of slate).
+- **Off the List** — *Published* (`stories/off-the-list.md`). Mei, Aiko, Mr Lim; no new character.
+- **The Second Draft** — *Published* (`stories/the-second-draft.md`). Farah (new character), Aiko, Lunya.
+- **Eight O'Clock** — *Published* (`stories/eight-oclock.md`). Lunya, Jia Hui, Por Por, Tony Stark (phone call); no new character.
+- **The Wednesday Word** — *Published* (`stories/the-wednesday-word.md`). Lunya, Por Por; no new character. The app learns Por Por's Cantonese from her corrections; one word withheld.
+- **The Top Door** (working title "Farah's answer") — *Published* (`stories/the-top-door.md`). Farah, Aiko. Redlines accepted, royalties refused; she signs the flat fee with a quarterly usage statement.
+- **The Mismatch Sheet** (working title "The first monthly log") — *Published* (`stories/the-mismatch-sheet.md`). Mei, Aiko, Mr Lim. Thirty-one mismatches; page 47 filed as "Not caught by: us".
+- **The Last Five Minutes** (working title "Jia Hui, timed") — *Published* (`stories/the-last-five-minutes.md`). Lunya, Jia Hui. Own ending, 54.
+- **Across the Road** (working title "March, across the road") — *Published* (`stories/across-the-road.md`; slate closer). Mei, Mr Lim, Aiko. Tender lost, school kept, Mei teaches from April.
+- **After the Incident** — *Published* 22 Dec 2026 (`stories/after-the-incident.md`; Wave 2 opener, ahead of slate). Aiko, Mr Lim, Lunya, Tony (video call).
 - **What FRIDAY Remembers** — *Parked* (Wave 2).
 - **An Uncomfortable Recommendation** — *Parked* (Wave 2).
 - **A Second Opinion** — *Parked* (Wave 3).
 
+## 3a. Threads left open by Batch 2 (proposals for the next slate, not canon)
+
+These come from the open questions in [character-sheet.md](character-sheet.md) §8. Any of them could seed a story; none is scheduled.
+
+- **June at the studio.** The grant ends. Does the check survive at 120 pages a day, and do Mei's teaching afternoons leave the habit behind in the designers? (Mei, Mr Lim, Aiko.)
+- **Farah's first usage statement.** Twelve children or twelve thousand? What the turnstile counts, and what Farah does with the number. (Farah; possibly Aiko or Lunya.)
+- **Jia Hui's next mark.** Whether speed and polish catch up with the writer, and whether her mother's response at the kitchen table holds. (Lunya, Jia Hui; her mother is unnamed.)
+- **Por Por's archive.** Who owns the Cantonese the app learned from her, and Lunya's own recordings. (Lunya, Por Por.) Already listed as an open question.
+- **Aiko and Tony, in person.** They have only spoken by video call; an in-person meeting is still unused. Keep Tony to one short scene.
+
 ## 4. Recommended writing order
 
-1. Publish **The Wednesday Word** on a `feature/*` branch; re-run `python3 scripts/build_index.py` (or let `.github/workflows/index.yml` rebuild `index.json` on push).
-2. Write the next slate in order: Farah's answer → the first monthly log → Jia Hui, timed → March, across the road. No new named characters; Farah's payoff comes before further breadth.
-3. Move to Wave 2 (*After the Incident*) when ready for Aiko and Tony's first meeting.
+1. Plan the next slate before drafting: choose from §3a or the parked Wave 2/3 seeds in §3, and save the plan as `docs/plans/YYYY-MM-DD-<name>.md`.
+2. Keep breadth small: the last new named character was Farah (The Second Draft). Jia Hui's mother and grandfather, and old man Chew at Mei's logistics firm, are unnamed background figures; name one only if a story needs it.
+3. Publish each story on a `feature/*` branch and follow the §6 checklist, including the character sheet's profiles and open questions, not just its continuity log.
 
 ## 5. Craft guardrails for the next batch
 
@@ -54,6 +64,6 @@ Prioritise character depth and accumulated consequences before reopening Tony/FR
 ## 6. Checklist after publishing a story
 
 1. Add `stories/<slug>.md` and update `README.md`.
-2. Update `worldbuilding/character-sheet.md` and `DEFAULT_ROSTER` in `web/index.html`.
+2. Update `worldbuilding/character-sheet.md` (character profiles, relationships, open questions, story-seed table and continuity log) and, for a new named character, `DEFAULT_ROSTER` in `web/index.html`.
 3. Update `worldbuilding/future-directions.md`.
 4. Run `python3 scripts/build_index.py --check`.
