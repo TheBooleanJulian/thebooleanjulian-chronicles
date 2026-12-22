@@ -8,6 +8,10 @@ TheBooleanJulian Chronicles is a home for standalone pieces that explore technol
 
 The collection brings ideas to life through accessible storytelling, contrasting perspectives, and everyday situations. Some pieces are reflective; others use fictional characters and conversations to examine larger questions.
 
+## Screenshots
+
+![Reader home page with the story list and the world guide](docs/screenshots/home.png)
+
 ## Stories
 
 | Title | Summary |
