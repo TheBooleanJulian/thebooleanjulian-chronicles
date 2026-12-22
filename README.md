@@ -26,6 +26,10 @@ The collection brings ideas to life through accessible storytelling, contrasting
 | [Eight O'Clock](stories/eight-oclock.md) | Caught between sixty-four moderation scripts, Jia Hui's ungraded draft, and Wednesday dinner with Por Por, Lunya hears an uncomfortable point from Tony Stark. |
 | [The Wednesday Word](stories/the-wednesday-word.md) | The voice app has been learning Por Por's Cantonese from her own nightly corrections, faster than Lunya learns it on Wednesdays. One word, Por Por refuses to teach the phone. |
 | [After the Incident](stories/after-the-incident.md) | A wrong circuit diagram goes out under Aiko's approval and into two parents' groups by eight-fifteen. She meets the man who built the tools. |
+| [The Top Door](stories/the-top-door.md) | The imprint accepts Farah's redlines and refuses her royalties. She signs the flat fee with one condition: the turnstile still counts. |
+| [The Mismatch Sheet](stories/the-mismatch-sheet.md) | Mei's first monthly log reaches Mr Lim's desk: thirty-one mismatches, seven columns, her own two misses included. |
+| [The Last Five Minutes](stories/the-last-five-minutes.md) | Jia Hui's second unaided timed test ends with her own ending and a lower mark. She shows her mother the last paragraph first. |
+| [Across the Road](stories/across-the-road.md) | March, the kopitiam, the ledger and the third log sheet, no slides: the tender result and the promised straight conversation. |
 
 ## Worldbuilding
 

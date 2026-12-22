@@ -99,6 +99,6 @@ The reply came before her stop: four seconds, television chatter behind it, her 
 
 **When the teacher herself trains the archive, who is being kept — and who is doing the keeping?**
 
-*Generated with Muse Spark*
+*Generated with Muse Spark 1.3*
 
 *Date: 21 December 2026*

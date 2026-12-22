@@ -143,7 +143,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - **Farah:** Old friend.
 - **Mei:** Former colleague; now returning two afternoons a week on written freelance checking terms.
 - **Mr Lim:** Employer.
-- **Tony Stark / FRIDAY:** No direct meeting established yet.
+- **Tony Stark / FRIDAY:** Met Tony in person in After the Incident, after the page-47 error went public.
 
 **Open character questions**
 - What is Aiko's exact job title and day-to-day work at the publisher?
@@ -363,3 +363,8 @@ Use this template whenever a new character is introduced.
 | The Second Draft | Farah, Aiko, Lunya | Introduces Farah; she redlines AI-levelled tiers of her out-of-print collection and counters with per-school royalties. |
 | Eight O'Clock | Lunya, Jia Hui, Por Por, Tony Stark (call) | Jia Hui scores 58 on her first unaided timed test; Tony calls during marking crunch; Lunya uses the portal summary button for eight internal moderation boxes so she can reach Por Por and mark Jia Hui's draft by hand. |
 | The Wednesday Word | Lunya, Por Por | The voice app now speaks fluent Cantonese learned from Por Por's nightly corrections, outpacing Lunya's Wednesday lessons; Lunya admits two further summary-button uses and, with permission, starts recording Por Por teaching her. Por Por withholds the word *gwai* from the phone. Jia Hui's latest draft has a timed three-line ending. |
+| After the Incident | Aiko, Mr Lim, Tony Stark | A wrong circuit diagram (page 47) goes out under Aiko's approval and into parents' groups; Aiko meets Tony, the man who built the tools, in person for the first time. |
+| The Top Door | Farah, Aiko | Imprint accepts Farah's redlines, refuses royalties; she signs flat $2,400 with a quarterly usage-statement condition. |
+| The Mismatch Sheet | Mei, Aiko, Mr Lim | First monthly log: 31 mismatches, page 47 filed as "Not caught by: us"; Mei's own two misses included; log refused as tender sales material. |
+| The Last Five Minutes | Lunya, Jia Hui | Second unaided timed test: own ending, 54 (down from 58); mother shown the last paragraph before the mark. |
+| Across the Road | Mei, Mr Lim, Aiko | March: big tender lost on price; page-47 school renews direct two years; Mei proposes one afternoon/week from April before the June grant cliff. |
