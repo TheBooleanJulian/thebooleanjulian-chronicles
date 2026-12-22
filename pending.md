@@ -1,5 +1,7 @@
 # Pending: turn on read counts and comments
 
+**Done: live since 2026-12-22 (PR #37).** Kept for the moderation note and as a record of the cutover.
+
 Both features ship switched off: until `wrangler.jsonc` has a Hyperdrive binding, the reader shows no counts and no comment box.
 
 ## 1. Database (thebooleanjulian-db, on your machine) — done 2026-12-22
@@ -24,8 +26,8 @@ Then promote thebooleanjulian-db `dev → main` when convenient (records that th
 ## 2. This repo
 
 - [x] Feature branch: uncomment the `hyperdrive` line in `wrangler.jsonc` with the printed id → PR into `dev`.
-- [ ] PR `dev → main`. Workers Builds deploys (now runs `npm install` for bot-core).
-- [ ] Check `https://chronicles.thebooleanjulian.dev/healthz` → `"db":"ok"`; open a story: comment box appears, cards show "N reads" after the first visits.
+- [x] PR `dev → main` (#37). Workers Builds deployed successfully.
+- [x] Check `https://chronicles.thebooleanjulian.dev/healthz` → `"db":"ok"`; `/api/comments/<slug>` → `"enabled":true` (verified 2026-12-22). Read counts appear on cards after the first visits.
 
 ## Moderating
 
