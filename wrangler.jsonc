@@ -1,6 +1,6 @@
 {
-  // Chronicles reader on Cloudflare Workers. web/ is the reader; worker.js adds /api/reads (read counter) and /healthz.
-  // Data: schema thebooleanjulian_chronicles (thebooleanjulian-db migration 20261221090000), role thebooleanjulian_chronicles_app. No secrets.
+  // Chronicles reader on Cloudflare Workers. web/ is the reader; worker.js adds /api/reads (read counter), /api/comments and /healthz.
+  // Data: schema thebooleanjulian_chronicles (thebooleanjulian-db migrations 20261221090000 + 20261222090000), role thebooleanjulian_chronicles_app. No secrets.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "thebooleanjulian-chronicles",
   "main": "worker.js",
@@ -11,11 +11,15 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*", "/healthz"]
   },
-  // Cutover: in thebooleanjulian-db apply the migration, then run
-  //   node scripts/provision.mjs <supabase.env> thebooleanjulian_chronicles <out dir>
-  // which prints the Hyperdrive id. Uncomment this line with that id and deploy. Until then the counter is off and
-  // the reader shows no counts.
-  // "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "<thebooleanjulian-chronicles-db hyperdrive id>" }],
+  // Hyperdrive "thebooleanjulian-chronicles-db" (created 2026-12-22 by thebooleanjulian-db scripts/provision.mjs).
+  // Remove this line to switch the counter and comments off again; the reader then shows neither.
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "185f87b0eeef42ee9dd846e417574f73" }],
+  // Per-IP limits for comments (3 a minute) and upvotes (30 a minute). Workers Rate Limiting: counters live in
+  // Cloudflare's memory, nothing is stored. namespace_id only has to be unique within the account.
+  "ratelimits": [
+    { "name": "COMMENT_LIMITER", "namespace_id": "4201", "simple": { "limit": 3, "period": 60 } },
+    { "name": "VOTE_LIMITER", "namespace_id": "4202", "simple": { "limit": 30, "period": 60 } }
+  ],
   "routes": [
     {
       "pattern": "chronicles.thebooleanjulian.dev",
