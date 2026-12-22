@@ -24,6 +24,8 @@ The collection brings ideas to life through accessible storytelling, contrasting
 | [Off the List](stories/off-the-list.md) | Watching an unflagged mistake slip past her new workplace's software, Mei decides the terms on which she will answer Mr Lim's offer. |
 | [The Second Draft](stories/the-second-draft.md) | An educational imprint offers to license an old friend's out-of-print stories as AI-levelled readers, splitting Aiko and Lunya over access and authorship. |
 | [Eight O'Clock](stories/eight-oclock.md) | Caught between sixty-four moderation scripts, Jia Hui's ungraded draft, and Wednesday dinner with Por Por, Lunya hears an uncomfortable point from Tony Stark. |
+| [The Wednesday Word](stories/the-wednesday-word.md) | The voice app has been learning Por Por's Cantonese from her own nightly corrections, faster than Lunya learns it on Wednesdays. One word, Por Por refuses to teach the phone. |
+| [After the Incident](stories/after-the-incident.md) | A wrong circuit diagram goes out under Aiko's approval and into two parents' groups by eight-fifteen. She meets the man who built the tools. |
 
 ## Worldbuilding
 

@@ -69,6 +69,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - In The Echo, Lunya's grandmother (Por Por) uses a voice-clone app of her late grandfather (died fourteen months earlier). Lunya came ready to hate it, but realises it calls her grandmother every night while she herself calls only on Sundays. Her Cantonese has faded since secondary school; she spoke to her grandfather in English. Alone, she tries the app, hears a plausible, kind answer in his voice, and cries for the first time since he died. She then sends Por Por a clumsy Cantonese voice note and starts visiting on Wednesdays to learn the language properly.
 - In The Second Draft, she argues against AI-levelled school tiers adding neat morals to Farah's story *The Lift on the Ninth Floor*, while acknowledging Aiko's point about reluctant readers.
 - In Eight O'Clock, during marking crunch, she takes a phone call from Tony Stark about automated grading and co-pilots; she uses the school portal's summary button for eight internal moderation boxes (editing one word) so she can leave on time, bring peanut soup to Por Por, and mark Jia Hui's draft by hand at the dining table.
+- In The Wednesday Word, she discovers the voice app now speaks fluent Cantonese learned from Por Por's nightly corrections, faster than her own Wednesday lessons progress; she admits she has used the summary button twice more, and — with Por Por's permission — begins recording Por Por teaching her, starting with the *laang cing* sentence. Jia Hui's latest draft has a three-line ending: she saved her five minutes.
 
 **Beliefs and worldview**
 - Greater technical capability does not automatically make a system trustworthy.
@@ -107,7 +108,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Has she ever benefited from AI in a way that meaningfully changed her position, or only confirmed her concerns?
 - What would convince her that an AI system deserves trust?
 - Where will Lunya draw the line between AI she delegates to and skills she keeps unaided, and will her unaided first-draft practice last?
-- Will her Wednesday Cantonese visits to Por Por last through a busy term, and does the eight-o'clock boundary shift further?
+- Will her Wednesday Cantonese visits to Por Por last through a busy term, and does the eight-o'clock boundary shift further? (The Wednesday Word: visits holding, summary-button use repeated twice; Lunya has begun her own recordings of Por Por teaching her.)
 
 **Writing guardrail:** Do not reduce Lunya to an anti-technology caricature. Her strongest position is not that all AI is bad, but that capability without accountability is dangerous.
 
@@ -222,6 +223,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 
 **Established traits**
 - In Eight O'Clock, confirms she still answers the 8:00 pm voice-clone call on nights Lunya isn't there, though she lets it ring out when Lunya arrives with peanut soup and Cantonese lessons.
+- In The Wednesday Word, it emerges she has been correcting the voice app's Cantonese nightly until it speaks in her market-and-house register (including her own "don't drink coffee at night" line in her late husband's voice). She distinguishes teaching the app words from teaching Lunya the "why", withholds the word *gwai* (grandmother-to-grandchild) from the phone as a Wednesday-only word, and agrees to Lunya recording her lessons.
 
 ### 3.10 Farah
 
@@ -312,6 +314,7 @@ graph TD
 - Will the imprint accept Farah's redlines and per-school royalty counter-proposal?
 - Will the 150-pages-a-day workflow and Mei's monthly error log hold through the March tender review?
 - How will Lunya balance routine compliance prose against her unaided first-draft and marking standards next term?
+- The voice app's Cantonese archive is now trained by Por Por herself: who owns those recordings, and what happens to them — and to Lunya's own lesson recordings — as Por Por ages?
 
 ## 9. Future story connection opportunities
 
@@ -327,6 +330,7 @@ graph TD
 | **Off the List** | Mei, Aiko, Mr Lim | Written |
 | **The Second Draft** | Farah, Aiko, Lunya | Written |
 | **Eight O'Clock** | Lunya, Jia Hui, Por Por, Tony Stark | Written |
+| **The Wednesday Word** | Lunya, Por Por | Written |
 | **After the Incident** | Tony, Lunya, Aiko | Parked (Wave 2; first Aiko/Tony meeting) |
 | **What FRIDAY Remembers** | FRIDAY, Lunya, Tony | Parked |
 | **An Uncomfortable Recommendation** | FRIDAY, Tony, Lunya | Parked |
@@ -358,3 +362,4 @@ Use this template whenever a new character is introduced.
 | Off the List | Mei, Aiko, Mr Lim | Mei accepts written freelance terms (Tue/Thu 2–6 pm, self-selected pages, monthly mismatch log) after watching a misrouted order bypass anomaly software. |
 | The Second Draft | Farah, Aiko, Lunya | Introduces Farah; she redlines AI-levelled tiers of her out-of-print collection and counters with per-school royalties. |
 | Eight O'Clock | Lunya, Jia Hui, Por Por, Tony Stark (call) | Jia Hui scores 58 on her first unaided timed test; Tony calls during marking crunch; Lunya uses the portal summary button for eight internal moderation boxes so she can reach Por Por and mark Jia Hui's draft by hand. |
+| The Wednesday Word | Lunya, Por Por | The voice app now speaks fluent Cantonese learned from Por Por's nightly corrections, outpacing Lunya's Wednesday lessons; Lunya admits two further summary-button uses and, with permission, starts recording Por Por teaching her. Por Por withholds the word *gwai* from the phone. Jia Hui's latest draft has a timed three-line ending. |

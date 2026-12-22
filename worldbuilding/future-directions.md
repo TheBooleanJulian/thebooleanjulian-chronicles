@@ -4,7 +4,7 @@
 > Everything in this document is a **proposal, not canon**, until a published story establishes it.
 > For established facts, character guardrails, continuity rules, and the continuity log, read [character-sheet.md](character-sheet.md) first.
 >
-> **Current status (21 December 2026):** The four-story local-cast slate (*A Human in the Loop*, *Try Again*, *Mr Lim's Reason*, *The Echo*) is complete, and the Wave 1.5 continuation (*Off the List*, *The Second Draft*, *Eight O'Clock*) has been drafted. See `docs/plans/2026-12-21-next-chapters.md` and §4 below.
+> **Current status (21 December 2026):** The four-story local-cast slate (*A Human in the Loop*, *Try Again*, *Mr Lim's Reason*, *The Echo*) is complete, the Wave 1.5 continuation (*Off the List*, *The Second Draft*, *Eight O'Clock*) is published, and *The Wednesday Word* (Lunya/Por Por) continues it. Next slate seeds are in §3–§4 below.
 
 ## 0. Setting, voice and Tony's role (author decisions, 20 December 2026)
 
@@ -31,6 +31,11 @@ Prioritise character depth and accumulated consequences before reopening Tony/FR
 - **Off the List** — *Drafted* (`stories/off-the-list.md`). Mei, Aiko, Mr Lim; no new character.
 - **The Second Draft** — *Drafted* (`stories/the-second-draft.md`). Farah (new character), Aiko, Lunya.
 - **Eight O'Clock** — *Drafted* (`stories/eight-oclock.md`). Lunya, Jia Hui, Por Por, Tony Stark (phone call); no new character.
+- **The Wednesday Word** — *Drafted* (`stories/the-wednesday-word.md`). Lunya, Por Por; no new character. The app learns Por Por's Cantonese from her corrections; one word withheld.
+- **Farah's answer** — *Seed*. Farah, Aiko. The imprint replies: redlines accepted, royalties refused; Farah decides what a ramp with the top door open is worth.
+- **The first monthly log** — *Seed*. Mei, Aiko, Mr Lim. Mei's first root-cause mismatch sheet reaches Mr Lim's desk.
+- **Jia Hui, timed** — *Seed*. Lunya, Jia Hui. Second unaided timed test; finishing at a lower mark, and whether that feels like winning.
+- **March, across the road** — *Seed* (slate closer). Mei, Mr Lim, Aiko. The tender result and the promised straight conversation, log on the table, no slides.
 - **After the Incident** — *Parked* (Wave 2).
 - **What FRIDAY Remembers** — *Parked* (Wave 2).
 - **An Uncomfortable Recommendation** — *Parked* (Wave 2).
@@ -38,8 +43,8 @@ Prioritise character depth and accumulated consequences before reopening Tony/FR
 
 ## 4. Recommended writing order
 
-1. Publish **Off the List**, **The Second Draft**, and **Eight O'Clock** on a `feature/*` branch.
-2. Re-run `python3 scripts/build_index.py` (or let `.github/workflows/index.yml` rebuild `index.json` on push).
+1. Publish **The Wednesday Word** on a `feature/*` branch; re-run `python3 scripts/build_index.py` (or let `.github/workflows/index.yml` rebuild `index.json` on push).
+2. Write the next slate in order: Farah's answer → the first monthly log → Jia Hui, timed → March, across the road. No new named characters; Farah's payoff comes before further breadth.
 3. Move to Wave 2 (*After the Incident*) when ready for Aiko and Tony's first meeting.
 
 ## 5. Craft guardrails for the next batch
