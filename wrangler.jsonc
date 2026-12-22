@@ -11,11 +11,9 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*", "/healthz"]
   },
-  // Cutover: in thebooleanjulian-db apply both chronicles migrations, then run
-  //   node scripts/provision.mjs <supabase.env> thebooleanjulian_chronicles <out dir>
-  // which prints the Hyperdrive id. Uncomment this line with that id and deploy. Until then the counter and comments are off and
-  // the reader shows no counts or comment box.
-  // "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "<thebooleanjulian-chronicles-db hyperdrive id>" }],
+  // Hyperdrive "thebooleanjulian-chronicles-db" (created 2026-12-22 by thebooleanjulian-db scripts/provision.mjs).
+  // Remove this line to switch the counter and comments off again; the reader then shows neither.
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "185f87b0eeef42ee9dd846e417574f73" }],
   // Per-IP limits for comments (3 a minute) and upvotes (30 a minute). Workers Rate Limiting: counters live in
   // Cloudflare's memory, nothing is stored. namespace_id only has to be unique within the account.
   "ratelimits": [
