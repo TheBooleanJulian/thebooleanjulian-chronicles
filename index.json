@@ -1,22 +1,58 @@
 {
   "stories": [
     {
-      "slug": "the-wednesday-word",
-      "title": "The Wednesday Word",
-      "summary": "Por Por has been teaching the voice app her Cantonese every night. Lunya has Wednesdays",
-      "date": "2026-12-21",
-      "published_at": "2026-12-22T09:54:42+08:00",
-      "words": 1692,
-      "path": "stories/the-wednesday-word.md"
+      "slug": "across-the-road",
+      "title": "Across the Road",
+      "summary": "The tender result arrives, and Mr Lim keeps his promise: the log on the table, the books open, no slides",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T10:23:00+08:00",
+      "words": 1924,
+      "path": "stories/across-the-road.md"
+    },
+    {
+      "slug": "the-last-five-minutes",
+      "title": "The Last Five Minutes",
+      "summary": "Jia Hui finishes her second unaided timed test, scores lower than the first, and asks whether that counts as winning",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T10:22:00+08:00",
+      "words": 1549,
+      "path": "stories/the-last-five-minutes.md"
+    },
+    {
+      "slug": "the-mismatch-sheet",
+      "title": "The Mismatch Sheet",
+      "summary": "Mei's first monthly root-cause log reaches Mr Lim's desk, with the circuit diagram filed where it belongs",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T10:21:00+08:00",
+      "words": 1775,
+      "path": "stories/the-mismatch-sheet.md"
+    },
+    {
+      "slug": "the-top-door",
+      "title": "The Top Door",
+      "summary": "The imprint accepts Farah's redlines and refuses her royalties, and she must price a ramp whose top door stands open",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T10:20:00+08:00",
+      "words": 1840,
+      "path": "stories/the-top-door.md"
     },
     {
       "slug": "after-the-incident",
       "title": "After the Incident",
       "summary": "Aiko meets the man who built the tools, after one of hers fails in public",
       "date": "2026-12-22",
-      "published_at": "2026-12-22T09:54:42+08:00",
+      "published_at": "2026-12-22T09:45:00+08:00",
       "words": 1670,
       "path": "stories/after-the-incident.md"
+    },
+    {
+      "slug": "the-wednesday-word",
+      "title": "The Wednesday Word",
+      "summary": "Por Por has been teaching the voice app her Cantonese every night. Lunya has Wednesdays",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T21:00:00+08:00",
+      "words": 1693,
+      "path": "stories/the-wednesday-word.md"
     },
     {
       "slug": "the-second-draft",
