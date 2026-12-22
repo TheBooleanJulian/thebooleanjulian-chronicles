@@ -285,26 +285,25 @@ The stories are connected by Lunya and by their recurring questions about how pe
 
 ## 5. Relationship map
 
-```mermaid
-graph TD
-    L[Lunya] ---|old friends; respectful disagreement| A[Aiko]
-    L ---|old friends; authorship debate| FO[Farah]
-    A ---|old friends; access debate| FO
-    L ---|challenger and interlocutor| T[Tony Stark]
-    T ---|creator and AI assistant| F[FRIDAY]
-    T ---|created; serious past failure| U[Ultron]
-    T -.-> H[Happy]
-    T -.-> B[Stark Industries board]
-    L -.-> F
-    A ---|met once by video call; page 47| T
-    A -.-> F
-    A ---|former colleagues; monthly mismatch log| M[Mei]
-    A ---|works for| O[Mr Lim]
-    M ---|freelance client; log + teaching from April| O
-    L ---|questions her generated image; prefers her blurry real photo| P[Unnamed teenage photographer]
-    L ---|teacher and student; "Try again"| J[Jia Hui]
-    L ---|granddaughter; Wednesday Cantonese lessons| PP[Por Por]
-    A -.-|met once; "Auntie"| PP
+```relations
+Lunya | Aiko | old friends; respectful disagreement
+Lunya | Farah | old friends; authorship debate
+Aiko | Farah | old friends; access debate
+Lunya | Tony Stark | challenger and interlocutor
+Tony Stark | FRIDAY | creator and AI assistant
+Tony Stark | Ultron | created; serious past failure
+Tony Stark | Happy | | dotted-arrow
+Tony Stark | Stark Industries board | | dotted-arrow
+Lunya | FRIDAY | | dotted-arrow
+Aiko | Tony Stark | met once by video call; page 47
+Aiko | FRIDAY | | dotted-arrow
+Aiko | Mei | former colleagues; monthly mismatch log
+Aiko | Mr Lim | works for
+Mei | Mr Lim | freelance client; log + teaching from April
+Lunya | Unnamed teenage photographer | questions her generated image; prefers her blurry real photo
+Lunya | Jia Hui | teacher and student; "Try again"
+Lunya | Por Por | granddaughter; Wednesday Cantonese lessons
+Aiko | Por Por | met once; "Auntie" | dotted
 ```
 
 ---
