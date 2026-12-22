@@ -1,22 +1,22 @@
 {
   "stories": [
     {
-      "slug": "after-the-incident",
-      "title": "After the Incident",
-      "summary": "Aiko meets the man who built the tools, after one of hers fails in public",
-      "date": "2026-12-22",
-      "published_at": "",
-      "words": 1666,
-      "path": "stories/after-the-incident.md"
-    },
-    {
       "slug": "the-wednesday-word",
       "title": "The Wednesday Word",
       "summary": "Por Por has been teaching the voice app her Cantonese every night. Lunya has Wednesdays",
       "date": "2026-12-21",
-      "published_at": "",
+      "published_at": "2026-12-22T09:54:42+08:00",
       "words": 1692,
       "path": "stories/the-wednesday-word.md"
+    },
+    {
+      "slug": "after-the-incident",
+      "title": "After the Incident",
+      "summary": "Aiko meets the man who built the tools, after one of hers fails in public",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T09:54:42+08:00",
+      "words": 1670,
+      "path": "stories/after-the-incident.md"
     },
     {
       "slug": "the-second-draft",
