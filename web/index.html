@@ -148,6 +148,42 @@ article pre { margin:0 0 1.15em; padding:12px 16px; overflow-x:auto; background:
 article pre code { background:none; padding:0; font-size:13px; line-height:18px; }
 .end { margin-top:3em; display:flex; justify-content:space-between; align-items:center; gap:12px; color:var(--ink-faint); }
 
+/* comments */
+.comments { scroll-margin-top:64px; margin-top:3.5em; padding-top:24px; border-top:1px solid var(--line); font-size:15px; line-height:1.6; }
+.comments[hidden] { display:none; }
+.comments-head { display:flex; justify-content:space-between; align-items:center; gap:12px; margin:0 0 16px; }
+.comments-head .label { color:var(--ink-muted); }
+.sort { display:flex; gap:4px; }
+.sort button { height:26px; padding:0 9px; background:transparent; border:1px solid var(--line); border-radius:4px; color:var(--ink-muted); cursor:pointer; }
+.sort button[aria-pressed="true"] { border-color:var(--cyan-ink); color:var(--cyan-ink); }
+.comment-form { display:grid; gap:10px; margin:0 0 26px; padding:16px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-lg); }
+.comment-form label { display:grid; gap:5px; color:var(--ink-muted); font-size:13px; }
+.comment-form input, .comment-form textarea {
+  width:100%; padding:9px 11px; font:inherit; font-size:15px; color:var(--ink);
+  background:var(--bg); border:1px solid var(--line-strong); border-radius:var(--radius-md);
+}
+.comment-form input { max-width:20rem; }
+.comment-form textarea { min-height:6.5em; resize:vertical; }
+.comment-form .hp { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
+.form-foot { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+.form-foot .note { color:var(--ink-faint); font-size:12.5px; }
+.form-foot .status { font-size:13px; }
+.form-foot .status.err { color:var(--danger); }
+.btn-primary { height:34px; padding:0 16px; font:600 12px/1 var(--display); letter-spacing:.12em; text-transform:uppercase; background:var(--cyan); color:var(--on-accent); border:0; border-radius:var(--radius-md); cursor:pointer; }
+.btn-primary:hover { box-shadow:var(--glow-cyan); }
+.btn-primary:disabled { opacity:.55; cursor:default; box-shadow:none; }
+.comment-list { display:grid; gap:12px; margin:0; padding:0; list-style:none; }
+.comment { display:grid; grid-template-columns:auto 1fr; gap:4px 12px; padding:12px 0 14px; border-bottom:1px solid var(--line); }
+.comment:last-child { border-bottom:0; }
+.vote { grid-row:span 2; align-self:start; display:grid; justify-items:center; gap:1px; min-width:40px; padding:5px 6px; background:transparent; border:1px solid var(--line); border-radius:var(--radius-md); color:var(--ink-muted); cursor:pointer; font:500 12px/1.2 var(--mono); }
+.vote:hover { border-color:var(--cyan-ink); }
+.vote[aria-pressed="true"] { border-color:var(--cyan-ink); color:var(--cyan-ink); background:var(--cyan-tint); }
+.comment-meta { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; color:var(--ink-faint); }
+.comment-meta strong { color:var(--ink); font-weight:600; font-size:14px; }
+.comment-meta .tag { padding:1px 5px; border:1px solid var(--line); border-radius:3px; font-size:10px; text-transform:uppercase; letter-spacing:.08em; }
+.comment-body { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; }
+.comments .empty { color:var(--ink-muted); margin:0; }
+
 @media (max-width:520px) {
   article { padding-top:32px; }
 }
@@ -307,6 +343,101 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
       reads[slug] = d.reads; store("chron.reads", reads);
     }).catch(function () {});
   }
+  /* ---------- comments + upvotes (worker.js /api/comments) ---------- */
+  // Names are self-declared and not verified. Upvotes are deduped by a random id kept in this browser.
+  var CAPI = API ? "/api/comments" : null;
+  var comments = { slug: null, list: [] };
+  var myVotes = store("chron.votes") || {}; // {commentId: true}
+  var sortBy = store("chron.sort") === "new" ? "new" : "top";
+  function voterId() {
+    var id = store("chron.voter");
+    if (typeof id === "string" && /^[0-9a-f]{32}$/.test(id)) return id;
+    var b = new Uint8Array(16); crypto.getRandomValues(b);
+    id = Array.prototype.map.call(b, function (x) { return ("0" + x.toString(16)).slice(-2); }).join("");
+    store("chron.voter", id); return id;
+  }
+  function commentTime(iso) {
+    return new Intl.DateTimeFormat("en-SG", { timeZone: "Asia/Singapore", day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit", hour12: true }).format(new Date(iso));
+  }
+  function sortedComments() {
+    var list = comments.list.slice();
+    if (sortBy === "top") list.sort(function (a, b) { return b.votes - a.votes || a.id - b.id; });
+    else list.sort(function (a, b) { return b.id - a.id; });
+    return list;
+  }
+  function renderComments() {
+    var box = $("commentList"), head = $("commentCount");
+    if (!box) return;
+    var n = comments.list.length;
+    head.textContent = n ? n + (n === 1 ? " comment" : " comments") : "Comments";
+    $("sortTop").setAttribute("aria-pressed", String(sortBy === "top"));
+    $("sortNew").setAttribute("aria-pressed", String(sortBy === "new"));
+    if (!n) { box.innerHTML = '<li class="empty">No comments yet. Be the first to share a thought.</li>'; return; }
+    box.innerHTML = sortedComments().map(function (c) {
+      var on = !!myVotes[c.id];
+      return '<li class="comment"><button class="vote" type="button" data-id="' + c.id + '" aria-pressed="' + on + '" aria-label="Upvote comment by ' + esc(c.name) + ' (' + c.votes + ')"><span aria-hidden="true">&#9650;</span><span>' + c.votes + '</span></button>' +
+        '<div class="comment-meta"><strong>' + esc(c.name) + '</strong><span class="tag mono">unverified</span><time class="mono" datetime="' + esc(c.created_at) + '">' + esc(commentTime(c.created_at)) + '</time></div>' +
+        '<p class="comment-body">' + esc(c.body) + '</p></li>';
+    }).join("");
+  }
+  function commentsHTML() {
+    var name = store("chron.name") || "";
+    return '<section class="comments" id="comments" hidden aria-labelledby="commentCount">' +
+      '<div class="comments-head"><h2 class="label" id="commentCount" style="margin:0">Comments</h2><div class="sort mono" role="group" aria-label="Sort comments"><button type="button" id="sortTop">Top</button><button type="button" id="sortNew">New</button></div></div>' +
+      '<form class="comment-form" id="commentForm" novalidate>' +
+      '<label>Name <input id="cName" name="name" maxlength="40" autocomplete="nickname" required value="' + esc(String(name)).replace(/"/g, "&quot;") + '" placeholder="Any name you like"></label>' +
+      '<label>Your thoughts <textarea id="cBody" name="body" maxlength="2000" required placeholder="What did this story make you think about?"></textarea></label>' +
+      '<div class="hp" aria-hidden="true"><label>Website <input id="cSite" name="website" tabindex="-1" autocomplete="off"></label></div>' +
+      '<div class="form-foot"><span class="note">Names are not verified. Be kind; comments may be removed.</span><span class="status" id="cStatus" role="status"></span><button class="btn-primary" type="submit" id="cSend">Post</button></div>' +
+      '</form><ul class="comment-list" id="commentList"></ul></section>';
+  }
+  function loadComments(slug) {
+    if (!CAPI) return;
+    comments = { slug: slug, list: [] };
+    fetch(CAPI + "/" + encodeURIComponent(slug)).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || !d.enabled || current !== slug || !$("comments")) return;
+      comments.list = d.comments || [];
+      $("comments").hidden = false;
+      wireComments(slug);
+      renderComments();
+    }).catch(function () {});
+  }
+  function wireComments(slug) {
+    $("sortTop").onclick = function () { sortBy = "top"; store("chron.sort", sortBy); renderComments(); };
+    $("sortNew").onclick = function () { sortBy = "new"; store("chron.sort", sortBy); renderComments(); };
+    $("commentList").onclick = function (e) {
+      var btn = e.target.closest(".vote");
+      if (!btn || btn.disabled) return;
+      var id = Number(btn.getAttribute("data-id")), up = !myVotes[id];
+      btn.disabled = true;
+      fetch(CAPI + "/" + id + "/vote", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ voter: voterId(), up: up }) })
+        .then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+          btn.disabled = false;
+          if (!d || comments.slug !== slug) return;
+          if (d.voted) myVotes[id] = true; else delete myVotes[id];
+          store("chron.votes", myVotes);
+          comments.list.forEach(function (c) { if (c.id === id) c.votes = d.votes; });
+          renderComments();
+        }).catch(function () { btn.disabled = false; });
+    };
+    $("commentForm").onsubmit = function (e) {
+      e.preventDefault();
+      var name = $("cName").value.trim(), body = $("cBody").value.trim(), status = $("cStatus");
+      status.className = "status";
+      if (!name || !body) { status.className = "status err"; status.textContent = !name ? "Add a name." : "Write something first."; return; }
+      $("cSend").disabled = true; status.textContent = "Posting…";
+      fetch(CAPI + "/" + encodeURIComponent(slug), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: name, body: body, website: $("cSite").value }) })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
+        .then(function (res) {
+          $("cSend").disabled = false;
+          if (!res.ok || !res.d.comment) { status.className = "status err"; status.textContent = res.d.detail || "Could not post. Try again."; return; }
+          store("chron.name", name);
+          $("cBody").value = ""; status.textContent = "Posted.";
+          if (comments.slug === slug) { comments.list.push(res.d.comment); sortBy = "new"; store("chron.sort", sortBy); renderComments(); }
+        }).catch(function () { $("cSend").disabled = false; status.className = "status err"; status.textContent = "Could not post. Check your connection."; });
+    };
+  }
+
   function readsLabel(slug) {
     var n = reads[slug];
     return n ? "<span>" + n.toLocaleString("en-SG") + (n === 1 ? " read" : " reads") + "</span>" : "";
@@ -376,8 +507,9 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     window.scrollTo(0, 0);
     loadText(s).then(function (text) {
       if (current !== slug) return;
-      view.innerHTML = "<article>" + render(text) + '<div class="end mono"><span>' + readTime(s.words) + '</span>' + readsLabel(slug) + '<a href="#/">Back to library</a></div></article>' + siteFooter();
+      view.innerHTML = "<article>" + render(text) + '<div class="end mono"><span>' + readTime(s.words) + '</span>' + readsLabel(slug) + '<a href="#/">Back to library</a></div>' + commentsHTML() + '</article>' + siteFooter();
       countRead(slug);
+      loadComments(slug);
       var pos = store("chron.pos." + slug);
       if (pos > 0.02 && pos < 0.97) window.scrollTo(0, pos * maxScroll());
       updateProgress();
@@ -386,7 +518,11 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
       view.innerHTML = '<main><div class="state"><span class="err">Could not load this story.</span> <a href="#/">Back to library</a></div></main>';
     });
   }
-  function maxScroll() { return Math.max(1, document.documentElement.scrollHeight - innerHeight); }
+  function maxScroll() { // reading progress ends at the story's end line, not below the comments
+    var end = document.querySelector("article > .end");
+    var bottom = end ? end.getBoundingClientRect().bottom + scrollY : document.documentElement.scrollHeight;
+    return Math.max(1, Math.min(document.documentElement.scrollHeight, bottom) - innerHeight);
+  }
   function updateProgress() {
     if (!current) return;
     var f = Math.min(1, Math.max(0, scrollY / maxScroll()));
