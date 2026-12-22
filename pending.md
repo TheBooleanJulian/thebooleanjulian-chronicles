@@ -2,7 +2,9 @@
 
 Both features ship switched off: until `wrangler.jsonc` has a Hyperdrive binding, the reader shows no counts and no comment box.
 
-## 1. Database (thebooleanjulian-db, on your machine)
+## 1. Database (thebooleanjulian-db, on your machine) — done 2026-12-22
+
+Both migrations applied; Hyperdrive `thebooleanjulian-chronicles-db` = `185f87b0eeef42ee9dd846e417574f73`.
 
 Needs the Supabase admin env file (the one with `SUPABASE_DB_URL`) and `wrangler login` on the Cloudflare account that holds `thebooleanjulian.dev`.
 
@@ -21,7 +23,7 @@ Then promote thebooleanjulian-db `dev → main` when convenient (records that th
 
 ## 2. This repo
 
-- [ ] Feature branch: uncomment the `hyperdrive` line in `wrangler.jsonc` with the printed id → PR into `dev`.
+- [x] Feature branch: uncomment the `hyperdrive` line in `wrangler.jsonc` with the printed id → PR into `dev`.
 - [ ] PR `dev → main`. Workers Builds deploys (now runs `npm install` for bot-core).
 - [ ] Check `https://chronicles.thebooleanjulian.dev/healthz` → `"db":"ok"`; open a story: comment box appears, cards show "N reads" after the first visits.
 
