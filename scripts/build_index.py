@@ -61,7 +61,8 @@ def build():
 
     stories = [parse(p) for p in sorted(STORIES.glob("*.md"))]
     for story in stories:
-        # Prefer the original add-to-repository commit, not later edits.
+        # An explicit published_at in index.json wins (manual chronology);
+        # otherwise use the original add-to-repository commit, not later edits.
         try:
             result = subprocess.run(
                 ["git", "log", "--diff-filter=A", "--format=%aI", "--", story["path"]],
@@ -72,7 +73,7 @@ def build():
             )
         except OSError:
             git_timestamp = ""
-        story["published_at"] = git_timestamp or previous.get(story["slug"], "")
+        story["published_at"] = previous.get(story["slug"], "") or git_timestamp
 
     # Newest publication first. Keep undated entries at the bottom.
     stories.sort(
