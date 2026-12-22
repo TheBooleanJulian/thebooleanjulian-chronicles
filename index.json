@@ -1,6 +1,51 @@
 {
   "stories": [
     {
+      "slug": "the-wednesday-word",
+      "title": "The Wednesday Word",
+      "summary": "Por Por has been teaching the voice app her Cantonese every night. Lunya has Wednesdays",
+      "date": "2026-12-21",
+      "published_at": "2026-12-22T09:54:42+08:00",
+      "words": 1692,
+      "path": "stories/the-wednesday-word.md"
+    },
+    {
+      "slug": "after-the-incident",
+      "title": "After the Incident",
+      "summary": "Aiko meets the man who built the tools, after one of hers fails in public",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T09:54:42+08:00",
+      "words": 1670,
+      "path": "stories/after-the-incident.md"
+    },
+    {
+      "slug": "the-second-draft",
+      "title": "The Second Draft",
+      "summary": "An old friend brings a contract to the kopitiam, and finds her own stories rewritten so nobody has to stumble",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T15:31:55+08:00",
+      "words": 1876,
+      "path": "stories/the-second-draft.md"
+    },
+    {
+      "slug": "off-the-list",
+      "title": "Off the List",
+      "summary": "Mei answers Mr Lim's email, after watching another workplace trust a screen to tell it where to look",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T15:31:55+08:00",
+      "words": 1789,
+      "path": "stories/off-the-list.md"
+    },
+    {
+      "slug": "eight-oclock",
+      "title": "Eight O'Clock",
+      "summary": "In the busiest week of term, Lunya discovers who pays when she refuses to take a shortcut",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T15:31:55+08:00",
+      "words": 2001,
+      "path": "stories/eight-oclock.md"
+    },
+    {
       "slug": "the-echo",
       "title": "The Echo",
       "summary": "Lunya's grandmother hears her husband's voice every night, in a language he never spoke to her",
