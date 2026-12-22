@@ -32,11 +32,11 @@ Prioritise character depth and accumulated consequences before reopening Tony/FR
 - **The Second Draft** — *Drafted* (`stories/the-second-draft.md`). Farah (new character), Aiko, Lunya.
 - **Eight O'Clock** — *Drafted* (`stories/eight-oclock.md`). Lunya, Jia Hui, Por Por, Tony Stark (phone call); no new character.
 - **The Wednesday Word** — *Drafted* (`stories/the-wednesday-word.md`). Lunya, Por Por; no new character. The app learns Por Por's Cantonese from her corrections; one word withheld.
-- **Farah's answer** — *Seed*. Farah, Aiko. The imprint replies: redlines accepted, royalties refused; Farah decides what a ramp with the top door open is worth.
-- **The first monthly log** — *Seed*. Mei, Aiko, Mr Lim. Mei's first root-cause mismatch sheet reaches Mr Lim's desk.
-- **Jia Hui, timed** — *Seed*. Lunya, Jia Hui. Second unaided timed test; finishing at a lower mark, and whether that feels like winning.
-- **March, across the road** — *Seed* (slate closer). Mei, Mr Lim, Aiko. The tender result and the promised straight conversation, log on the table, no slides.
-- **After the Incident** — *Parked* (Wave 2).
+- **Farah's answer** — *Published*. Farah, Aiko. The imprint replies: redlines accepted, royalties refused; Farah decides what a ramp with the top door open is worth.
+- **The first monthly log** — *Published*. Mei, Aiko, Mr Lim. Mei's first root-cause mismatch sheet reaches Mr Lim's desk.
+- **Jia Hui, timed** — *Published*. Lunya, Jia Hui. Second unaided timed test; finishing at a lower mark, and whether that feels like winning.
+- **March, across the road** — *Published* (slate closer). Mei, Mr Lim, Aiko. The tender result and the promised straight conversation, log on the table, no slides.
+- **After the Incident** — *Published* 22 Dec 2026 (Wave 2 opener, ahead of slate).
 - **What FRIDAY Remembers** — *Parked* (Wave 2).
 - **An Uncomfortable Recommendation** — *Parked* (Wave 2).
 - **A Second Opinion** — *Parked* (Wave 3).

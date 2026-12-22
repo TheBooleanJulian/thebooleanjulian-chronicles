@@ -184,6 +184,8 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
   var DEFAULT_ROSTER = ["Lunya", "Aiko", "Mei", "Mr Lim", "Tony Stark", "Jia Hui", "Por Por", "Farah"];
   var roster = store("chron.roster");
   if (!(roster && roster.length)) roster = DEFAULT_ROSTER;
+  var reads = store("chron.reads") || {}; // {slug: n} from /api/reads (worker.js); empty when the counter is off
+  var API = /^https?:$/.test(location.protocol) ? "/api/reads" : null;
 
   /* ---------- storage (always guarded) ---------- */
   function store(key, val) {
@@ -289,6 +291,27 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     }).catch(function () {}); // keep fallback/cached roster if the bible cannot be fetched
   }
 
+  function loadReads() {
+    if (!API) return;
+    fetch(API).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || !d.reads) return;
+      reads = d.reads; store("chron.reads", reads);
+      if (!current && !/^#\/universe-bible$/.test(location.hash)) route();
+    }).catch(function () {});
+  }
+  function countRead(slug) { // once per browser per story
+    if (!API || store("chron.counted." + slug)) return;
+    fetch(API + "/" + encodeURIComponent(slug), { method: "POST" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d) return;
+      store("chron.counted." + slug, 1);
+      reads[slug] = d.reads; store("chron.reads", reads);
+    }).catch(function () {});
+  }
+  function readsLabel(slug) {
+    var n = reads[slug];
+    return n ? "<span>" + n.toLocaleString("en-SG") + (n === 1 ? " read" : " reads") + "</span>" : "";
+  }
+
   /* ---------- views ---------- */
   function readTime(words) { return Math.max(1, Math.round(words / WPM)) + " min read"; }
   function publishedLabel(value) {
@@ -321,7 +344,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
       var status = pct >= 97 ? "Finished" : pct > 2 ? "Resume " + pct + "%" : "";
       return '<li><a class="card" href="#/' + encodeURIComponent(s.slug) + '"><div class="card-heading"><span class="story-number mono" aria-label="Story number ' + (i + 1) + '">' + String(stories.length - i).padStart(2, "0") + '</span><h2>' + esc(s.title) + '</h2></div>' +
         (s.summary ? "<p>" + esc(s.summary) + "</p>" : "") +
-        '<div class="meta mono"><span>' + readTime(s.words) + "</span>" + (s.published_at ? '<time datetime="' + esc(s.published_at) + '">' + esc(publishedLabel(s.published_at)) + "</time>" : (s.date ? "<span>" + s.date + "</span>" : "")) + (status ? '<span class="read">' + status + "</span>" : "") + "</div></a></li>";
+        '<div class="meta mono"><span>' + readTime(s.words) + "</span>" + (s.published_at ? '<time datetime="' + esc(s.published_at) + '">' + esc(publishedLabel(s.published_at)) + "</time>" : (s.date ? "<span>" + s.date + "</span>" : "")) + readsLabel(s.slug) + (status ? '<span class="read">' + status + "</span>" : "") + "</div></a></li>";
     }).join("") + '</ul></main><aside class="library-aside"><section class="cub"><span class="label">WORLD GUIDE</span><h2>Chronicles Universe Bible</h2><p>Meet the characters, explore their relationships, and follow the threads connecting stories across the universe.</p><div class="roster" id="roster">' + rosterHTML() + '</div><a href="#/universe-bible">Explore the character bible <span aria-hidden="true">→</span></a></section></aside></div>';
     view.innerHTML = html + siteFooter();
     window.scrollTo(0, 0);
@@ -353,7 +376,8 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     window.scrollTo(0, 0);
     loadText(s).then(function (text) {
       if (current !== slug) return;
-      view.innerHTML = "<article>" + render(text) + '<div class="end mono"><span>' + readTime(s.words) + '</span><a href="#/">Back to library</a></div></article>' + siteFooter();
+      view.innerHTML = "<article>" + render(text) + '<div class="end mono"><span>' + readTime(s.words) + '</span>' + readsLabel(slug) + '<a href="#/">Back to library</a></div></article>' + siteFooter();
+      countRead(slug);
       var pos = store("chron.pos." + slug);
       if (pos > 0.02 && pos < 0.97) window.scrollTo(0, pos * maxScroll());
       updateProgress();
@@ -392,6 +416,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     stories = hadCache ? cache : [];
     route();
     loadRoster();
+    loadReads();
     loadIndex().then(function (list) {
       stories = list; store("chron.index", list);
       if (!current) route(); // don't re-render a story that is already open
