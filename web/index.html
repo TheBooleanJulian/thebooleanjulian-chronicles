@@ -148,6 +148,39 @@ article pre { margin:0 0 1.15em; padding:12px 16px; overflow-x:auto; background:
 article pre code { background:none; padding:0; font-size:13px; line-height:18px; }
 .end { margin-top:3em; display:flex; justify-content:space-between; align-items:center; gap:12px; color:var(--ink-faint); }
 
+/* relationship mindmap (```relations blocks in the Universe Bible) */
+.relations-map { margin:0 0 1.4em; padding:14px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-lg); }
+.relations-scroll { overflow-x:auto; overflow-y:hidden; -webkit-overflow-scrolling:touch; border-radius:var(--radius-md); }
+.relations-svg { display:block; width:100%; min-width:640px; height:auto; font-family:var(--sans); }
+.rel-edge { transition:opacity 140ms var(--ease); }
+.rel-edge path { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+.rel-edge.solid path { stroke:var(--line-strong); stroke-width:1.6; }
+.rel-edge.dotted path, .rel-edge.dotted-arrow path, .rel-edge.dashed path, .rel-edge.dashed-arrow path { stroke:var(--magenta-ink); stroke-width:1.8; stroke-dasharray:.5 6; }
+.rel-node { cursor:pointer; outline:none; transition:opacity 140ms var(--ease); }
+.rel-node rect { fill:var(--surface-raised); stroke:var(--line-strong); stroke-width:1.5; transition:fill 140ms var(--ease), stroke 140ms var(--ease); }
+.rel-node text { font:600 12px var(--display); letter-spacing:.02em; fill:var(--ink); text-anchor:middle; dominant-baseline:central; pointer-events:none; user-select:none; }
+.rel-node.hub rect { fill:var(--cyan-tint); stroke:var(--cyan-ink); }
+.rel-node:hover rect, .rel-node:focus-visible rect, .rel-node.is-lit rect { stroke:var(--cyan-ink); }
+.rel-node.is-lit rect { fill:var(--cyan-tint); stroke-width:2.2; }
+.relations-svg.has-active .rel-edge:not(.is-lit) { opacity:.18; }
+.relations-svg.has-active .rel-node:not(.is-lit) { opacity:.32; }
+.rel-edge.is-lit path { stroke-width:2.4; }
+.relations-detail { margin-top:12px; padding-top:10px; border-top:1px solid var(--line); min-height:42px; color:var(--ink-muted); font-size:13px; line-height:1.55; }
+.relations-detail .rel-detail-head { margin:0 0 6px; color:var(--ink); font:600 13px/1.4 var(--display); letter-spacing:.04em; text-transform:uppercase; }
+.relations-detail ul { margin:0; padding-left:1.2em; columns:2; column-gap:28px; }
+.relations-detail li { break-inside:avoid; margin:0 0 4px; }
+.relations-detail .rel-tag { color:var(--ink-faint); font-size:11px; margin-left:4px; }
+.relations-foot { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; margin-top:10px; color:var(--ink-faint); font-size:12px; }
+.relations-legend { display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; }
+.relations-legend > span { display:inline-flex; align-items:center; gap:7px; }
+.relations-key { display:inline-block; width:24px; height:0; border-top:2px solid var(--line-strong); }
+.relations-key.dotted { border-top:2px dotted var(--magenta-ink); }
+.relations-list { margin-top:12px; font-size:13.5px; color:var(--ink-muted); }
+.relations-list summary { cursor:pointer; color:var(--cyan-ink); font-size:12px; }
+.relations-list ul { margin:10px 0 0; padding-left:1.2em; columns:2; column-gap:28px; line-height:1.55; }
+.relations-list li { break-inside:avoid; margin:0 0 6px; }
+@media (max-width:640px) { .relations-list ul, .relations-detail ul { columns:1; } }
+
 /* comments */
 .comments { scroll-margin-top:64px; margin-top:3.5em; padding-top:24px; border-top:1px solid var(--line); font-size:15px; line-height:1.6; }
 .comments[hidden] { display:none; }
@@ -248,6 +281,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
 
   /* ---------- tiny markdown renderer ---------- */
   function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function escAttr(s) { return esc(s).replace(/"/g, "&quot;"); }
   function inline(s) {
     s = esc(s);
     s = s.replace(/`([^`]+)`/g, "<code>$1</code>");
@@ -263,9 +297,14 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
       var l = lines[i];
       if (!l.trim()) { i++; continue; }
       if (/^```/.test(l)) {
-        var code = []; i++;
+        var lang = l.slice(3).trim().toLowerCase(), code = []; i++;
         while (i < lines.length && !/^```/.test(lines[i])) code.push(lines[i++]);
-        i++; out.push("<pre><code>" + esc(code.join("\n")) + "</code></pre>"); continue;
+        i++;
+        if (lang === "relations") {
+          var map = renderRelations(code.join("\n"));
+          if (map) { out.push(map); continue; }
+        }
+        out.push("<pre><code>" + esc(code.join("\n")) + "</code></pre>"); continue;
       }
       if (i + 1 < lines.length && /^\s*\|?.+\|.+\|?\s*$/.test(l) && /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(lines[i+1])) {
         var rows = [l]; i += 2;
@@ -293,6 +332,253 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
       out.push("<p>" + inline(p.join(" ")) + "</p>");
     }
     return out.join("\n");
+  }
+
+  /* ---------- relationship mindmap ---------- */
+  function wrapWords(s, maxChars) {
+    var words = s.split(/\s+/).filter(function (w) { return w; }), lines = [], cur = "";
+    words.forEach(function (w) {
+      if (!cur) cur = w;
+      else if ((cur + " " + w).length <= maxChars) cur += " " + w;
+      else { lines.push(cur); cur = w; }
+    });
+    if (cur) lines.push(cur);
+    return lines.length ? lines : [""];
+  }
+  function parseRelations(src) { // one relationship per line: from | to | label | style
+    var nodes = [], byName = {}, edges = [];
+    src.split(/\r?\n/).forEach(function (raw) {
+      var line = raw.trim();
+      if (!line || line.charAt(0) === "#") return;
+      var p = line.split("|").map(function (x) { return x.trim(); });
+      if (p.length < 2 || !p[0] || !p[1]) return;
+      function node(name) {
+        if (!byName[name]) { byName[name] = { index: nodes.length, name: name, degree: 0 }; nodes.push(byName[name]); }
+        return byName[name];
+      }
+      var a = node(p[0]), b = node(p[1]);
+      if (a === b) return;
+      var style = (p[3] || "solid").toLowerCase();
+      if (["solid", "dotted", "dotted-arrow", "dashed", "dashed-arrow"].indexOf(style) < 0) style = "solid";
+      a.degree++; b.degree++;
+      edges.push({ a: a, b: b, label: p[2] || "", style: style });
+    });
+    return nodes.length ? { nodes: nodes, edges: edges } : null;
+  }
+  function sizeRelationNode(node) {
+    node.lines = wrapWords(node.name, 14);
+    var longest = 0;
+    node.lines.forEach(function (line) { longest = Math.max(longest, line.length); });
+    node.w = Math.max(78, Math.ceil(longest * 7.6 + 28));
+    node.h = Math.max(40, node.lines.length * 15 + 22);
+  }
+  function layoutRelations(model, W, H) {
+    var nodes = model.nodes, edges = model.edges, n = nodes.length, i, j;
+    var seed = 20261222;
+    function rnd() { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
+    var cx = W / 2, cy = H / 2;
+    nodes.slice().sort(function (a, b) { return b.degree - a.degree || a.index - b.index; }).forEach(function (node, rank) {
+      if (rank < 2) { node.x = cx + (rank === 0 ? -120 : 120); node.y = cy + (rank === 0 ? 36 : -28); }
+      else if (rank === 2) { node.x = cx + 40; node.y = cy - 170; }
+      else {
+        var ang = (rank - 3) * 2.39996 + 0.7;
+        var rad = 190 + (rank - 3) * 18 + rnd() * 24;
+        node.x = cx + Math.cos(ang) * rad * 1.28;
+        node.y = cy + Math.sin(ang) * rad * 0.82;
+      }
+    });
+    var iters = 620;
+    for (var it = 0; it < iters; it++) {
+      var alpha = 0.18 + 0.82 * (1 - it / iters);
+      for (i = 0; i < n; i++) {
+        for (j = i + 1; j < n; j++) {
+          var a = nodes[i], b = nodes[j];
+          var dx = b.x - a.x, dy = b.y - a.y;
+          var d2 = dx * dx + dy * dy || 1;
+          var d = Math.sqrt(d2);
+          var rep = Math.min(4, 36000 * alpha / d2);
+          var fx = dx / d * rep, fy = dy / d * rep;
+          a.x -= fx; a.y -= fy; b.x += fx; b.y += fy;
+        }
+      }
+      edges.forEach(function (e) {
+        var dx = e.b.x - e.a.x, dy = e.b.y - e.a.y;
+        var d = Math.sqrt(dx * dx + dy * dy) || 1;
+        var f = (d - e.rest) * 0.022 * alpha;
+        var fx = dx / d * f, fy = dy / d * f;
+        e.a.x += fx; e.a.y += fy; e.b.x -= fx; e.b.y -= fy;
+      });
+      for (i = 0; i < n; i++) {
+        for (j = i + 1; j < n; j++) {
+          var p = nodes[i], q = nodes[j];
+          var ox = (p.w + q.w) / 2 + 34 - Math.abs(q.x - p.x);
+          var oy = (p.h + q.h) / 2 + 30 - Math.abs(q.y - p.y);
+          if (ox > 0 && oy > 0) {
+            if (ox < oy) { var sx = q.x >= p.x ? 1 : -1; p.x -= sx * ox * 0.5; q.x += sx * ox * 0.5; }
+            else { var sy = q.y >= p.y ? 1 : -1; p.y -= sy * oy * 0.5; q.y += sy * oy * 0.5; }
+          }
+        }
+      }
+      nodes.forEach(function (node) {
+        node.x += (cx - node.x) * 0.004 * alpha;
+        node.y += (cy - node.y) * 0.004 * alpha;
+        var mx = node.w / 2 + 36, my = node.h / 2 + 36;
+        node.x = Math.max(mx, Math.min(W - mx, node.x));
+        node.y = Math.max(my, Math.min(H - my, node.y));
+      });
+    }
+  }
+  function renderRelations(src) {
+    var model = parseRelations(src);
+    if (!model) return "";
+    function f(n) { return Math.round(n * 10) / 10; }
+    model.nodes.forEach(sizeRelationNode);
+    model.edges.forEach(function (edge) {
+      edge.rest = 138 + Math.min(48, edge.label.length * 0.8);
+    });
+    layoutRelations(model, 920, 570);
+    var minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    model.nodes.forEach(function (node) {
+      minX = Math.min(minX, node.x - node.w / 2); maxX = Math.max(maxX, node.x + node.w / 2);
+      minY = Math.min(minY, node.y - node.h / 2); maxY = Math.max(maxY, node.y + node.h / 2);
+    });
+    model.edges.forEach(function (edge) {
+      var a = edge.a, b = edge.b;
+      var dx = b.x - a.x, dy = b.y - a.y;
+      var d = Math.sqrt(dx * dx + dy * dy) || 1;
+      var ux = dx / d, uy = dy / d;
+      function rim(node, sign) {
+        var tx = Math.abs(ux) > 0.0001 ? (node.w / 2 + 4) / Math.abs(ux) : Infinity;
+        var ty = Math.abs(uy) > 0.0001 ? (node.h / 2 + 4) / Math.abs(uy) : Infinity;
+        var t = Math.min(tx, ty);
+        return { x: node.x + sign * ux * t, y: node.y + sign * uy * t };
+      }
+      var p1 = rim(a, 1), p2 = rim(b, -1);
+      var key = a.name + "|" + b.name, hash = 0;
+      for (var k = 0; k < key.length; k++) hash = (hash * 37 + key.charCodeAt(k)) | 0;
+      var bend = (hash & 1 ? -1 : 1) * Math.min(20, Math.max(8, d * 0.07));
+      var bends = [bend, -bend, bend * 1.9, -bend * 1.9, bend * 2.8, -bend * 2.8];
+      var qx = 0, qy = 0;
+      for (var bi = 0; bi < bends.length; bi++) {
+        qx = (p1.x + p2.x) / 2 - uy * bends[bi]; qy = (p1.y + p2.y) / 2 + ux * bends[bi];
+        var hits = false;
+        for (var si = 1; si < 12 && !hits; si++) {
+          var t = si / 12, u = 1 - t;
+          var px = u * u * p1.x + 2 * u * t * qx + t * t * p2.x;
+          var py = u * u * p1.y + 2 * u * t * qy + t * t * p2.y;
+          for (var ni = 0; ni < model.nodes.length; ni++) {
+            var other = model.nodes[ni];
+            if (other === a || other === b) continue;
+            if (Math.abs(px - other.x) < other.w / 2 + 4 && Math.abs(py - other.y) < other.h / 2 + 4) { hits = true; break; }
+          }
+        }
+        if (!hits) break;
+      }
+      edge.path = "M" + f(p1.x) + " " + f(p1.y) + " Q" + f(qx) + " " + f(qy) + " " + f(p2.x) + " " + f(p2.y);
+    });
+    var pad = 56;
+    var vbX = Math.floor(minX - pad), vbY = Math.floor(minY - pad);
+    var vbW = Math.ceil(maxX - minX + pad * 2), vbH = Math.ceil(maxY - minY + pad * 2);
+    var edgeHTML = model.edges.map(function (e) {
+      var arrow = /-arrow$/.test(e.style);
+      var text = e.a.name + " \u2014 " + e.b.name + (e.label ? ": " + e.label : "");
+      return '<g class="rel-edge ' + e.style + '" data-a="' + e.a.index + '" data-b="' + e.b.index +
+        '" data-label="' + escAttr(e.label) + '" data-style="' + e.style + '">' +
+        '<title>' + esc(text) + '</title><path d="' + e.path + '"' +
+        (arrow ? ' marker-end="url(#relArrow)"' : '') + '></path></g>';
+    }).join("");
+    var nodeHTML = model.nodes.map(function (node) {
+      var hub = node.degree >= 4 ? " hub" : "";
+      var lines = node.lines.map(function (line, li) {
+        var y = node.y + (li - (node.lines.length - 1) / 2) * 15;
+        return '<tspan x="' + f(node.x) + '" y="' + f(y) + '">' + esc(line) + '</tspan>';
+      }).join("");
+      return '<g class="rel-node' + hub + '" data-node="' + node.index + '" data-name="' + escAttr(node.name) +
+        '" tabindex="0" role="button" aria-pressed="false" aria-label="' + escAttr(node.name) + ', ' + node.degree + ' relationship' +
+        (node.degree === 1 ? "" : "s") + '">' +
+        '<rect x="' + f(node.x - node.w / 2) + '" y="' + f(node.y - node.h / 2) + '" width="' + f(node.w) +
+        '" height="' + f(node.h) + '" rx="' + f(Math.min(16, node.h / 2)) + '"></rect>' +
+        '<text>' + lines + '</text></g>';
+    }).join("");
+    var list = model.edges.map(function (e) {
+      var style = e.style === "solid" ? "" : ' <span class="muted">(' + esc(e.style.replace(/-/g, " ")) + ')</span>';
+      return '<li><strong>' + esc(e.a.name) + '</strong> &mdash; <strong>' + esc(e.b.name) + '</strong>' +
+        (e.label ? ": " + esc(e.label) : "") + style + '</li>';
+    }).join("");
+    return '<figure class="relations-map"><div class="relations-scroll">' +
+      '<svg class="relations-svg" viewBox="' + vbX + ' ' + vbY + ' ' + vbW + ' ' + vbH + '" role="img" aria-label="Relationship map: ' +
+      model.nodes.length + ' characters, ' + model.edges.length + ' relationships">' +
+      '<defs><marker id="relArrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">' +
+      '<path d="M0 0 L8 4 L0 8 Z" fill="var(--magenta-ink)"></path></marker></defs>' +
+      '<g class="rel-edges">' + edgeHTML + '</g><g class="rel-nodes">' + nodeHTML + '</g></svg></div>' +
+      '<div class="relations-detail" aria-live="polite"><span class="muted">Hover, tap or focus a character to see their relationships.</span></div>' +
+      '<figcaption class="relations-foot"><div class="relations-legend">' +
+      '<span><i class="relations-key"></i>Direct</span>' +
+      '<span><i class="relations-key dotted"></i>Dotted / indirect</span>' +
+      '</div></figcaption>' +
+      '<details class="relations-list"><summary>Text list of relationships</summary><ul>' + list + '</ul></details>' +
+      '</figure>';
+  }
+  function bindRelations(root) {
+    root.querySelectorAll(".relations-map").forEach(function (fig) {
+      var svg = fig.querySelector("svg");
+      if (!svg) return;
+      var detail = fig.querySelector(".relations-detail");
+      var defaultDetail = detail ? detail.innerHTML : "";
+      var names = {}, links = [];
+      fig.querySelectorAll(".rel-node").forEach(function (node) {
+        names[node.getAttribute("data-node")] = node.getAttribute("data-name");
+      });
+      fig.querySelectorAll(".rel-edge").forEach(function (edge) {
+        links.push({
+          a: edge.getAttribute("data-a"), b: edge.getAttribute("data-b"),
+          label: edge.getAttribute("data-label") || "", style: edge.getAttribute("data-style") || "solid", el: edge
+        });
+      });
+      var pinned = null;
+      function setActive(id) {
+        svg.classList.toggle("has-active", id !== null);
+        links.forEach(function (link) {
+          link.el.classList.toggle("is-lit", id !== null && (link.a === id || link.b === id));
+        });
+        svg.querySelectorAll(".rel-node").forEach(function (el) {
+          var nodeId = el.getAttribute("data-node");
+          el.classList.toggle("is-lit", id !== null && nodeId === id);
+          el.setAttribute("aria-pressed", pinned === nodeId ? "true" : "false");
+        });
+        if (!detail) return;
+        if (id === null) { detail.innerHTML = defaultDetail; return; }
+        var items = links.filter(function (link) { return link.a === id || link.b === id; }).map(function (link) {
+          var other = names[link.a === id ? link.b : link.a];
+          var arrow = /-arrow$/.test(link.style);
+          var tag = link.style === "solid" ? "" : ' <span class="rel-tag">' +
+            (arrow ? (link.a === id ? "indirect \u2192" : "\u2190 indirect") : "indirect") + '</span>';
+          return '<li><strong>' + esc(other) + '</strong>' + (link.label ? " &mdash; " + esc(link.label) : "") + tag + '</li>';
+        }).join("");
+        detail.innerHTML = '<div class="rel-detail-head">' + esc(names[id]) + '</div><ul>' + items + '</ul>';
+      }
+      function reset() { setActive(pinned); }
+      fig.querySelectorAll(".rel-node").forEach(function (node) {
+        var id = node.getAttribute("data-node");
+        node.addEventListener("mouseenter", function () { setActive(id); });
+        node.addEventListener("mouseleave", reset);
+        node.addEventListener("focus", function () { setActive(id); });
+        node.addEventListener("blur", reset);
+        node.addEventListener("click", function (ev) {
+          ev.stopPropagation();
+          pinned = pinned === id ? null : id;
+          setActive(pinned);
+        });
+        node.addEventListener("keydown", function (ev) {
+          if (ev.key === "Enter" || ev.key === " ") {
+            ev.preventDefault();
+            pinned = pinned === id ? null : id;
+            setActive(pinned);
+          }
+        });
+      });
+      svg.addEventListener("click", function () { pinned = null; setActive(null); });
+    });
   }
 
   /* ---------- data ---------- */
@@ -487,6 +773,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     getRaw("worldbuilding/character-sheet.md").then(function (r) { return r.text(); }).then(function (md) {
       if (location.hash !== "#/universe-bible") return;
       view.innerHTML = '<article class="bible"><nav class="bible-nav"><a href="#/">← Back to stories</a><span class="label muted">WORLD GUIDE · LIVING DOCUMENT</span></nav><p class="bible-intro">A reference to the people, relationships, beliefs, and unresolved threads that connect the Chronicles. Established canon is distinguished from interpretation and possible future developments.</p>' + render(md) + '<div class="end mono"><span>CHRONICLES UNIVERSE BIBLE</span><a href="#/">Back to stories</a></div></article>' + siteFooter();
+      bindRelations(view);
     }).catch(function () {
       if (location.hash !== "#/universe-bible") return;
       view.innerHTML = '<main><div class="state"><span class="err">Could not load the universe bible.</span> <a href="#/">Back to stories</a></div></main>';
@@ -508,6 +795,7 @@ article pre code { background:none; padding:0; font-size:13px; line-height:18px;
     loadText(s).then(function (text) {
       if (current !== slug) return;
       view.innerHTML = "<article>" + render(text) + '<div class="end mono"><span>' + readTime(s.words) + '</span>' + readsLabel(slug) + '<a href="#/">Back to library</a></div>' + commentsHTML() + '</article>' + siteFooter();
+      bindRelations(view);
       countRead(slug);
       loadComments(slug);
       var pos = store("chron.pos." + slug);

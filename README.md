@@ -36,6 +36,20 @@ The collection brings ideas to life through accessible storytelling, contrasting
 - [Character sheet and continuity bible](worldbuilding/character-sheet.md) — established characters, beliefs, relationships, canon notes, open questions, and future story connection ideas.
 - [Future directions and story roadmap](worldbuilding/future-directions.md) — proposed themes, story seeds, recommended writing order, and craft guardrails (proposals only, not canon).
 
+### Editing the relationship map
+
+Section 5 of `worldbuilding/character-sheet.md` is rendered as an interactive vector mindmap in the web reader. Edit the `relations` code block directly: one relationship per line, with fields separated by `|`:
+
+```text
+From | To | Label | Style
+```
+
+- `From` and `To` are character names. New names automatically become nodes; nodes and edges are laid out in the browser, so there are no coordinates to maintain.
+- `Label` is optional and appears in the detail panel when a character is hovered, tapped, or focused.
+- `Style` is optional: `solid` (default), `dotted`, `dotted-arrow`, `dashed`, or `dashed-arrow`. Dotted and dashed links are shown as indirect/secondary connections; `-arrow` adds an arrowhead.
+
+No build step is needed. Like the rest of the Universe Bible, the map updates on the live site once the change reaches `main`.
+
 ## Reading
 
 - **Web reader:** a minimal, single-file reader lives in `web/` and is deployed to Cloudflare Workers (static assets, see `wrangler.jsonc`). It reads stories from this repository, so a new story appears without redeploying.
