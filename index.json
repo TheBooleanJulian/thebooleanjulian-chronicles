@@ -1,6 +1,51 @@
 {
   "stories": [
     {
+      "slug": "ask-first",
+      "title": "Ask First",
+      "summary": "A class wants more wrong pages, the studio needs a new book, and Aiko goes to find the one person who might say no",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T17:04:00+08:00",
+      "words": 2482,
+      "path": "stories/ask-first.md"
+    },
+    {
+      "slug": "soy-sauce",
+      "title": "Soy Sauce",
+      "summary": "The company that kept Gung Gung's voice has been sold, and it has forgotten everything Por Por taught it",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T17:03:00+08:00",
+      "words": 1849,
+      "path": "stories/soy-sauce.md"
+    },
+    {
+      "slug": "ninety-one-per-cent",
+      "title": "Ninety-One Per Cent",
+      "summary": "Jia Hui finally sounds like herself, and the portal decides that she is a machine",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T17:02:00+08:00",
+      "words": 1908,
+      "path": "stories/ninety-one-per-cent.md"
+    },
+    {
+      "slug": "three-mistakes",
+      "title": "Three Mistakes",
+      "summary": "Mei teaches her habit to the people who kept their jobs, and tells them how many errors to look for",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T17:01:00+08:00",
+      "words": 1815,
+      "path": "stories/three-mistakes.md"
+    },
+    {
+      "slug": "the-second-tab",
+      "title": "The Second Tab",
+      "summary": "Farah's first usage statement arrives, and it has counted more than she asked for",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T17:00:00+08:00",
+      "words": 1754,
+      "path": "stories/the-second-tab.md"
+    },
+    {
       "slug": "across-the-road",
       "title": "Across the Road",
       "summary": "The tender result arrives, and Mr Lim keeps his promise: the log on the table, the books open, no slides",

@@ -34,6 +34,11 @@ The collection brings ideas to life through accessible storytelling, contrasting
 | [The Mismatch Sheet](stories/the-mismatch-sheet.md) | Mei's first monthly log reaches Mr Lim's desk: thirty-one mismatches, seven columns, her own two misses included. |
 | [The Last Five Minutes](stories/the-last-five-minutes.md) | Jia Hui's second unaided timed test ends with her own ending and a lower mark. She shows her mother the last paragraph first. |
 | [Across the Road](stories/across-the-road.md) | March, the kopitiam, the ledger and the third log sheet, no slides: the tender result and the promised straight conversation. |
+| [The Second Tab](stories/the-second-tab.md) | Farah's first usage statement arrives with a second sheet she was never meant to see. One of her readers has gone back to the last page eleven times. |
+| [Three Mistakes](stories/three-mistakes.md) | Mei plants three errors for her class to find. They find three and put their pencils down. |
+| [Ninety-One Per Cent](stories/ninety-one-per-cent.md) | Jia Hui's plainest, most honest essay is flagged as machine-made. Lunya holds the proof and has promised not to show it. |
+| [Soy Sauce](stories/soy-sauce.md) | The voice app has been sold, and everything Por Por taught it now costs a monthly fee. |
+| [Ask First](stories/ask-first.md) | A class wants a book of wrong pages and the studio needs one. This time Aiko asks Mei before she makes anything. |
 
 ## Worldbuilding
 
