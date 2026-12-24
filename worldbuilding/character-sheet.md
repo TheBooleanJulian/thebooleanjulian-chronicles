@@ -115,7 +115,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Has she ever benefited from AI in a way that meaningfully changed her position, or only confirmed her concerns?
 - What would convince her that an AI system deserves trust?
 - Where will Lunya draw the line between AI she delegates to and skills she keeps unaided, and will her unaided first-draft practice last?
-- Will her Wednesday Cantonese visits to Por Por last through a busy term, and does the eight-o'clock boundary shift further? (The Wednesday Word: visits holding, summary-button use repeated twice; Lunya has begun her own recordings of Por Por teaching her.)
+- Will her Wednesday Cantonese visits to Por Por last through a busy term, and does the eight-o'clock boundary shift further? (Soy Sauce: seventeen recorded Wednesdays, and she offers to come on a Thursday. Ninety-One Per Cent: ten summary-button uses on record.)
 
 **Writing guardrail:** Do not reduce Lunya to an anti-technology caricature. Her strongest position is not that all AI is bad, but that capability without accountability is dangerous.
 
@@ -160,7 +160,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 
 **Open character questions**
 - What is Aiko's exact job title and day-to-day work at the publisher?
-- Can the studio keep paying for the check after the grant ends in June, and what does Aiko's role become as Mei's habit spreads to the designers and juniors?
+- What does Aiko's role become as Mei's habit spreads to the designers and juniors, and can the studio last at 120 pages a day? (Ask First: the check stays, one book short.)
 
 **Writing guardrail:** Aiko should defend responsible innovation, not every innovation. Carry the Mei decision forward: her optimism now coexists with first-hand guilt and a sharper awareness of who pays for transitions.
 
@@ -388,12 +388,85 @@ graph TD
 
 ## 8. Open continuity questions
 
-- *Resolved in The Top Door:* the imprint accepted Farah's redlines and refused royalties; she signed the flat fee with a quarterly usage statement. The first statement arrives in The Second Tab. *Open:* whether the platform changes how it treats rereading, and what she does at renewal in three years.
-- *Resolved in Across the Road:* the 150-pages-a-day workflow and the log held through March. The big tender was lost on price; the page-47 school renewed for two years. Ask First settles on 120 pages with the check, one book short. *Open:* whether Mei agrees to write the book, and whether the studio lasts without it.
-- How will Lunya balance routine compliance prose against her unaided first-draft and marking standards next term?
-- Jia Hui finished her own essay and scored lower (54). Her next essay earned 66 and an *inconclusive* flag (Ninety-One Per Cent). Does the flag follow her, and does she start writing to please the detector?
-- **Timeline note:** the stories place the page-47 incident around February (After the Incident; Across the Road) while Mei's first monthly log already includes it and three monthly sheets exist by the last Tuesday of March. Avoid pinning exact months for Mei's return and the incident until a story needs them.
-- The voice app's Cantonese archive is now trained by Por Por herself: Soy Sauce shows that the company holds them and charges for access. *Open:* whether anyone pays before the sixty days run out.
+Every loose end the published stories have left, oldest first. **Open** means no later story has touched it. **Part-answered** means a later story moved it without closing it. **Keep open** means the ambiguity is deliberate: do not resolve it in passing.
+
+### 8.1 From the first stories
+
+**A Walk in the Park**
+- *Keep open:* whether the child at the pond is the teenage photographer in The Photograph That Wasn't Taken. She only says "probably".
+
+**The Man Who Built Tomorrow**
+- *Open:* how Lunya knows Tony. She has access to his workshop and his phone number, and he takes her calls. No story explains it.
+- *Open:* FRIDAY recorded their conversation without being asked. Nobody in the story knows. (Seed: *What FRIDAY Remembers*.)
+- *Open:* Tony told FRIDAY to find out whether Lunya has an AI assistant and said "we'll have to fix that". Never followed up, although Lunya has since used one.
+- *Open:* Lunya's question of whether an AI that decides better than people should be allowed to. Tony gave half an answer.
+
+**The Cost of Progress**
+- *Open:* Lunya and Mei have never met, though each has shaped how Aiko thinks.
+- *Part-answered:* Aiko's *Transition options for production staff*. Option D brought Mei back (Mr Lim's Reason). The other options were never shown, and nobody has asked what happens to the next person whose job goes.
+- *Part-answered:* what the seven who stayed felt. Kavitha speaks in Three Mistakes; the writers and the other designer have not.
+
+**The Things We Delegate**
+- *Open:* Lunya once put her name on a model paragraph an AI wrote. She has told Aiko. No story shows her telling her students, and she now asks them for honesty about the same thing.
+- *Part-answered:* whether her unaided first drafts last. She says some weeks she loses (Try Again) and some terms end in "three lines and a prayer" (The Last Five Minutes).
+
+**The Photograph That Wasn't Taken**
+- *Open:* whether the girl prints her blurry dragonfly, and whether next year's exhibition gets a category for accidents. Lunya suggested calling it *evidence*.
+- *Open:* whether Aiko keeps taking photographs for herself. Not mentioned since.
+
+### 8.2 From the local-cast stories
+
+**A Human in the Loop**
+- *Open:* the page 62 answer key. Mr Lim said he would ring the teachers himself; no story shows the call or how the parents' group took it.
+
+**Try Again**
+- *Part-answered:* Jia Hui asked which essay Lunya would give the higher mark, and the van door shut. Later marks imply an answer; Lunya has never given one.
+- *Open:* the tuition centre's model essays, which Jia Hui suspects are machine-written. Her mother knows they are memorised (Ninety-One Per Cent). Nobody has confronted the centre.
+- *Open:* Jia Hui's brother. He had the marks spreadsheet before her, he has left home, and he does not answer messages.
+- *Open:* Lunya's old literature teacher, "long gone". Unnamed; it is not established whether she is dead or only out of touch.
+
+**Mr Lim's Reason**
+- *Open:* the loan he guaranteed with his own flat. Still being paid (Across the Road). Nobody at the studio but Aiko and Mei is shown knowing.
+- *Open:* his father's printing shop next door, now a phone repair shop. Mentioned once.
+
+**The Echo**
+- *Open:* Lunya spoke to the clone alone, in English, and it forgave her for not visiting. No story shows her telling anyone.
+- *Open:* Gung Gung never agreed to any of it. Nobody has raised his consent.
+- *Part-answered:* Second Aunt's reasons (Soy Sauce). The account is shared with the whole family; no other relative has been heard from.
+- *Open:* Lunya's own parents. No story mentions where they are.
+
+**Off the List**
+- *Open:* the logistics firm's anomaly screen. The mix-up of clinic gloves and café napkins became a vendor ticket, and nothing suggests the firm checks unflagged orders now. Mei still clears that queue every morning.
+
+**The Second Draft**
+- *Open:* Farah's collection is still in the training dataset, unpaid and unasked. The licence did nothing about it.
+- *Open:* the paperback is out of print. Its remaining copies are in a box under her bed.
+
+**Eight O'Clock and The Wednesday Word**
+- *Part-answered:* the summary button. Eight uses, then two more; the portal counts all ten (Ninety-One Per Cent). Whether the line moves again is open.
+- *Open:* two other students leave messy drafts on Lunya's tray. Unnamed, and unmentioned since.
+- *Keep open:* *gwai*. Por Por will not teach the phone that word, and no story should have the app say it without a reason.
+
+### 8.3 From Batch 2
+
+- *Open (After the Incident):* the phrase "your AI books". The school came back, but the label was never answered in public.
+- *Open (The Top Door):* the platform named Farah's unnamed boy "Amir". She noticed too late to redline it.
+- *Open (The Top Door):* what she does at renewal in three years.
+- *Open (Across the Road):* the two schools that asked for the real checklist. No order from either is mentioned.
+
+### 8.4 From Batch 3
+
+- *Open (The Second Tab):* whether the platform changes how it treats rereading. Farah cannot check without breaking the rule she kept. She must never reveal the student.
+- *Open (Three Mistakes):* how anyone knows when to stop looking. Mei has the question in her notebook and no lesson for it.
+- *Open (Ninety-One Per Cent):* whether the *inconclusive* flag follows Jia Hui, and whether she starts writing to please the detector.
+- *Open (Ninety-One Per Cent):* her mother now knows there is something in the drafts. She has not asked.
+- *Open (Soy Sauce):* whether anyone pays before the sixty days run out, and how long Lunya can keep coming on days other than Wednesday.
+- *Open (Ask First):* whether Mei says yes, and whether 120 pages a day is enough without her book. Mei and Farah have not yet spoken.
+
+### 8.5 Continuity notes
+
+- **Timeline:** the stories place the page-47 incident around February (After the Incident; Across the Road) while Mei's first monthly log already includes it and three monthly sheets exist by the last Tuesday of March. Avoid pinning exact months for Mei's return and the incident until a story needs them.
+- **Marks:** The Last Five Minutes calls 54 "twelve marks lower" than Jia Hui's old essays. Those scored about 70, so the gap is sixteen; twelve was the gap for her 58. Uncorrected in the published text.
 
 ## 9. Future story connection opportunities
 

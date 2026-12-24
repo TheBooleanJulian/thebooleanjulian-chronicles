@@ -55,6 +55,17 @@ Prioritise character depth and accumulated consequences before reopening Tony/FR
 - **When to stop.** Mei's unanswered question, possibly taken to old man Chew in person.
 - **The reread page.** The platform's reply to Farah, which she cannot verify without breaking the rule she kept.
 
+### Older threads worth picking up (proposals, not canon)
+
+The full list is in [character-sheet.md](character-sheet.md) §8. These have waited longest and touch the most characters.
+
+- **Lunya and Mei meet.** They have been two sides of Aiko's conscience since The Cost of Progress and have never been in a room together.
+- **Lunya's own paragraph.** She once put her name on an AI's opening. After Ninety-One Per Cent, her students may deserve to hear it.
+- **What the clone told her.** Only the reader knows she talked to it alone. Second Aunt or Por Por might find out through the shared account.
+- **The unflagged queue.** Mei teaches a studio to look past the screen and then clears one every morning.
+- **The next exhibition.** A year on, the girl, the blurry dragonfly and Aiko's camera.
+- **What FRIDAY kept.** The recording nobody asked for, if FRIDAY is ever brought back onstage.
+
 ## 4. Recommended writing order
 
 1. Plan the next slate before drafting: choose from §3a or the parked Wave 2/3 seeds in §3, and save the plan as `docs/plans/YYYY-MM-DD-<name>.md`.
