@@ -41,6 +41,8 @@ The stories are connected by Lunya and by their recurring questions about how pe
 | **Jia Hui** | Introduced; supporting character | Try Again | Lunya's student; a mirror for Lunya's younger self under heavier pressure |
 | **Por Por** | Introduced; supporting character | The Echo | Lunya's maternal grandmother; gives Lunya a personal stake in synthetic comfort |
 | **Farah** | Introduced; supporting character | The Second Draft | Writer friend of Lunya and Aiko; brings authorship and licensing stakes into focus |
+| **Kavitha** | Introduced; supporting character | Three Mistakes (seen unnamed in Off the List) | Designer at the publisher who kept her job when Mei lost hers; first to carry Mei's habit forward |
+| **Mr Goh** | Introduced; supporting character | Ask First | The teacher who circled page 47; now teaches with it |
 | **Unnamed child at the pond** | Background character | A Walk in the Park | Everyday example of people using technology without necessarily thinking about it |
 | **Stark Industries board** | Mentioned collectively | The Man Who Built Tomorrow | Institutional pressure and governance; no individual members established |
 
@@ -73,6 +75,8 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - In After the Incident, she brings Aiko kopi-o kosong the morning page 47 goes public, does not say *I told you so*, and sets up a fifteen-minute video call with Tony; Tony mentions she has been "educating" him about the voice clone's language.
 - In The Top Door (reported by Farah), she tells Farah "the top door is open now" and that the money is "a separate insult"; she replies to Farah's signing text: *The lift doors open empty. We don't get to know yet.*
 - In The Last Five Minutes, she reads Jia Hui's 54 at the void deck, refuses to call it winning or losing, says the rubric pays for polish and speed in the same column as thought, and advises her to show her mother the last paragraph before the mark. She admits that some terms her own unaided model essay ends in "three lines and a prayer". Jia Hui mentions Wednesday sessions that are "not officially sessions" (when these happen relative to Lunya's Wednesday visits to Por Por is not established).
+- In Ninety-One Per Cent, she tells the level head she has drafts proving Jia Hui wrote a flagged essay and refuses to show them, because she promised they were not for marks. The portal has logged ten assisted comments against her own name, and she asks for that to be put on record.
+- In Soy Sauce, she learns that Second Aunt set up the voice app because she could not be there, and stops blaming her. She has seventeen Wednesday recordings, with copies. She corrects the app's word for soy sauce in clean Cantonese before she can stop herself.
 
 **Beliefs and worldview**
 - Greater technical capability does not automatically make a system trustworthy.
@@ -137,6 +141,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - In The Top Door, she suggests Farah ask for a quarterly usage statement instead of royalties ("ask for the counting without the money"), says she learned to think that way from Mei's mismatch sheets, and dates her new caution "since page forty-seven". Her old brightness has given way to a flatter register.
 - In The Mismatch Sheet, she meets Mei at the door, tells Mr Lim that Mei "doesn't do traffic lights", and has locked the suite's unit propagation and diagram-label rules.
 - In Across the Road, she witnesses the March review: the big tender is lost on price, the page-47 school renews direct, and she laughs for the first time since the photograph. She drafts emails for Mei to read before sending them.
+- In Ask First, she tells a classroom of children that page 47 was hers ("I looked at whether it was neat"), turns down Tony's advice to mock up a book of mistakes before asking, and travels out to Mei's workplace with nothing made. She accepts Mei's no to using the log.
 
 **Beliefs and worldview**
 - Technology can create opportunities as well as disruption.
@@ -150,7 +155,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - **Farah:** Old friend.
 - **Mei:** Former colleague; working together on the monthly mismatch log. From April Mei comes one afternoon a week, half checking and half teaching.
 - **Mr Lim:** Employer.
-- **Tony Stark:** First met him by video call in After the Incident (fifteen minutes, arranged by Lunya), after the page-47 error went public. They have not met in person.
+- **Tony Stark:** First met him by video call in After the Incident (fifteen minutes, arranged by Lunya), after the page-47 error went public. They meet in person in Ask First.
 - **FRIDAY:** No contact established.
 
 **Open character questions**
@@ -173,6 +178,8 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - In The Mismatch Sheet, she delivers her first monthly log: seven columns (*Date. Chapter. Page. What the page said. What was true. How it got through. Who caught it.*), thirty-one print-ready mismatches, including two of her own misses entered first. She files page 47 as *Not caught by: us*, because she designed the check it went through. She refuses to let the log become tender sales material ("This sheet is for us") and asks that her self-reported misses be on record if the log is ever used to decide who stays. She keeps the spreadsheet on a thumb drive.
 - In Across the Road, the log has fallen from 31 to 22 to 17 a month, with nine of the seventeen caught by other people or the suite. She proposes, and Mr Lim agrees in writing, that from April she comes one afternoon a week at the same per-page rate, half checking and half teaching others to read from the back and write the verification note (*date, time, method, name*). Her week is now logistics in the mornings, the publisher's pages, and Saturdays to herself. She starts a notebook of lessons.
 - She has never met Tony Stark but concedes he was right about putting human effort where the software has no concept.
+- In Three Mistakes, she tells her class there are three planted errors; they find three and stop, and all of them, Mei included, miss a real one. She has it logged as *teacher said three*. She has phoned old man Chew, whose method was to picture the person opening the box.
+- In Ask First, she refuses to let the log leave the building but shows Aiko her own notebook of twenty-six lessons. Her conditions for any book: she writes it, her name goes on the front, terms in writing first, and Mr Lim licenses it from her. She has not agreed yet. She takes Farah's number.
 
 **Relationships**
 - **Aiko:** Former colleague; civil and working together on the error log. Aiko now runs drafts past her.
@@ -193,6 +200,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - In After the Incident, takes the school's 7:40 am call about page 47, tapes the photograph to the whiteboard, and asks Aiko what to tell schools when "the system that was supposed to make us safer" still got it wrong. Later moves the photograph to the wall by his own desk (The Mismatch Sheet).
 - In The Mismatch Sheet, he is tempted to send Mei's log to the tender committee instead of Aiko's dashboard numbers, and accepts her refusal. He notes "in writing" that she reported her own misses first.
 - In Across the Road, he arrives first, brings a paper ledger and a bank statement, and tells them straight: the big tender was lost to a bid eleven percent cheaper with a fully automated pipeline. The page-47 school renewed direct for two years, and two more schools asked for the real quality checklist. The grant ends in June. He commits to keep paying for the check ("I want that said first") but cannot promise the rate or days after June. He admits that he let a pilot and a spreadsheet decide Mei was a cost.
+- In Ask First, he has settled on 120 pages a day with the check kept, which leaves the studio about one medium-sized book short after June. He meets Tony briefly and says of the talk he watched fifty times: "I used it for an excuse."
 
 **Relationships**
 - **Aiko:** Employer.
@@ -207,11 +215,13 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Witty, ambitious, fallible; Ultron remains part of his history.
 - In Eight O'Clock, calls Lunya by phone (FRIDAY offstage) after reading a white paper on grading detectors and teacher co-pilots, arguing against spending human hours on clerical audit prose while leaving a student's draft unread and missing dinner with Por Por.
 - In After the Incident, in the region for an industry closed-door, he gives Aiko fifteen minutes by video call from a hotel desk (no FRIDAY voice). He frames the failure as using visual consistency as a proxy for physical correctness, recommends independent hand verification of every circuit, ratio and safety instruction until the tender is decided, and calls "responsible AI" a phrase for taking credit for the upside "and a committee for the downside". He says he has "buried systems that looked beautiful and still killed people".
+- In Ask First, he meets Aiko in person for the first time, at the kopitiam (no FRIDAY). He advises her to build the prototype before asking Mei, admits he once had something "up and running before I mentioned it to anybody", and still thinks she should mock it up.
 
 **Relationships**
 - **Lunya:** Familiar interlocutor; she brokers introductions and has been "educating" him about the voice clone.
 - **FRIDAY:** Creator/operator (offstage in Eight O'Clock and After the Incident).
-- **Aiko:** Met once, by video call, in After the Incident. Not in person.
+- **Aiko:** Met by video call in After the Incident and in person in Ask First.
+- **Mr Lim:** Met briefly in Ask First.
 - **Mei:** Never met; his advice reaches her second-hand through Aiko.
 
 ### 3.6 FRIDAY
@@ -232,10 +242,12 @@ The stories are connected by Lunya and by their recurring questions about how pe
 **Established traits**
 - In Eight O'Clock, scores 58 on her first unaided timed test (down from her earlier template-driven essays, though her flat-window image stands out); two classmates have also begun leaving voluntary messy drafts on Lunya's tray. Lunya marks her Wednesday draft by hand at Por Por's table.
 - In The Last Five Minutes, she reserves the last five minutes of her second unaided timed test, writes her own ending (about the void deck at night) and finishes in time, but scores 54. That is down from 58, and from about 70 for the template essays at the start of term, one of which her mother framed on the fridge. She asks Lunya, without "the teacher thing", whether this is winning. She shows her mother the last paragraph first; her mother recognises the chess uncles (Jia Hui's grandfather plays there on Tuesdays) and puts the script in the middle of the table. She calls Lunya "Cher" and takes a van home.
+- In Ninety-One Per Cent, her plain take-home essay about her brother's old room (marked 66) is flagged as 91% likely AI, while the memorised essay her mother framed had scored 12%. She refuses to have her private drafts shown. The result is recorded as *inconclusive*. She asks whether adding *furthermore* would lower the number.
 
 **Relationships**
 - **Lunya:** Teacher; void-deck conversations; unofficial Wednesday sessions.
-- **Her mother:** Unnamed; proud of marks, now shown the writing before the number.
+- **Her mother:** Unnamed; proud of marks, now shown the writing before the number. In Ninety-One Per Cent she brings the framed essay to the school as evidence and asks to frame the flagged one instead.
+- **Her brother:** Unnamed; has left home. What happened is in her private drafts and is not established.
 - **Her grandfather:** Unnamed; plays chess at the void deck on Tuesdays.
 
 ### 3.9 Por Por
@@ -247,6 +259,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 **Established traits**
 - In Eight O'Clock, confirms she still answers the 8:00 pm voice-clone call on nights Lunya isn't there, though she lets it ring out when Lunya arrives with peanut soup and Cantonese lessons.
 - In The Wednesday Word, it emerges she has been correcting the voice app's Cantonese nightly until it speaks in her market-and-house register (including her own "don't drink coffee at night" line in her late husband's voice). She distinguishes teaching the app words from teaching Lunya the "why", withholds the word *gwai* (grandmother-to-grandchild) from the phone as a Wednesday-only word, and agrees to Lunya recording her lessons.
+- In Soy Sauce, the voice app is sold and its learned Cantonese moves behind an $18.90 monthly fee, with sixty days to decide. She calls the reset voice "a stranger" and "rude". She has not said whether to pay.
 
 ### 3.10 Farah
 
@@ -260,6 +273,7 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - Offered $2,400 for a three-year digital school-reader licence featuring AI-levelled *Bridge* and *Foundation* tiers.
 - Redlines out the machine-added moral endings and flattened dialogue, restores phrasing by hand, and counter-proposes per-school royalties after twenty licences.
 - In The Top Door, the imprint accepts every editorial redline (with a teacher discussion prompt placed beneath the story) but refuses royalties because its platform settles flat fees only. Her mother needs a cataract co-payment of about the same amount. On Aiko's suggestion she accepts the flat $2,400 on one non-financial condition, a quarterly usage statement (licensed schools, student accounts, tier distribution) for the life of the licence. The imprint accepts and she signs: *"Ramp built, door open, turnstile counting. Ask me in three years what it was worth."* She notes the platform named her unnamed boy "Amir", a flattening she did not redline.
+- In The Second Tab, her first usage statement shows 9 schools and 1,312 accounts (906 Foundation, 354 Bridge, 52 Original), plus a second sheet naming every child. She looks for four minutes, reports it (including that she looked) and deletes it. One Foundation reader had reopened the last page eleven times and been flagged as struggling; she asks the platform about rereading in general terms only. Her mother, staying with her after the eye operation, reads the book for the first time.
 
 **Voice and behaviour**
 - Dry, pragmatic, unsentimental about her own obscurity; willing to negotiate rather than posture.
@@ -268,9 +282,43 @@ The stories are connected by Lunya and by their recurring questions about how pe
 - **Lunya:** Old friend; aligned on protecting the story's silences.
 - **Aiko:** Old friend; respects her argument for reluctant readers. Aiko's reporting-clause idea shapes the deal she signs.
 
+### 3.11 Kavitha
+
+**Status:** Introduced canon  
+**First appearance:** Three Mistakes (she is the designer studying a colour swatch in Off the List, and the one who reads diagrams "like they're lying to her" in Across the Road)  
+**Role:** One of the publisher's two designers.
+
+**Established traits**
+- Four years at the studio. She knows it could have been her job that went instead of Mei's, and she regrets saying nothing when Mei left.
+- Drew the original *Steam burns* caution box. She finds that the suite removed it, by picturing a girl alone in a kitchen, and restores it two hours before the print deadline.
+
+**Relationships**
+- **Mei:** Former colleague, now her teacher. They have their first real conversation in Three Mistakes.
+
+### 3.12 Mr Goh
+
+**Status:** Introduced canon  
+**First appearance:** Ask First  
+**Role:** The teacher who circled page 47 in After the Incident.
+
+**Established traits**
+- Kept nine copies of the wrong page and uses a laminated one to teach. Asks Aiko for a whole book of convincing mistakes.
+
 ---
 
 ## 4. Supporting characters and background entities
+
+### Second Aunt
+- Por Por's daughter; travels for work three weeks in four. Set up the voice app (The Echo) and pays for it. First appears in person in Soy Sauce.
+
+### Old man Chew
+- Retired from the loading bay at Mei's logistics firm (Off the List). Mei phones him in Three Mistakes.
+
+### The level head
+- Unnamed; Lunya's superior, a former chemistry teacher. Has forty assisted comments of her own (Ninety-One Per Cent).
+
+### Farah's mother
+- Unnamed; recovering from cataract surgery in The Second Tab.
 
 ### Happy
 - Mentioned in *The Man Who Built Tomorrow*.
@@ -296,7 +344,11 @@ graph TD
     T -.-> H[Happy]
     T -.-> B[Stark Industries board]
     L -.-> F
-    A ---|met once by video call; page 47| T
+    A ---|video call after page 47; met in person| T
+    M ---|teacher and first heir to the habit| K[Kavitha]
+    A ---|colleagues| K
+    A ---|page 47, face to face| G[Mr Goh]
+    O -.-|met once| T
     A -.-> F
     A ---|former colleagues; monthly mismatch log| M[Mei]
     A ---|works for| O[Mr Lim]
@@ -328,7 +380,7 @@ graph TD
 3. Do not flatten the debate.
 4. Carry consequences forward.
 5. Separate AI capability from AI personhood.
-6. Track first meetings. Aiko and Tony met once, by video call, in After the Incident (not in person). Mei has never met Tony or Lunya. Farah has not met Mei, Mr Lim or Tony.
+6. Track first meetings. Aiko and Tony met by video call in After the Incident and in person in Ask First. Mr Lim has met Tony once, briefly (Ask First). Mei has never met Tony or Lunya. Farah has not met Mei, Mr Lim or Tony.
 7. Distinguish cameo from ongoing cast.
 8. Keep unresolved details unresolved.
 9. Let relationships evolve visibly.
@@ -336,12 +388,12 @@ graph TD
 
 ## 8. Open continuity questions
 
-- *Resolved in The Top Door:* the imprint accepted Farah's redlines and refused royalties; she signed the flat fee with a quarterly usage statement. *Open:* what the statements show, and what she does at renewal in three years.
-- *Resolved in Across the Road:* the 150-pages-a-day workflow and the log held through March. The big tender was lost on price; the page-47 school renewed for two years. *Open:* what happens after the grant ends in June (150 pages without the check, or 120 with it), and whether Mei's teaching afternoons make the check outlast her.
+- *Resolved in The Top Door:* the imprint accepted Farah's redlines and refused royalties; she signed the flat fee with a quarterly usage statement. The first statement arrives in The Second Tab. *Open:* whether the platform changes how it treats rereading, and what she does at renewal in three years.
+- *Resolved in Across the Road:* the 150-pages-a-day workflow and the log held through March. The big tender was lost on price; the page-47 school renewed for two years. Ask First settles on 120 pages with the check, one book short. *Open:* whether Mei agrees to write the book, and whether the studio lasts without it.
 - How will Lunya balance routine compliance prose against her unaided first-draft and marking standards next term?
-- Jia Hui finished her own essay and scored lower (54). Will the mark recover as speed and polish come, and will her mother's response hold if it doesn't?
+- Jia Hui finished her own essay and scored lower (54). Her next essay earned 66 and an *inconclusive* flag (Ninety-One Per Cent). Does the flag follow her, and does she start writing to please the detector?
 - **Timeline note:** the stories place the page-47 incident around February (After the Incident; Across the Road) while Mei's first monthly log already includes it and three monthly sheets exist by the last Tuesday of March. Avoid pinning exact months for Mei's return and the incident until a story needs them.
-- The voice app's Cantonese archive is now trained by Por Por herself: who owns those recordings, and what happens to them — and to Lunya's own lesson recordings — as Por Por ages?
+- The voice app's Cantonese archive is now trained by Por Por herself: Soy Sauce shows that the company holds them and charges for access. *Open:* whether anyone pays before the sixty days run out.
 
 ## 9. Future story connection opportunities
 
@@ -363,6 +415,11 @@ graph TD
 | **The Mismatch Sheet** | Mei, Aiko, Mr Lim | Written |
 | **The Last Five Minutes** | Lunya, Jia Hui | Written |
 | **Across the Road** | Mei, Mr Lim, Aiko | Written (slate closer) |
+| **The Second Tab** | Farah, her mother, Lunya (phone) | Written |
+| **Three Mistakes** | Kavitha, Mei, Aiko, Mr Lim | Written |
+| **Ninety-One Per Cent** | Lunya, Jia Hui, her mother | Written |
+| **Soy Sauce** | Lunya, Por Por, Second Aunt | Written |
+| **Ask First** | Aiko, Mei, Mr Goh, Mr Lim, Tony Stark (in person) | Written (Batch 3 closer) |
 | **What FRIDAY Remembers** | FRIDAY, Lunya, Tony | Parked |
 | **An Uncomfortable Recommendation** | FRIDAY, Tony, Lunya | Parked |
 | **A Second Opinion** | Lunya, Aiko, FRIDAY | Parked |
@@ -399,3 +456,8 @@ Use this template whenever a new character is introduced.
 | The Mismatch Sheet | Mei, Aiko, Mr Lim | First monthly log: 31 mismatches, page 47 filed as "Not caught by: us"; Mei's own two misses included; log refused as tender sales material. |
 | The Last Five Minutes | Lunya, Jia Hui | Second unaided timed test: own ending, 54 (down from 58); mother shown the last paragraph before the mark. |
 | Across the Road | Mei, Mr Lim, Aiko | March: big tender lost on price (11% cheaper automated bid); page-47 school renews direct for two years, and two schools ask for the real checklist; log down to 17 (9 caught by others). Mr Lim commits to keep paying for the check; after June, rates and days depend on orders. Mei moves to one afternoon a week from April (half checking, half teaching), agreed in writing with no slides "ever". |
+| The Second Tab | Farah, her mother, Lunya (phone) | First usage statement: 9 schools, 1,312 accounts, and a leaked sheet of children's names. Farah reports it, deletes it, and asks about rereading in general terms. Her mother reads the book. |
+| Three Mistakes | Kavitha, Mei, Aiko, Mr Lim | Introduces Kavitha. Three planted errors found, a real one missed: a caution box the suite removed. Logged as *teacher said three*. |
+| Ninety-One Per Cent | Lunya, Jia Hui, her mother | Jia Hui's own essay flagged at 91%; Lunya keeps the drafts private; the mother's framed template essay had scored 12%. Recorded as inconclusive; the 66 stands. |
+| Soy Sauce | Lunya, Por Por, Second Aunt | The voice app is sold and its learned Cantonese put behind a monthly fee. Lunya and Second Aunt reconcile. No decision to pay. |
+| Ask First | Aiko, Mei, Mr Goh, Mr Lim, Tony Stark (in person) | Introduces Mr Goh. Aiko and Tony meet in person; Mr Lim meets Tony. The log stays in the building; Mei may write a book from her own notebook on her own terms, and takes Farah's number. |
