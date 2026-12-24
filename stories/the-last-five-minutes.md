@@ -17,7 +17,7 @@ It was all there. That was the strange part. The opening she had planned in the 
 
 She had finished. For the first time in a timed test since she had stopped using the tuition templates, she had reached the end of her own essay before the clock reached the end of her.
 
-Fifty-four. Four marks lower than the fifty-eight that had made her mother send a screenshot of a yellow box. Twelve marks lower than the polished essays she used to hand in, the ones with transitions like furniture and nothing in the rooms.
+Fifty-four. Four marks lower than the fifty-eight that had made her mother send a screenshot of a yellow box. Sixteen marks lower than the polished essays she used to hand in, the ones with transitions like furniture and nothing in the rooms.
 
 She put the script in her file, carefully, on top of the Wednesday drafts with their crossings-out, and went to find Lunya before the van came.
 
