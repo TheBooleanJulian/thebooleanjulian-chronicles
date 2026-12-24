@@ -466,7 +466,7 @@ Every loose end the published stories have left, oldest first. **Open** means no
 ### 8.5 Continuity notes
 
 - **Timeline:** the stories place the page-47 incident around February (After the Incident; Across the Road) while Mei's first monthly log already includes it and three monthly sheets exist by the last Tuesday of March. Avoid pinning exact months for Mei's return and the incident until a story needs them.
-- **Marks:** The Last Five Minutes calls 54 "twelve marks lower" than Jia Hui's old essays. Those scored about 70, so the gap is sixteen; twelve was the gap for her 58. Uncorrected in the published text.
+- **Marks:** Jia Hui's template essays scored about 70, her first unaided timed test 58, her second 54 (sixteen below the old essays), and her flagged take-home essay 66.
 
 ## 9. Future story connection opportunities
 
